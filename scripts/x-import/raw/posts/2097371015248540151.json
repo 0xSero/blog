@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 242,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-09-08T17:06:31.000Z",
+ "display_text_range": [
+  0,
+  47
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2096…",
+    "expanded_url": "https://x.com/i/article/2096567856850771971",
+    "indices": [
+     24,
+     47
+    ],
+    "url": "https://t.co/ftwmoS9xAo"
+   }
+  ]
+ },
+ "id_str": "2097371015248540151",
+ "text": "Do you want to be free? https://t.co/ftwmoS9xAo",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2097371015248540151"
+  ],
+  "editable_until_msecs": "1788890791000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 33,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHRtbCy5a0AAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 768,
+    "original_img_url": "https://pbs.twimg.com/media/HRtbCy5a0AAgV0z.jpg",
+    "original_img_width": 1920
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDk2NTY3ODU2ODUwNzcxOTcx",
+  "preview_text": "As a child I never empathised with the heroes of any stories and content I consumed, I always felt the concept of GOOD is childish, how can someone be good in a world who's foundation is built on",
+  "rest_id": "2096567856850771971",
+  "title": "On Hell and Evil."
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

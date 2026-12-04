@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 112,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-12-02T04:08:16.000Z",
+ "display_text_range": [
+  0,
+  163
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2127…",
+    "expanded_url": "https://x.com/i/article/2127919011971096576",
+    "indices": [
+     140,
+     163
+    ],
+    "url": "https://t.co/UxTtk6r0Hh"
+   }
+  ]
+ },
+ "id_str": "2127978128949629236",
+ "text": "I response to Pacing the Frontier, specifically hoping to reach Anthropic, OpenAI, Grok, and Google. \n\nHelp me deliver the message, please. https://t.co/UxTtk6r0Hh",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2127978128949629236"
+  ],
+  "editable_until_msecs": "1796188096000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 14,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHYgYVHQWMAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 751,
+    "original_img_url": "https://pbs.twimg.com/media/HYgYVHQWMAA67jD.jpg",
+    "original_img_width": 1024
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMTI3OTE5MDExOTcxMDk2NTc2",
+  "preview_text": "How can I voice moral disapproval without being immoral?\n\nYou must feel the water around you boiling now, I do at least. AI is transforming the world around us, rather accelerating the problems and",
+  "rest_id": "2127919011971096576",
+  "title": "Pace or Peace?"
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

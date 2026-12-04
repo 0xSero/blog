@@ -1,0 +1,283 @@
+{
+  "https://arxiv.org/abs/2510.13999": {
+    "kind": "link",
+    "url": "https://arxiv.org/abs/2510.13999",
+    "domain": "arxiv.org",
+    "title": "REAP the Experts: Why Pruning Prevails for One-Shot MoE compression",
+    "description": "Sparsely-activated Mixture-of-Experts (SMoE) models offer efficient pre-training and low latency but their large parameter counts create significant memory overhead, motivating research into expert compression.…",
+    "image": {
+      "src": "/static/images/x/links/5febfeadfa2f.webp",
+      "width": 1200,
+      "height": 700
+    },
+    "site": "arXiv.org"
+  },
+  "https://degatchi.com/articles/baiting-mev-bots-univ2-token-trappe": {
+    "kind": "link",
+    "url": "https://degatchi.com/articles/baiting-mev-bots-univ2-token-trappe",
+    "domain": "degatchi.com",
+    "title": "",
+    "description": "",
+    "image": null
+  },
+  "https://docs.factory.ai/cli/byok/overview": {
+    "kind": "link",
+    "url": "https://docs.factory.ai/cli/byok/overview",
+    "domain": "docs.factory.ai",
+    "title": "Custom Models (BYOK)",
+    "description": "Connect your own API keys, use open source models, or run local models",
+    "image": {
+      "src": "/static/images/x/links/b1a667dc8761.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "site": "Factory"
+  },
+  "https://docs.vllm.ai/en/latest/serving/context_parallel_deployment/#decode-context-parallel": {
+    "kind": "link",
+    "url": "https://docs.vllm.ai/en/latest/serving/context_parallel_deployment/#decode-context-parallel",
+    "domain": "docs.vllm.ai",
+    "title": "Context Parallel Deployment - vLLM",
+    "description": "",
+    "image": null
+  },
+  "https://donate.sybilsolutions.ai/": {
+    "kind": "link",
+    "url": "https://donate.sybilsolutions.ai/",
+    "domain": "donate.sybilsolutions.ai",
+    "title": "Donate · Make every computer run local AI well",
+    "description": "Donate to a new round: $50 to anyone who gets a model running well on a machine we do not support yet. Every dollar goes to the community.",
+    "image": null
+  },
+  "https://donate.sybilsolutions.ai/how-it-works": {
+    "kind": "link",
+    "url": "https://donate.sybilsolutions.ai/how-it-works",
+    "domain": "donate.sybilsolutions.ai",
+    "title": "How it works · Make every computer run local AI well",
+    "description": "How the fund works: why, the registry, recipes, onboarding.",
+    "image": null
+  },
+  "https://github.com/0xSero/reap-expert-swap": {
+    "kind": "link",
+    "url": "https://github.com/0xSero/reap-expert-swap",
+    "domain": "github.com",
+    "title": "GitHub - 0xSero/reap-expert-swap: How much experts do we need to serve a model?",
+    "description": "How much experts do we need to serve a model? Contribute to 0xSero/reap-expert-swap development by creating an account on GitHub.",
+    "image": {
+      "src": "/static/images/x/links/4cb82fb274dd.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/0xSero/reap-expert-swap/": {
+    "kind": "link",
+    "url": "https://github.com/0xSero/reap-expert-swap/",
+    "domain": "github.com",
+    "title": "GitHub - 0xSero/reap-expert-swap: How much experts do we need to serve a model?",
+    "description": "How much experts do we need to serve a model? Contribute to 0xSero/reap-expert-swap development by creating an account on GitHub.",
+    "image": {
+      "src": "/static/images/x/links/a60f259ae1ed.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/CerebrasResearch/reap": {
+    "kind": "link",
+    "url": "https://github.com/CerebrasResearch/reap",
+    "domain": "github.com",
+    "title": "GitHub - CerebrasResearch/reap: REAP: Router-weighted Expert Activation Pruning for SMoE compression",
+    "description": "REAP: Router-weighted Expert Activation Pruning for SMoE compression - CerebrasResearch/reap",
+    "image": {
+      "src": "/static/images/x/links/c3bd85d9bb84.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/SarahXC/codex-autoresearch-harness": {
+    "kind": "link",
+    "url": "https://github.com/SarahXC/codex-autoresearch-harness",
+    "domain": "github.com",
+    "title": "GitHub - SarahXC/codex-autoresearch-harness: Bash harness to run Karpathy's autoresearch with Codex CLI in a loop. Includes A/B testing framework for comparing models.",
+    "description": "Bash harness to run Karpathy's autoresearch with Codex CLI in a loop. Includes A/B testing framework for comparing models. - SarahXC/codex-autoresearch-harness",
+    "image": {
+      "src": "/static/images/x/links/e89eaa28864f.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/automazeio/vibeproxy": {
+    "kind": "link",
+    "url": "https://github.com/automazeio/vibeproxy",
+    "domain": "github.com",
+    "title": "GitHub - automazeio/vibeproxy: Native macOS menu bar app to use your Claude Code & ChatGPT subscriptions with AI coding tools - no API keys needed",
+    "description": "Native macOS menu bar app to use your Claude Code & ChatGPT subscriptions with AI coding tools - no API keys needed - automazeio/vibeproxy",
+    "image": {
+      "src": "/static/images/x/links/af24257f5125.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/karpathy/autoresearch": {
+    "kind": "link",
+    "url": "https://github.com/karpathy/autoresearch",
+    "domain": "github.com",
+    "title": "GitHub - karpathy/autoresearch: AI agents running research on single-GPU nanochat training automatically",
+    "description": "AI agents running research on single-GPU nanochat training automatically - karpathy/autoresearch",
+    "image": {
+      "src": "/static/images/x/links/f9b055a1ff23.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/router-for-me/CLIProxyAPI": {
+    "kind": "link",
+    "url": "https://github.com/router-for-me/CLIProxyAPI",
+    "domain": "github.com",
+    "title": "GitHub - router-for-me/CLIProxyAPI: Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+    "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Se...",
+    "image": {
+      "src": "/static/images/x/links/73b264008863.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/turboderp-org/exllamav3": {
+    "kind": "link",
+    "url": "https://github.com/turboderp-org/exllamav3",
+    "domain": "github.com",
+    "title": "GitHub - turboderp-org/exllamav3: An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
+    "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs - turboderp-org/exllamav3",
+    "image": {
+      "src": "/static/images/x/links/257ad780bbc7.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://github.com/vllm-project/vllm/issues/32220": {
+    "kind": "link",
+    "url": "https://github.com/vllm-project/vllm/issues/32220",
+    "domain": "github.com",
+    "title": "[Feature]: NVFP4 KV Cache Support · Issue #32220 · vllm-project/vllm",
+    "description": "🚀 The feature, motivation and pitch We haven't supported nvfp4 kv cache yet, let's discuss the plans and possible actions in this issue. class TritonAttentionBackend(AttentionBackend): accept_outpu...",
+    "image": {
+      "src": "/static/images/x/links/7919fdafb80e.webp",
+      "width": 1200,
+      "height": 600
+    },
+    "site": "GitHub"
+  },
+  "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data": {
+    "kind": "link",
+    "url": "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
+    "domain": "help.openai.com",
+    "title": "Exporting your ChatGPT history and data | OpenAI Help Center",
+    "description": "Learn how to request a copy of your ChatGPT data through the Privacy Portal or available account settings.",
+    "image": {
+      "src": "/static/images/x/links/e9b2bc1e5da3.webp",
+      "width": 400,
+      "height": 400
+    },
+    "site": "OpenAI Help Center"
+  },
+  "https://huggingface.co/brandonmusic/GLM-5.2-NVFP4-TR3-Hybrid": {
+    "kind": "link",
+    "url": "https://huggingface.co/brandonmusic/GLM-5.2-NVFP4-TR3-Hybrid",
+    "domain": "huggingface.co",
+    "title": "brandonmusic/GLM-5.2-NVFP4-TR3-Hybrid · Hugging Face",
+    "description": "Text Generation model with 217B parameters. Download, explore files and run it on Hugging Face.",
+    "image": {
+      "src": "/static/images/x/links/df4e5af7069c.webp",
+      "width": 1200,
+      "height": 648
+    }
+  },
+  "https://huggingface.co/madeby561/GLM-5.2-MXFP8-NVFP4-NF3-Hybrid": {
+    "kind": "link",
+    "url": "https://huggingface.co/madeby561/GLM-5.2-MXFP8-NVFP4-NF3-Hybrid",
+    "domain": "huggingface.co",
+    "title": "madeby561/GLM-5.2-MXFP8-NVFP4-NF3-Hybrid · Hugging Face",
+    "description": "Machine learning model with 318B parameters. Download, explore files and run it on Hugging Face.",
+    "image": {
+      "src": "/static/images/x/links/50248d6de616.webp",
+      "width": 1200,
+      "height": 648
+    }
+  },
+  "https://local.ai": {
+    "kind": "link",
+    "url": "https://local.ai",
+    "domain": "local.ai",
+    "title": "local.ai — Independent Local AI Benchmarks",
+    "description": "Independent benchmarks comparing AI model intelligence, speed, energy use, and hardware across Apple silicon and NVIDIA GPUs.",
+    "image": {
+      "src": "/static/images/x/links/6a44582205af.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "site": "local.ai"
+  },
+  "https://plugins.omarchy.org/plugin.html?id=sero.local-ai": {
+    "kind": "link",
+    "url": "https://plugins.omarchy.org/plugin.html?id=sero.local-ai",
+    "domain": "plugins.omarchy.org",
+    "title": "Plugin Details | Omarchy Plugins",
+    "description": "Omarchy community plugin details and installation instructions.",
+    "image": {
+      "src": "/static/images/x/links/629bb4bfba53.webp",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "https://takeout.google.com/": {
+    "kind": "link",
+    "url": "https://takeout.google.com/",
+    "domain": "takeout.google.com",
+    "title": "",
+    "description": "",
+    "image": null
+  },
+  "yt:LoQ3Vwz1DcM": {
+    "kind": "youtube",
+    "id": "LoQ3Vwz1DcM",
+    "url": "https://www.youtube.com/watch?v=LoQ3Vwz1DcM",
+    "title": "For the Damaged",
+    "author": "Blonde Redhead - Topic",
+    "image": {
+      "src": "/static/images/x/links/yt-LoQ3Vwz1DcM.webp",
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "yt:UZ-NNd6yjFM": {
+    "kind": "youtube",
+    "id": "UZ-NNd6yjFM",
+    "url": "https://www.youtube.com/watch?v=UZ-NNd6yjFM",
+    "title": "How To Get Front-Run on Ethereum mainnet",
+    "author": "Scott Bigelow",
+    "image": {
+      "src": "/static/images/x/links/yt-UZ-NNd6yjFM.webp",
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "yt:k1BneeJTDcU": {
+    "kind": "youtube",
+    "id": "k1BneeJTDcU",
+    "url": "https://www.youtube.com/watch?v=k1BneeJTDcU",
+    "title": "Welcome to the Internet - Bo Burnham (from \"Inside\" -- ALBUM OUT NOW)",
+    "author": "boburnham",
+    "image": {
+      "src": "/static/images/x/links/yt-k1BneeJTDcU.webp",
+      "width": 1280,
+      "height": 720
+    }
+  }
+}

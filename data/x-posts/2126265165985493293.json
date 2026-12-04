@@ -1,0 +1,39 @@
+{
+  "id": "2126265165985493293",
+  "url": "https://x.com/0xSero/status/2126265165985493293",
+  "createdAt": "2026-11-27T10:41:34.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "If I am not, may God place me there; if I am, may God so keep me. I should be the saddest in all the world if I knew that I were not in the grace of God."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2126265165985493293-1.webp",
+      "width": 620,
+      "height": 815,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 3,
+    "reposts": 1,
+    "likes": 53,
+    "bookmarks": 2,
+    "views": 3371
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 36,
+ "lang": "en",
+ "created_at": "2026-09-07T09:33:16.000Z",
+ "display_text_range": [
+  0,
+  263
+ ],
+ "entities": {},
+ "id_str": "2096894560848728363",
+ "text": "\"For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders, thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness: All these evil things come from within, and defile the man.\"",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2096894560848728363"
+  ],
+  "editable_until_msecs": "1788777196000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 2,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

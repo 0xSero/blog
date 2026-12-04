@@ -1,0 +1,39 @@
+{
+  "id": "2127708085460279499",
+  "url": "https://x.com/0xSero/status/2127708085460279499",
+  "createdAt": "2026-12-01T10:15:13.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Can a man love Dario while hating everything Dario stands for? \n\nReally more difficult than just hating Dario."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2127708085460279499-1.webp",
+      "width": 1400,
+      "height": 781,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 5,
+    "reposts": 1,
+    "likes": 39,
+    "bookmarks": 2,
+    "views": 3138
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 2033,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-05-20T19:37:06.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2057…",
+    "expanded_url": "http://x.com/i/article/2057179946351534080",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/kvDM29hgTL"
+   }
+  ]
+ },
+ "id_str": "2057183854444843202",
+ "text": "https://t.co/kvDM29hgTL",
+ "user": {
+  "id_str": "248951926",
+  "name": "Ahmad",
+  "screen_name": "TheAhmadOsman",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1831406651829559296/iMbSOxdP_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2057183854444843202"
+  ],
+  "editable_until_msecs": "1779309426000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 48,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHIyVs84WQAAKAAIAAAAADta0dgAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 790,
+    "original_img_url": "https://pbs.twimg.com/media/HIyVs84WQAAaZWR.jpg",
+    "original_img_width": 1975
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDU3MTc5OTQ2MzUxNTM0MDgw",
+  "preview_text": "You don't pick an inference engine first. You pick a hardware strategy, a workload shape, and a serving model. The engine follows.\nThat is the most useful way to think about LLM inference engines.",
+  "rest_id": "2057179946351534080",
+  "title": "Inference Engines for LLMs & Local AI Hardware (2026 Edition)"
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

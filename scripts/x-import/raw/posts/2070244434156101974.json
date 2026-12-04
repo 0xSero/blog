@@ -1,0 +1,336 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 72,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-06-25T20:35:11.000Z",
+ "display_text_range": [
+  0,
+  280
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/q66F9OCcgj",
+    "expanded_url": "https://x.com/loktar00/status/2070244434156101974/photo/1",
+    "indices": [
+     281,
+     304
+    ],
+    "url": "https://t.co/q66F9OCcgj"
+   }
+  ]
+ },
+ "id_str": "2070244434156101974",
+ "text": "Since yesterday all Blackwells went up at Microcenter.. \n\n4500 32gb went up $400 \n5000 48gb went up $900 in my store,\n\nIt's store based currently.. in Ohio for example the 5000 pro is $6999 and the 72gb card is now $8799.\n\nThe Spark will go up after the sale I have no doubt about https://t.co/q66F9OCcgj",
+ "user": {
+  "id_str": "1598199015375601665",
+  "name": "Loktar 🇺🇸",
+  "screen_name": "loktar00",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2031500203623165952/4PnxlHRa_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2070244434156101974"
+  ],
+  "editable_until_msecs": "1782423311000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/q66F9OCcgj",
+   "expanded_url": "https://x.com/loktar00/status/2070244434156101974/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    281,
+    304
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HLr7ARpXAAAszyV.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 552,
+      "w": 986,
+      "x": 0,
+      "y": 241
+     },
+     {
+      "h": 986,
+      "w": 986,
+      "x": 0,
+      "y": 24
+     },
+     {
+      "h": 1124,
+      "w": 986,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 1218,
+      "w": 609,
+      "x": 91,
+      "y": 0
+     },
+     {
+      "h": 1218,
+      "w": 986,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1218,
+    "width": 986
+   },
+   "sizes": {
+    "large": {
+     "h": 1218,
+     "resize": "fit",
+     "w": 986
+    },
+    "medium": {
+     "h": 1200,
+     "resize": "fit",
+     "w": 971
+    },
+    "small": {
+     "h": 680,
+     "resize": "fit",
+     "w": 550
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/q66F9OCcgj"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 552,
+     "w": 986,
+     "x": 0,
+     "y": 241
+    },
+    {
+     "h": 986,
+     "w": 986,
+     "x": 0,
+     "y": 24
+    },
+    {
+     "h": 1124,
+     "w": 986,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 1218,
+     "w": 609,
+     "x": 91,
+     "y": 0
+    },
+    {
+     "h": 1218,
+     "w": 986,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/loktar00/status/2070244434156101974/photo/1",
+   "url": "https://pbs.twimg.com/media/HLr7ARpXAAAszyV.jpg",
+   "width": 986,
+   "height": 1218
+  }
+ ],
+ "conversation_count": 20,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 329,
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 74,
+  "retweet_count": 12,
+  "created_at": "2026-06-24T03:21:10.000Z",
+  "display_text_range": [
+   0,
+   254
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/TEx0MRjrHE",
+     "expanded_url": "https://x.com/loktar00/status/2069621830969704954/photo/1",
+     "indices": [
+      255,
+      278
+     ],
+     "url": "https://t.co/TEx0MRjrHE"
+    }
+   ]
+  },
+  "id_str": "2069621830969704954",
+  "text": "Crazy turn of events with Microcenter, the DGX Spark has actually dropped to $3999. \n\nKept hearing sparks would go up, and they've in fact gone down by $500 and there's more stock. I'm just going to say it something is up with the spark and the marketing https://t.co/TEx0MRjrHE",
+  "user": {
+   "id_str": "1598199015375601665",
+   "name": "Loktar 🇺🇸",
+   "screen_name": "loktar00",
+   "is_blue_verified": true,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/2031500203623165952/4PnxlHRa_normal.jpg"
+  },
+  "edit_control": {
+   "initial_tweet_id": "2069621672101982530",
+   "edit_tweet_ids": [
+    "2069621672101982530",
+    "2069621830969704954"
+   ],
+   "editable_until_msecs": "1782274832000",
+   "edits_remaining": "4",
+   "is_edit_eligible": false
+  },
+  "mediaDetails": [
+   {
+    "display_url": "pic.x.com/TEx0MRjrHE",
+    "expanded_url": "https://x.com/loktar00/status/2069621830969704954/photo/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     255,
+     278
+    ],
+    "media_url_https": "https://pbs.twimg.com/media/HLjFcyRXAAA9AYC.jpg",
+    "original_info": {
+     "focus_rects": [
+      {
+       "h": 565,
+       "w": 1009,
+       "x": 0,
+       "y": 302
+      },
+      {
+       "h": 1009,
+       "w": 1009,
+       "x": 0,
+       "y": 80
+      },
+      {
+       "h": 1150,
+       "w": 1009,
+       "x": 0,
+       "y": 9
+      },
+      {
+       "h": 1231,
+       "w": 616,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 1231,
+       "w": 1009,
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "height": 1231,
+     "width": 1009
+    },
+    "sizes": {
+     "large": {
+      "h": 1231,
+      "resize": "fit",
+      "w": 1009
+     },
+     "medium": {
+      "h": 1200,
+      "resize": "fit",
+      "w": 984
+     },
+     "small": {
+      "h": 680,
+      "resize": "fit",
+      "w": 557
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "photo",
+    "url": "https://t.co/TEx0MRjrHE"
+   }
+  ],
+  "photos": [
+   {
+    "backgroundColor": {
+     "red": 204,
+     "green": 214,
+     "blue": 221
+    },
+    "cropCandidates": [
+     {
+      "h": 565,
+      "w": 1009,
+      "x": 0,
+      "y": 302
+     },
+     {
+      "h": 1009,
+      "w": 1009,
+      "x": 0,
+      "y": 80
+     },
+     {
+      "h": 1150,
+      "w": 1009,
+      "x": 0,
+      "y": 9
+     },
+     {
+      "h": 1231,
+      "w": 616,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 1231,
+      "w": 1009,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "expandedUrl": "https://x.com/loktar00/status/2069621830969704954/photo/1",
+    "url": "https://pbs.twimg.com/media/HLjFcyRXAAA9AYC.jpg",
+    "width": 1009,
+    "height": 1231
+   }
+  ],
+  "isEdited": true,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false,
+ "note_tweet": {
+  "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMDcwMjQ0NDM0MDc2MzY4ODk2"
+ }
+}

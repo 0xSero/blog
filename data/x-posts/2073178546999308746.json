@@ -1,0 +1,46 @@
+{
+  "id": "2073178546999308746",
+  "url": "https://x.com/0xSero/status/2073178546999308746",
+  "createdAt": "2026-07-03T22:54:18.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "How can we step over the ill and dying everyday? \n\nDo we have no shame?"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2073178546999308746-1.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    },
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2073178546999308746-2.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 35,
+    "reposts": 2,
+    "likes": 141,
+    "bookmarks": 10,
+    "views": 25767
+  }
+}

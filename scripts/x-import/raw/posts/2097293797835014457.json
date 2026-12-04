@@ -1,0 +1,46 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 18,
+ "lang": "en",
+ "created_at": "2026-09-08T11:59:41.000Z",
+ "display_text_range": [
+  0,
+  29
+ ],
+ "entities": {},
+ "id_str": "2097293797835014457",
+ "text": "\"Evil can solve my problems.\"",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2097293797835014457"
+  ],
+  "editable_until_msecs": "1788872381000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 5,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

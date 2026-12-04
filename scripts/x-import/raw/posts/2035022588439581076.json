@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 3677,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-03-20T15:56:08.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2034…",
+    "expanded_url": "http://x.com/i/article/2034961360191098880",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/txDnDa0Flf"
+   }
+  ]
+ },
+ "id_str": "2035022588439581076",
+ "text": "https://t.co/txDnDa0Flf",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2035022588439581076"
+  ],
+  "editable_until_msecs": "1774025768000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 176,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHD2ymPFW0AAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 426,
+    "original_img_url": "https://pbs.twimg.com/media/HD2ymPFW0AAol2W.jpg",
+    "original_img_width": 1065
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDM0OTYxMzYwMTkxMDk4ODgw",
+  "preview_text": "This article is my mission statement, and a commitment for the next decade of my life. \n \nWhat's on the Horizon\nThis article will sound like a schizo ramble, so prepare.\nTo start off I want to state",
+  "rest_id": "2034961360191098880",
+  "title": "Open Source must win. "
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 16,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-11-11T04:27:48.000Z",
+ "display_text_range": [
+  0,
+  91
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/GHpdM3Sqd5",
+    "expanded_url": "https://x.com/0xSero/status/2120372901190996389/photo/1",
+    "indices": [
+     92,
+     115
+    ],
+    "url": "https://t.co/GHpdM3Sqd5"
+   }
+  ]
+ },
+ "id_str": "2120372901190996389",
+ "text": "But preferring a glorious death to a life of defilement, he went forward of his own accord… https://t.co/GHpdM3Sqd5",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2120372901190996389"
+  ],
+  "editable_until_msecs": "1794374868000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/GHpdM3Sqd5",
+   "expanded_url": "https://x.com/0xSero/status/2120372901190996389/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    92,
+    115
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HW0T6gSa8AAt7Bi.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 683,
+      "w": 1220,
+      "x": 0,
+      "y": 55
+     },
+     {
+      "h": 812,
+      "w": 812,
+      "x": 173,
+      "y": 0
+     },
+     {
+      "h": 812,
+      "w": 712,
+      "x": 223,
+      "y": 0
+     },
+     {
+      "h": 812,
+      "w": 406,
+      "x": 376,
+      "y": 0
+     },
+     {
+      "h": 812,
+      "w": 1220,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 812,
+    "width": 1220
+   },
+   "sizes": {
+    "large": {
+     "h": 812,
+     "resize": "fit",
+     "w": 1220
+    },
+    "medium": {
+     "h": 799,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 453,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/GHpdM3Sqd5"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 683,
+     "w": 1220,
+     "x": 0,
+     "y": 55
+    },
+    {
+     "h": 812,
+     "w": 812,
+     "x": 173,
+     "y": 0
+    },
+    {
+     "h": 812,
+     "w": 712,
+     "x": 223,
+     "y": 0
+    },
+    {
+     "h": 812,
+     "w": 406,
+     "x": 376,
+     "y": 0
+    },
+    {
+     "h": 812,
+     "w": 1220,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2120372901190996389/photo/1",
+   "url": "https://pbs.twimg.com/media/HW0T6gSa8AAt7Bi.jpg",
+   "width": 1220,
+   "height": 812
+  }
+ ],
+ "conversation_count": 1,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

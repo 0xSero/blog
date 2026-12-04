@@ -1,0 +1,41 @@
+{
+  "id": "2027104794289263104",
+  "url": "https://x.com/factory/status/2027104794289263104",
+  "createdAt": "2026-02-26T19:33:39.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Factory",
+    "handle": "factory",
+    "avatar": "/static/images/x/avatars/factory.webp",
+    "verified": true,
+    "business": true
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Droids can now pursue goals autonomously over multi-day horizons. You describe what you want, approve the plan, and come back to finished work.\n\nWe call these Missions."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/2027104794289263104-1-poster.webp",
+      "width": 1280,
+      "height": 720,
+      "src": "/static/videos/x/2027104794289263104-1.mp4",
+      "durationMs": 6047,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 49,
+    "reposts": null,
+    "likes": 878,
+    "bookmarks": null,
+    "views": null
+  }
+}

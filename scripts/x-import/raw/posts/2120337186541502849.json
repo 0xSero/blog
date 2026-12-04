@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 89,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-11-11T02:05:53.000Z",
+ "display_text_range": [
+  0,
+  136
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/r77iDhLe1S",
+    "expanded_url": "https://x.com/0xSero/status/2120337186541502849/photo/1",
+    "indices": [
+     137,
+     160
+    ],
+    "url": "https://t.co/r77iDhLe1S"
+   }
+  ]
+ },
+ "id_str": "2120337186541502849",
+ "text": "I tell you, I will not drink from this fruit of the vine from now on until that day when I drink it new with you in my Father’s kingdom. https://t.co/r77iDhLe1S",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2120337186541502849"
+  ],
+  "editable_until_msecs": "1794366353000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/r77iDhLe1S",
+   "expanded_url": "https://x.com/0xSero/status/2120337186541502849/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    137,
+    160
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HWzzYXmaAAEjxOR.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 722,
+      "w": 1290,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 1290,
+      "w": 1290,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 1471,
+      "w": 1290,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 1878,
+      "w": 939,
+      "x": 351,
+      "y": 0
+     },
+     {
+      "h": 1878,
+      "w": 1290,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1878,
+    "width": 1290
+   },
+   "sizes": {
+    "large": {
+     "h": 1878,
+     "resize": "fit",
+     "w": 1290
+    },
+    "medium": {
+     "h": 1200,
+     "resize": "fit",
+     "w": 824
+    },
+    "small": {
+     "h": 680,
+     "resize": "fit",
+     "w": 467
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/r77iDhLe1S"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 722,
+     "w": 1290,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 1290,
+     "w": 1290,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 1471,
+     "w": 1290,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 1878,
+     "w": 939,
+     "x": 351,
+     "y": 0
+    },
+    {
+     "h": 1878,
+     "w": 1290,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2120337186541502849/photo/1",
+   "url": "https://pbs.twimg.com/media/HWzzYXmaAAEjxOR.jpg",
+   "width": 1290,
+   "height": 1878
+  }
+ ],
+ "conversation_count": 7,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

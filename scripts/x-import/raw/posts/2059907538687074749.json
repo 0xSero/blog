@@ -1,0 +1,344 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 254,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-05-28T08:00:03.000Z",
+ "display_text_range": [
+  0,
+  263
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/BnHTmfgkzt",
+    "expanded_url": "https://x.com/0xSero/status/2059907538687074749/photo/1",
+    "indices": [
+     264,
+     287
+    ],
+    "url": "https://t.co/BnHTmfgkzt"
+   }
+  ]
+ },
+ "id_str": "2059907538687074749",
+ "text": "Dense models like Gemma-4-31B &amp; Qwen-3.6-27B can be just as intelligent as something like Kimi \n\nFor every token generated the entire model is active and computing. Unlike MoEs which on average only activate 8% of the model. \n\nThe tradeoff is speed vs smarts. https://t.co/BnHTmfgkzt",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2059907538687074749"
+  ],
+  "editable_until_msecs": "1779958803000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/BnHTmfgkzt",
+   "expanded_url": "https://x.com/0xSero/status/2059907538687074749/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    264,
+    287
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HJZC_HBWYAEQlnc.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 706,
+      "w": 1260,
+      "x": 0,
+      "y": 139
+     },
+     {
+      "h": 845,
+      "w": 845,
+      "x": 364,
+      "y": 0
+     },
+     {
+      "h": 845,
+      "w": 741,
+      "x": 416,
+      "y": 0
+     },
+     {
+      "h": 845,
+      "w": 423,
+      "x": 575,
+      "y": 0
+     },
+     {
+      "h": 845,
+      "w": 1260,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 845,
+    "width": 1260
+   },
+   "sizes": {
+    "large": {
+     "h": 845,
+     "resize": "fit",
+     "w": 1260
+    },
+    "medium": {
+     "h": 805,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 456,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/BnHTmfgkzt"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 706,
+     "w": 1260,
+     "x": 0,
+     "y": 139
+    },
+    {
+     "h": 845,
+     "w": 845,
+     "x": 364,
+     "y": 0
+    },
+    {
+     "h": 845,
+     "w": 741,
+     "x": 416,
+     "y": 0
+    },
+    {
+     "h": 845,
+     "w": 423,
+     "x": 575,
+     "y": 0
+    },
+    {
+     "h": 845,
+     "w": 1260,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2059907538687074749/photo/1",
+   "url": "https://pbs.twimg.com/media/HJZC_HBWYAEQlnc.jpg",
+   "width": 1260,
+   "height": 845
+  }
+ ],
+ "conversation_count": 19,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 80,
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 13,
+  "retweet_count": 7,
+  "created_at": "2026-05-28T07:22:17.000Z",
+  "display_text_range": [
+   0,
+   285
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/Kawq8ckfly",
+     "expanded_url": "https://x.com/witcheer/status/2059898036348764626/video/1",
+     "indices": [
+      286,
+      309
+     ],
+     "url": "https://t.co/Kawq8ckfly"
+    }
+   ]
+  },
+  "id_str": "2059898036348764626",
+  "text": "~ why MoE models feel faster ~\n\ntested Qwen3.6-35B-A3B (MoE, 3B active) vs Qwen3.6-27B (dense)\nsame quant (Q4_K_M), RTX 5090 32GB\n\n&gt;prompt processing: 2.4x faster across all context lengths\n&gt;text generation: 271 vs 77 t/s → 3.5x\n\nbut both degrade ~17% at 16K context. this is due https://t.co/Kawq8ckfly",
+  "user": {
+   "id_str": "1452919031846117384",
+   "name": "witcheer",
+   "screen_name": "witcheer",
+   "is_blue_verified": true,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/2057938653217701888/2uzVsJ5p_normal.jpg",
+   "highlighted_label": {
+    "badge": {
+     "url": "https://pbs.twimg.com/profile_images/1816254738234761216/TX7TW-Mp_bigger.jpg"
+    },
+    "description": "Nous Research",
+    "url": {
+     "url": "https://twitter.com/NousResearch",
+     "url_type": "DeepLink"
+    },
+    "user_label_display_type": "Badge",
+    "user_label_type": "BusinessLabel"
+   }
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2059898036348764626"
+   ],
+   "editable_until_msecs": "1779956537000",
+   "edits_remaining": "5",
+   "is_edit_eligible": false
+  },
+  "mediaDetails": [
+   {
+    "additional_media_info": {},
+    "display_url": "pic.x.com/Kawq8ckfly",
+    "expanded_url": "https://x.com/witcheer/status/2059898036348764626/video/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     286,
+     309
+    ],
+    "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2059896935222214656/img/rRSIuEFUZytkzzab.jpg",
+    "original_info": {
+     "focus_rects": [],
+     "height": 674,
+     "width": 1200
+    },
+    "sizes": {
+     "large": {
+      "h": 674,
+      "resize": "fit",
+      "w": 1200
+     },
+     "medium": {
+      "h": 674,
+      "resize": "fit",
+      "w": 1200
+     },
+     "small": {
+      "h": 382,
+      "resize": "fit",
+      "w": 680
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "video",
+    "url": "https://t.co/Kawq8ckfly",
+    "video_info": {
+     "aspect_ratio": [
+      600,
+      337
+     ],
+     "duration_millis": 18048,
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2059896935222214656/pl/e8viH_SeSqmi4_Vu.m3u8?v=cfc"
+      },
+      {
+       "bitrate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/480x270/W-hHtKFxbC2NKzFH.mp4"
+      },
+      {
+       "bitrate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/640x360/f1mtvu7hleKGMNLp.mp4"
+      },
+      {
+       "bitrate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/1200x674/6TOQJLX3A5wGNbt4.mp4"
+      }
+     ]
+    }
+   }
+  ],
+  "photos": [],
+  "video": {
+   "aspectRatio": [
+    600,
+    337
+   ],
+   "contentType": "media_entity",
+   "durationMs": 18048,
+   "mediaAvailability": {
+    "status": "available"
+   },
+   "poster": "https://pbs.twimg.com/amplify_video_thumb/2059896935222214656/img/rRSIuEFUZytkzzab.jpg",
+   "variants": [
+    {
+     "type": "application/x-mpegURL",
+     "src": "https://video.twimg.com/amplify_video/2059896935222214656/pl/e8viH_SeSqmi4_Vu.m3u8?v=cfc"
+    },
+    {
+     "type": "video/mp4",
+     "src": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/480x270/W-hHtKFxbC2NKzFH.mp4"
+    },
+    {
+     "type": "video/mp4",
+     "src": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/640x360/f1mtvu7hleKGMNLp.mp4"
+    },
+    {
+     "type": "video/mp4",
+     "src": "https://video.twimg.com/amplify_video/2059896935222214656/vid/avc1/1200x674/6TOQJLX3A5wGNbt4.mp4"
+    }
+   ],
+   "videoId": {
+    "type": "tweet",
+    "id": "2059898036348764626"
+   },
+   "viewCount": 0
+  },
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

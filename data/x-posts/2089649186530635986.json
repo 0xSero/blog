@@ -1,0 +1,39 @@
+{
+  "id": "2089649186530635986",
+  "url": "https://x.com/0xSero/status/2089649186530635986",
+  "createdAt": "2026-08-18T09:42:44.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "\"For the good that I would I do not: but the evil which I would not, that I do.\n\nNow if I do that I would not, it is no more I that do it, but sin that dwelleth in me.\""
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2089649186530635986-1.webp",
+      "width": 1000,
+      "height": 752,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 1,
+    "reposts": null,
+    "likes": 21,
+    "bookmarks": 2,
+    "views": 2420
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 44074,
+ "lang": "en",
+ "created_at": "2026-06-25T13:18:51.000Z",
+ "display_text_range": [
+  0,
+  261
+ ],
+ "entities": {},
+ "id_str": "2070134629051363371",
+ "text": "Memory price hikes have finally started hitting Apple. Today, they raised some base prices:\n\nMacbook Neo: $599 -&gt; $699\nMacbook Air: $1099 -&gt; $1299\nMacbook Pro: $1699 -&gt; $1999\nMac Studio: $1999 -&gt; $2499\niPad Air $599 - $749\niPad Pro: $999 -&gt; $1199",
+ "user": {
+  "id_str": "29873662",
+  "name": "Marques Brownlee",
+  "screen_name": "MKBHD",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1990855181785759745/CP3H7WsL_normal.jpg"
+ },
+ "edit_control": {
+  "initial_tweet_id": "2070134402504442013",
+  "edit_tweet_ids": [
+   "2070134402504442013",
+   "2070134629051363371"
+  ],
+  "editable_until_msecs": "1782397077000",
+  "edits_remaining": "4",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 1164,
+ "news_action_type": "conversation",
+ "isEdited": true,
+ "isStaleEdit": false,
+ "previous_counts": {
+  "favorite_count": 94,
+  "quote_count": 1,
+  "reply_count": 7,
+  "retweet_count": 6
+ }
+}

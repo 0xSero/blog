@@ -1,0 +1,223 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 32,
+ "lang": "en",
+ "created_at": "2026-06-11T07:28:30.000Z",
+ "display_text_range": [
+  0,
+  58
+ ],
+ "entities": {},
+ "id_str": "2064973029751328906",
+ "text": "I have had a formative life experience.\n\nThank you Claude.",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2064973029751328906"
+  ],
+  "editable_until_msecs": "1781166510000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 6,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 39,
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 3,
+  "retweet_count": 0,
+  "created_at": "2026-06-11T05:02:48.000Z",
+  "display_text_range": [
+   0,
+   51
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/vRZp5XX3jr",
+     "expanded_url": "https://x.com/0xSero/status/2064936364324405485/photo/1",
+     "indices": [
+      52,
+      75
+     ],
+     "url": "https://t.co/vRZp5XX3jr"
+    }
+   ]
+  },
+  "id_str": "2064936364324405485",
+  "text": "Going down the rabbit hole, let's see what happens. https://t.co/vRZp5XX3jr",
+  "user": {
+   "id_str": "1341331548566654977",
+   "name": "0xSero",
+   "screen_name": "0xSero",
+   "is_blue_verified": true,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+   "highlighted_label": {
+    "badge": {
+     "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+    },
+    "description": "EXO Labs",
+    "url": {
+     "url": "https://twitter.com/exolabs",
+     "url_type": "DeepLink"
+    },
+    "user_label_display_type": "Badge",
+    "user_label_type": "BusinessLabel"
+   }
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2064936364324405485"
+   ],
+   "editable_until_msecs": "1781157768000",
+   "edits_remaining": "5",
+   "is_edit_eligible": false
+  },
+  "mediaDetails": [
+   {
+    "display_url": "pic.x.com/vRZp5XX3jr",
+    "expanded_url": "https://x.com/0xSero/status/2064936364324405485/photo/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     52,
+     75
+    ],
+    "media_url_https": "https://pbs.twimg.com/media/HKggl-9WMAE1m6K.jpg",
+    "original_info": {
+     "focus_rects": [
+      {
+       "h": 840,
+       "w": 1500,
+       "x": 0,
+       "y": 529
+      },
+      {
+       "h": 1500,
+       "w": 1500,
+       "x": 0,
+       "y": 199
+      },
+      {
+       "h": 1710,
+       "w": 1500,
+       "x": 0,
+       "y": 94
+      },
+      {
+       "h": 1998,
+       "w": 999,
+       "x": 50,
+       "y": 0
+      },
+      {
+       "h": 1998,
+       "w": 1500,
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "height": 1998,
+     "width": 1500
+    },
+    "sizes": {
+     "large": {
+      "h": 1998,
+      "resize": "fit",
+      "w": 1500
+     },
+     "medium": {
+      "h": 1200,
+      "resize": "fit",
+      "w": 901
+     },
+     "small": {
+      "h": 680,
+      "resize": "fit",
+      "w": 511
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "photo",
+    "url": "https://t.co/vRZp5XX3jr"
+   }
+  ],
+  "photos": [
+   {
+    "backgroundColor": {
+     "red": 204,
+     "green": 214,
+     "blue": 221
+    },
+    "cropCandidates": [
+     {
+      "h": 840,
+      "w": 1500,
+      "x": 0,
+      "y": 529
+     },
+     {
+      "h": 1500,
+      "w": 1500,
+      "x": 0,
+      "y": 199
+     },
+     {
+      "h": 1710,
+      "w": 1500,
+      "x": 0,
+      "y": 94
+     },
+     {
+      "h": 1998,
+      "w": 999,
+      "x": 50,
+      "y": 0
+     },
+     {
+      "h": 1998,
+      "w": 1500,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "expandedUrl": "https://x.com/0xSero/status/2064936364324405485/photo/1",
+    "url": "https://pbs.twimg.com/media/HKggl-9WMAE1m6K.jpg",
+    "width": 1500,
+    "height": 1998
+   }
+  ],
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2074870153267818638",
+  "url": "https://x.com/0xSero/status/2074870153267818638",
+  "createdAt": "2026-07-08T14:56:08.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "GLM-5.2 on 4x 6000s in ZCode\n\n/goal build a nintendo ds emulator in C++, do not use a ready made emulator. Don't stop until you can run the Mario 64 DS rom."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/2074870153267818638-1-poster.webp",
+      "width": 652,
+      "height": 360,
+      "src": "/static/videos/x/2074870153267818638-1.mp4",
+      "durationMs": 46755,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 23,
+    "reposts": 13,
+    "likes": 317,
+    "bookmarks": 95,
+    "views": 39610
+  }
+}

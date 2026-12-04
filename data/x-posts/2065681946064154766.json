@@ -1,0 +1,111 @@
+{
+  "id": "2065681946064154766",
+  "url": "https://x.com/0xSero/status/2065681946064154766",
+  "createdAt": "2026-06-13T06:25:29.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "State of Local AI #1\n\n———\n\nIn lieu of Fable ban. \n\nHere’s the best LLMs of the week to run on your hardware. \n\n—— 4-8gb vram/ram 500$\n\n- Gemma-4-qat "
+    },
+    {
+      "href": "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF",
+      "t": "link",
+      "v": "huggingface.co/unsloth/gemma-…"
+    },
+    {
+      "t": "text",
+      "v": " I had someone mention it’s very good for subagent stuff \n\n—— 8-16gb vram/ram < 1k usd \n\n- Gemma-12B "
+    },
+    {
+      "href": "https://huggingface.co/google/gemma-4-12B-it",
+      "t": "link",
+      "v": "huggingface.co/google/gemma-4…"
+    },
+    {
+      "t": "text",
+      "v": " without a doubt the smartest model of its size\n\n—— 16-32gb Apple/Strix halo 1-2k usd\n\n- Diffusion Gemma26B "
+    },
+    {
+      "href": "https://huggingface.co/google/diffusiongemma-26B-A4B-it",
+      "t": "link",
+      "v": "huggingface.co/google/diffusi…"
+    },
+    {
+      "t": "text",
+      "v": "\n\n- on 1x 6000 it’s eating up to 600 tok/s\n- smallest smart MoE we have \n- lots of world knowledge \n- easy to run \n\n—— 32-96gb ram/vram (2-10k usd)\n\n- nex-n2-mini "
+    },
+    {
+      "href": "https://huggingface.co/nex-agi/Nex-N2-mini",
+      "t": "link",
+      "v": "huggingface.co/nex-agi/Nex-N2…"
+    },
+    {
+      "t": "text",
+      "v": " builds on qwen3.6-35B and seems to do really well\n\n- qwopus-27B "
+    },
+    {
+      "href": "https://huggingface.co/Jackrong/Qwopus3.6-27B-v2-MTP-GGUF",
+      "t": "link",
+      "v": "huggingface.co/Jackrong/Qwopu…"
+    },
+    {
+      "t": "text",
+      "v": " this model topped a lot of our benchmarks at "
+    },
+    {
+      "href": "http://local.ai",
+      "t": "link",
+      "v": "local.ai"
+    },
+    {
+      "t": "text",
+      "v": " \n\n—— 384gb vram (10-50K usd) \n\n- "
+    },
+    {
+      "href": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+      "t": "link",
+      "v": "huggingface.co/MiniMaxAI/Mini…"
+    },
+    {
+      "t": "text",
+      "v": " 23B means it’s close to qwen3.6-27B per token, while also have a lot of specialisation.\n\n- fast inference \n- top open weight model on AA \n\n—— 768gb-1TB \n\n- "
+    },
+    {
+      "href": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+      "t": "link",
+      "v": "huggingface.co/moonshotai/Kim…"
+    },
+    {
+      "t": "text",
+      "v": "\n\nKimi has always been a top player here and their last model cuts speed and cost down by 30% \n- great vision support \n- first coder model by moonshot \n\n———\n\nTop models: \n\n1. Qwen3.6-35B \n2. Qwen3.6-27B \n3. Step-3.7-Flash \n4. Minimax-M3\n5. Deepseek-v4-flash \n\n———\n\nBudget sweet spots: \n\n#1 - 1K usd \n\nSingle 3090 / Mac mini / Intel arc b70 / AMD\n\n- Qwen / Gemma\n\n#2 - 5k usd \n\nDGX Spark / Mac m5 max / 4x 3090\n\n- qwen / Gemma step and deepseek flash\n\n#3 - 12k usd \n\nRTX Pro 6000 / Mac Ultra / 2x Spark / 8x 3090 \n\nDs4-flash / step-3.7-Flash and above \n\n#4 - 24k usd\n\n2x 6000 / 2x Mac Ultra / 4x Spark / Mix\n\nSame as above \n\n#5 - 50k usd \n\n4x 6000 / 4x Max Ultra / 12x Spark / 2 H100\n\nMinimax-m3 / nex-n2-pro / step-3.7-flash\n\n#6 - 100k usd\n\nGB300 station / 8x 6000 / 4x H200 / Mix \n\nGLM-5.2 / Kimi-K2.7 \n\n———\n\nLet’s keep the Internet free thanks for reading"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2065681946064154766-1.webp",
+      "width": 1400,
+      "height": 560,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 64,
+    "reposts": 99,
+    "likes": 909,
+    "bookmarks": 856,
+    "views": 54891
+  }
+}

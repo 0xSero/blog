@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 939,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-04-03T10:22:53.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2040…",
+    "expanded_url": "http://x.com/i/article/2040001201018650624",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/WTYGSnMJ1h"
+   }
+  ]
+ },
+ "id_str": "2040012153885761973",
+ "text": "https://t.co/WTYGSnMJ1h",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2040012153885761973"
+  ],
+  "editable_until_msecs": "1775215373000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 47,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHE+ULs4bsAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 1536,
+    "original_img_url": "https://pbs.twimg.com/media/HE-ULs4bsAAE6Ko.jpg",
+    "original_img_width": 3840
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDQwMDAxMjAxMDE4NjUwNjI0",
+  "preview_text": "How to set up Factory Droid with any model\nBring your own keys, route through a local proxy, or point at a self-hosted endpoint.\nDroid lets you swap in any LLM that speaks the Anthropic, Responses, or",
+  "rest_id": "2040001201018650624",
+  "title": "Free Droid for all."
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

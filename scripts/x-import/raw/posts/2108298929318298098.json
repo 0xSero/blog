@@ -1,0 +1,347 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 6,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-10-08T20:50:09.000Z",
+ "display_text_range": [
+  0,
+  64
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/lq1CzdVCKz",
+    "expanded_url": "https://x.com/Nateemerson/status/2108298929318298098/photo/1",
+    "indices": [
+     65,
+     88
+    ],
+    "url": "https://t.co/lq1CzdVCKz"
+   }
+  ]
+ },
+ "id_str": "2108298929318298098",
+ "text": "Sero got to me just in time to save me from a boring Ubuntu LTS… https://t.co/lq1CzdVCKz",
+ "user": {
+  "id_str": "15475546",
+  "name": "Nate",
+  "screen_name": "Nateemerson",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1566144856619003904/X29sEDDM_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2108298929318298098"
+  ],
+  "editable_until_msecs": "1791496209000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/lq1CzdVCKz",
+   "expanded_url": "https://x.com/Nateemerson/status/2108298929318298098/photo/1",
+   "ext_alt_text": "Photo of monitor showing Omarchy installer with “Installed Omarchy in 1m2s”",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    65,
+    88
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HUIuszLX0AAtdpa.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 1331,
+      "w": 2376,
+      "x": 0,
+      "y": 107
+     },
+     {
+      "h": 1686,
+      "w": 1686,
+      "x": 285,
+      "y": 0
+     },
+     {
+      "h": 1686,
+      "w": 1479,
+      "x": 389,
+      "y": 0
+     },
+     {
+      "h": 1686,
+      "w": 843,
+      "x": 707,
+      "y": 0
+     },
+     {
+      "h": 1686,
+      "w": 2376,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1686,
+    "width": 2376
+   },
+   "sizes": {
+    "large": {
+     "h": 1453,
+     "resize": "fit",
+     "w": 2048
+    },
+    "medium": {
+     "h": 852,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 483,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/lq1CzdVCKz"
+  }
+ ],
+ "photos": [
+  {
+   "accessibilityLabel": "Photo of monitor showing Omarchy installer with “Installed Omarchy in 1m2s”",
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 1331,
+     "w": 2376,
+     "x": 0,
+     "y": 107
+    },
+    {
+     "h": 1686,
+     "w": 1686,
+     "x": 285,
+     "y": 0
+    },
+    {
+     "h": 1686,
+     "w": 1479,
+     "x": 389,
+     "y": 0
+    },
+    {
+     "h": 1686,
+     "w": 843,
+     "x": 707,
+     "y": 0
+    },
+    {
+     "h": 1686,
+     "w": 2376,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/Nateemerson/status/2108298929318298098/photo/1",
+   "url": "https://pbs.twimg.com/media/HUIuszLX0AAtdpa.jpg",
+   "width": 2376,
+   "height": 1686
+  }
+ ],
+ "conversation_count": 1,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 3,
+  "in_reply_to_screen_name": "0xSero",
+  "in_reply_to_status_id_str": "2108184356762091584",
+  "in_reply_to_user_id_str": "1341331548566654977",
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 3,
+  "retweet_count": 0,
+  "created_at": "2026-10-08T18:16:03.000Z",
+  "display_text_range": [
+   8,
+   212
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/g3a72UmYOR",
+     "expanded_url": "https://x.com/Nateemerson/status/2108260146195407081/photo/1",
+     "indices": [
+      213,
+      236
+     ],
+     "url": "https://t.co/g3a72UmYOR"
+    }
+   ],
+   "user_mentions": [
+    {
+     "id_str": "1341331548566654977",
+     "indices": [
+      0,
+      7
+     ],
+     "name": "0xSero",
+     "screen_name": "0xSero"
+    }
+   ]
+  },
+  "id_str": "2108260146195407081",
+  "text": "@0xSero Installing OSes on my new build today…was gonna go Ubuntu LTS for stability and standards’ sake….can I be of use with Ubuntu LTS or are you gonna convince me to switch to an Omarchy ISO at the final hour? https://t.co/g3a72UmYOR",
+  "user": {
+   "id_str": "15475546",
+   "name": "Nate",
+   "screen_name": "Nateemerson",
+   "is_blue_verified": true,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/1566144856619003904/X29sEDDM_normal.jpg"
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2108260146195407081"
+   ],
+   "editable_until_msecs": "1791486963000",
+   "edits_remaining": "5",
+   "is_edit_eligible": false
+  },
+  "mediaDetails": [
+   {
+    "display_url": "pic.x.com/g3a72UmYOR",
+    "expanded_url": "https://x.com/Nateemerson/status/2108260146195407081/photo/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     213,
+     236
+    ],
+    "media_url_https": "https://pbs.twimg.com/media/HUILbAsXkAA8nJ_.jpg",
+    "original_info": {
+     "focus_rects": [
+      {
+       "h": 1693,
+       "w": 3024,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 3024,
+       "w": 3024,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 3447,
+       "w": 3024,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 4032,
+       "w": 2016,
+       "x": 907,
+       "y": 0
+      },
+      {
+       "h": 4032,
+       "w": 3024,
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "height": 4032,
+     "width": 3024
+    },
+    "sizes": {
+     "large": {
+      "h": 2048,
+      "resize": "fit",
+      "w": 1536
+     },
+     "medium": {
+      "h": 1200,
+      "resize": "fit",
+      "w": 900
+     },
+     "small": {
+      "h": 680,
+      "resize": "fit",
+      "w": 510
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "photo",
+    "url": "https://t.co/g3a72UmYOR"
+   }
+  ],
+  "photos": [
+   {
+    "backgroundColor": {
+     "red": 204,
+     "green": 214,
+     "blue": 221
+    },
+    "cropCandidates": [
+     {
+      "h": 1693,
+      "w": 3024,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 3024,
+      "w": 3024,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 3447,
+      "w": 3024,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 4032,
+      "w": 2016,
+      "x": 907,
+      "y": 0
+     },
+     {
+      "h": 4032,
+      "w": 3024,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "expandedUrl": "https://x.com/Nateemerson/status/2108260146195407081/photo/1",
+    "url": "https://pbs.twimg.com/media/HUILbAsXkAA8nJ_.jpg",
+    "width": 3024,
+    "height": 4032
+   }
+  ],
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

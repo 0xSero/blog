@@ -1,0 +1,185 @@
+---
+title: "AI assisted coding, my experience."
+date: "2025-05-05T15:03:26.000Z"
+category: "Engineering"
+tags: ["AI","Coding"]
+draft: false
+summary: "AI-assisted coding has fundamentally transformed how I build software. After spending months deeply exploring and optimizing my workflow with tools like Cursor IDE and Claude Code, I've compiled…"
+images: ["/static/images/x/ai-assisted-coding-my-experience/og.jpg"]
+cover: "/static/images/x/ai-assisted-coding-my-experience/cover.webp"
+coverThumb: "/static/images/x/ai-assisted-coding-my-experience/cover-sm.webp"
+coverWidth: 1800
+coverHeight: 720
+readingMinutes: 5
+xId: "1919407597913821550"
+xUrl: "https://x.com/0xSero/status/1919407597913821550"
+xReposts: 1
+xLikes: 5
+xBookmarks: 5
+xViews: 698
+---
+
+## Mastering AI-Assisted Coding: The Ultimate Guide to Cursor &amp; Claude Code
+
+AI-assisted coding has fundamentally transformed how I build software. After spending months deeply exploring and optimizing my workflow with tools like Cursor IDE and Claude Code, I've compiled the essential techniques that have multiplied my productivity while preserving my fundamental coding skills.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/01.webp" width={1600} height={233} alt={""} />
+
+### The Context Window Game-Changer
+
+Understanding context windows is crucial for maximizing AI coding efficiency. Cursor's implementation of Claude 3.7 Sonnet offers approximately 48K tokens in standard mode, while Max mode provides a massive 200K token context window (though at additional cost of \$0.05 per prompt and per tool call).
+
+For reference, a typical 200-line React component consumes about 1,500 tokens, while a Python file of similar length requires approximately 1,700 tokens. This means you can comfortably fit multiple files within the standard context window, but should be strategic about which files you include.
+
+The golden rule I've found: keep individual files under 400 lines whenever possible, and break larger files into modules with clear responsibilities. For more complex projects/files/objects aim for less than 1k lines.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/02.webp" width={1600} height={499} alt={""} />
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/03.webp" width={1600} height={287} alt={""} />
+
+### Smart Context Management Techniques
+
+The single technique that transformed my Cursor workflow was learning to strategically manage context. Close all editor tabs first, then open only the most relevant files before adding them all to context using the slash (/) menu → "Reference Open Editors". This provides the AI with precisely the information it needs without overwhelming the context window.
+
+For large codebases, create a dedicated /docs/ai folder containing files that explain your:
+
+- Architecture approach
+- Coding standards
+- Component patterns
+- State management philosophy
+- API conventions
+- Testing strategy
+
+The AI will reference these documents automatically when generating code, ensuring consistency across your entire codebase.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/04.webp" width={1600} height={1234} alt={""} />
+
+### The Power of .cursor/rules
+
+One of Cursor's most underutilized features is the .cursor/rules file, which provides specific project rules that Cursor AI will follow when generating code. This is incredibly powerful for maintaining consistency.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/05.webp" width={798} height={486} alt={""} />
+
+Here's an example .cursor/rules file I use for React projects:
+
+<p><strong>UI and Styling:</strong><br />- Use Shadcn UI and Tailwind for components and styling<br />- Implement mobile-first responsive design<br />- Prefer function components over class components<br />- Use CSS modules for component-specific styles<br /><br /><strong>Performance:</strong><br />- Minimize 'use client' directives<br />- Favor React Server Components<br />- Wrap client components in Suspense with fallback<br />- Use dynamic loading for non-critical components<br />- Optimize images with next/image<br /><br /><strong>Architecture:</strong><br />- Use the repository pattern for data access<br />- Implement clean architecture with clear separation of concerns<br />- Keep components under 150 lines<br />- Extract complex logic to custom hooks</p>
+
+This ensures the AI consistently applies your preferred patterns and best practices without you having to repeat the same instructions.
+
+### @Docs Feature
+
+Cursor's @Docs feature is a game-changer for maintaining flow and improving AI code quality. This powerful capability lets you integrate external documentation directly into your AI interactions without constant context switching.
+
+The process is simple: provide a documentation link, Cursor indexes it, and you can reference it by typing @Doc or the document's name in your prompts. This keeps you focused on coding rather than tab-switching for reference material.
+
+Quick Setup Guide
+
+1. <strong>Add documentation</strong>: Type @ in Chat or Composer, select "Docs," enter a URL, and give it a name (e.g., "TensorFlow").
+2. <strong>Use in prompts</strong>: Reference documentation with @Name syntax: "Implement a custom loss function using @TensorFlow documentation."
+3. <strong>Manage sources</strong>: Find all documentation under Settings \> Features \> Docs. Cursor automatically re-indexes these periodically as they change.
+
+Cursor includes built-in documentation for many popular libraries and frameworks accessible via @LibraryName (like @React or @Python). You can extend this with specialized libraries, version-specific docs, or internal API documentation.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/06.webp" width={1600} height={588} alt={""} />
+
+### Unlocking Agent Mode
+
+Cursor's Agent mode (accessible via cmd + I or using the dropdown) is its most powerful feature. It continuously calls Claude until the goal has been achieved, searching files, gathering more context, running tests, and installing packages as needed.
+
+For maximum efficiency:
+
+1. Enable "Yolo mode" in settings to allow Cursor to run tests without asking for confirmation
+2. Create a new agent window periodically as longer conversations can cause Claude to forget earlier instructions
+3. Use specific phrases like "think hard" to trigger extended thinking for complex problem
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/07.webp" width={1600} height={820} alt={""} />
+
+### Claude Code: Command Line Mastery
+
+Claude Code provides similar capabilities but in a command-line environment. It operates directly in your terminal, understanding your project context and taking real actions with no need to manually add files to context.
+
+A great  trick I've found is using graduated "thinking" triggers:
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/08.webp" width={1600} height={205} alt={""} />
+
+Each level allocates progressively more thinking budget, allowing Claude to evaluate alternatives more thoroughly before taking action.
+
+For long sessions, use the /clear command frequently between tasks to reset the context window, which can become cluttered with irrelevant conversation, file contents, and commands.
+
+### AI-Optimized Architecture Patterns
+
+I've found that certain architectural patterns work exceptionally well with AI coding assistants:
+
+1. <strong>Reflection Pattern</strong>: Have the AI generate a solution, then review and critique its own code, refining it based on its self-evaluation.
+2. <strong>Tool Use Pattern</strong>: Enable the AI to interact with external tools and resources, accessing databases, performing web searches, or executing functions.
+3. <strong>Planning Pattern</strong>: Before implementation, have the AI create a detailed plan, then provide feedback before it proceeds with coding.
+4. <strong>Multiagent Pattern</strong>: Use "subagents" to verify details or investigate particular questions while preserving main context.
+
+These patterns enable more autonomous, efficient AI coding assistance that produces higher quality results.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/09.webp" width={1600} height={423} alt={""} />
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/10.webp" width={1600} height={240} alt={""} />
+
+### Test-Driven Development with AI
+
+AI coding assistants excel at generating tests, making TDD particularly effective:
+
+1. Have the AI generate test cases for your feature
+2. Implement the tests
+3. Ask the AI to write code that passes the tests
+4. Integrate the code and run the tests
+5. Get the AI to fix any failing tests
+6. Finalize the implementation
+
+Claude Code is especially effective for test-driven development, debugging complex issues, and large-scale refactoring.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/11.webp" width={1600} height={1334} alt={""} />
+
+### Project Structure Optimization
+
+Organizing your project files to maximize AI comprehension pays enormous dividends:
+
+1. Include your PRD (Product Requirements Document) as a Markdown file in your repository
+2. Use clear, descriptive file and directory names
+3. Keep related files close together in the directory structure
+4. Use .cursorignore to skip large files the AI should ignore
+
+### Preserving Your Coding Skills
+
+Using AI tools extensively raises valid concerns about skill atrophy. Here's my balanced approach:
+
+1. <strong>Schedule manual coding sessions</strong>: Set aside dedicated time for coding without AI assistance, focusing on algorithms, data structures, and system design.
+2. <strong>Implement core functionality manually</strong>: Critical security, performance, and business logic should still be written by you.
+3. <strong>Review ALL AI-generated code</strong>: Understand every line before accepting it, ask the AI to explain complex sections, and modify the code manually to ensure understanding.
+4. <strong>Regular challenges</strong>: Periodically solve coding problems without AI assistance to maintain your skills.
+5. <strong>Assessment framework</strong>: Track your progress by setting a baseline of skills, identifying areas for improvement, and creating targeted practice plans.
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/12.webp" width={1302} height={2048} alt={""} />
+
+### Workflow Strategies by Project Type
+
+Different project types benefit from customized AI workflows:
+
+Frontend Development
+
+1. Use AI to generate the project scaffold
+2. Manually design the component hierarchy
+3. Let AI generate component code, manually refine styling
+4. Use AI to implement state logic
+5. Manually design API integrations, use AI to implement calls
+6. Let AI generate test cases, manually add edge cases
+
+<Figure src="/static/images/x/ai-assisted-coding-my-experience/13.webp" width={1436} height={676} alt={""} />
+
+Backend API Development
+
+1. Manually design data models and relationships
+2. Use AI to generate OpenAPI/Swagger specifications
+3. Alternate between AI-generated code and manual implementation
+4. Manually implement validation logic, have AI generate test cases
+5. Use AI to generate comprehensive API documentation
+
+### The Future of AI-Assisted Development
+
+As these tools continue to evolve, the most successful developers will be those who balance AI assistance with human creativity and judgment. AI should enhance your capabilities, not replace them.

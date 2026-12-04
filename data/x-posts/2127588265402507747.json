@@ -1,0 +1,39 @@
+{
+  "id": "2127588265402507747",
+  "url": "https://x.com/0xSero/status/2127588265402507747",
+  "createdAt": "2026-12-01T02:19:05.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "#1 - Beijing \n#2 - Shanghai \n#3 - Shenzhen \n#4 - Hong Kong\n\nChina has treated me indiscriminately well wherever I’ve gone. People are kind and generous. \n\nThere’s definitely some tension regarding what you can and can’t say, but their society is clean and functional.\n\ngmi"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2127588265402507747-1.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 31,
+    "reposts": 7,
+    "likes": 223,
+    "bookmarks": 15,
+    "views": 9931
+  }
+}

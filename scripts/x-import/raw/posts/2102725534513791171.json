@@ -1,0 +1,393 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 2262,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-09-23T11:43:28.000Z",
+ "display_text_range": [
+  0,
+  262
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "omarchy.org/news/2026/09/o…",
+    "expanded_url": "https://omarchy.org/news/2026/09/omacom-foundation-to-be-premier-sponsor-of-0xsero/",
+    "indices": [
+     239,
+     262
+    ],
+    "url": "https://t.co/h6dKS0VxMM"
+   }
+  ],
+  "user_mentions": [
+   {
+    "id_str": "1341331548566654977",
+    "indices": [
+     55,
+     62
+    ],
+    "name": "0xSero",
+    "screen_name": "0xSero"
+   }
+  ]
+ },
+ "id_str": "2102725534513791171",
+ "text": "The Omacom Foundation is becoming a premier sponsor of @0xSero’s work on local AI for the next three years, through his company Sybil Solutions! We’re going to collaborate on making local models work beautifully out of the box on Omarchy. https://t.co/h6dKS0VxMM",
+ "user": {
+  "id_str": "14561327",
+  "name": "DHH",
+  "screen_name": "dhh",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2093715898204884992/goERjC9G_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1671940407633010689/9P5gi6LF_bigger.jpg"
+   },
+   "description": "37signals",
+   "url": {
+    "url": "https://twitter.com/37signals",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2102725534513791171"
+  ],
+  "editable_until_msecs": "1790167408000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 162,
+ "news_action_type": "conversation",
+ "card": {
+  "card_platform": {
+   "platform": {
+    "audience": {
+     "name": "production"
+    },
+    "device": {
+     "name": "iPhone",
+     "version": "13"
+    }
+   }
+  },
+  "name": "summary_large_image",
+  "url": "https://t.co/h6dKS0VxMM",
+  "binding_values": {
+   "photo_image_full_size_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 419,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=800x419",
+     "width": 800
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 147,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=280x150",
+     "width": 280
+    },
+    "type": "IMAGE"
+   },
+   "description": {
+    "string_value": "The Omacom Foundation is becoming a premier sponsor of 0xSero’s work on local AI for the next three years, through his company Sybil Solutions!",
+    "type": "STRING"
+   },
+   "domain": {
+    "string_value": "omarchy.org",
+    "type": "STRING"
+   },
+   "thumbnail_image_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 315,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=600x600",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_small": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 202,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=386x202",
+     "width": 386
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image_original": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=orig",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_small": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 202,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=386x202",
+     "width": 386
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 419,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=800x419",
+     "width": 800
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image_small": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 76,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=144x144",
+     "width": 144
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image_x_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=2048x2048_2_exp",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_original": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=orig",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_alt_text": {
+    "string_value": "The Omarchy wordmark in the Hackerman theme",
+    "type": "STRING"
+   },
+   "vanity_url": {
+    "scribe_key": "vanity_url",
+    "string_value": "omarchy.org",
+    "type": "STRING"
+   },
+   "photo_image_full_size": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 314,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=600x314",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_alt_text": {
+    "string_value": "The Omarchy wordmark in the Hackerman theme",
+    "type": "STRING"
+   },
+   "thumbnail_image_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 86.49,
+       "rgb": {
+        "blue": 12,
+        "green": 6,
+        "red": 6
+       }
+      },
+      {
+       "percentage": 5.05,
+       "rgb": {
+        "blue": 183,
+        "green": 222,
+        "red": 172
+       }
+      },
+      {
+       "percentage": 4.45,
+       "rgb": {
+        "blue": 62,
+        "green": 91,
+        "red": 49
+       }
+      },
+      {
+       "percentage": 2.62,
+       "rgb": {
+        "blue": 156,
+        "green": 251,
+        "red": 130
+       }
+      },
+      {
+       "percentage": 1.11,
+       "rgb": {
+        "blue": 142,
+        "green": 162,
+        "red": 134
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "title": {
+    "string_value": "Omacom Foundation to be premier sponsor of 0xSero's work on local AI - Omarchy News",
+    "type": "STRING"
+   },
+   "summary_photo_image_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 86.49,
+       "rgb": {
+        "blue": 12,
+        "green": 6,
+        "red": 6
+       }
+      },
+      {
+       "percentage": 5.05,
+       "rgb": {
+        "blue": 183,
+        "green": 222,
+        "red": 172
+       }
+      },
+      {
+       "percentage": 4.45,
+       "rgb": {
+        "blue": 62,
+        "green": 91,
+        "red": 49
+       }
+      },
+      {
+       "percentage": 2.62,
+       "rgb": {
+        "blue": 156,
+        "green": 251,
+        "red": 130
+       }
+      },
+      {
+       "percentage": 1.11,
+       "rgb": {
+        "blue": 142,
+        "green": 162,
+        "red": 134
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "summary_photo_image_x_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=2048x2048_2_exp",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 314,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=600x314",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 86.49,
+       "rgb": {
+        "blue": 12,
+        "green": 6,
+        "red": 6
+       }
+      },
+      {
+       "percentage": 5.05,
+       "rgb": {
+        "blue": 183,
+        "green": 222,
+        "red": 172
+       }
+      },
+      {
+       "percentage": 4.45,
+       "rgb": {
+        "blue": 62,
+        "green": 91,
+        "red": 49
+       }
+      },
+      {
+       "percentage": 2.62,
+       "rgb": {
+        "blue": 156,
+        "green": 251,
+        "red": 130
+       }
+      },
+      {
+       "percentage": 1.11,
+       "rgb": {
+        "blue": 142,
+        "green": 162,
+        "red": 134
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "photo_image_full_size_x_large": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=2048x2048_2_exp",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   },
+   "card_url": {
+    "scribe_key": "card_url",
+    "string_value": "https://t.co/h6dKS0VxMM",
+    "type": "STRING"
+   },
+   "summary_photo_image_original": {
+    "image_value": {
+     "alt": "The Omarchy wordmark in the Hackerman theme",
+     "height": 630,
+     "url": "https://pbs.twimg.com/card_img/2128105085662015488/hP-SFSQ-?format=png&name=orig",
+     "width": 1200
+    },
+    "type": "IMAGE"
+   }
+  }
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

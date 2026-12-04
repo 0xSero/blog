@@ -1,0 +1,97 @@
+---
+title: "Exploring the dark forest"
+date: "2025-05-16T11:03:43.000Z"
+category: "Web3 & Security"
+tags: ["Crypto","MEV"]
+draft: false
+summary: "I've been building bots to arbitrage opportunities in calling profitable functions on smart contracts. I knew MEVs existed I've seen their addresses in action dozens of times."
+images: ["/static/images/x/exploring-the-dark-forest/og.jpg"]
+cover: "/static/images/x/exploring-the-dark-forest/cover.webp"
+coverThumb: "/static/images/x/exploring-the-dark-forest/cover-sm.webp"
+coverWidth: 1024
+coverHeight: 410
+readingMinutes: 2
+xId: "1923333537639321987"
+xUrl: "https://x.com/0xSero/status/1923333537639321987"
+xReposts: 2
+xLikes: 7
+xBookmarks: 4
+xViews: 811
+---
+
+I've been building bots to arbitrage opportunities in calling profitable functions on smart contracts. <strong>I knew MEVs existed</strong> I've seen their addresses in action dozens of times.
+
+What I didn't know is the depth of their operations, and the shallow understanding of what they're exploiting.
+
+<Figure src="/static/images/x/exploring-the-dark-forest/01.webp" width={1600} height={1045} alt={"Sequence diagram for mev patterns"} caption={"Sequence diagram for mev patterns"} />
+
+Absolutely fascinating how bots compete against each other to claim profitable transactions in a public mempool.
+
+They do this by increasing the fee paid per unit of gas, either re-actively <strong>(checking what the last bot bid and bidding more)</strong>, or blindly <strong>(increasing the amount bid per transaction by a static amount every x seconds)</strong>.
+
+Over time, this increases <strong>the fee per transaction</strong> so much it becomes unprofitable, rewarding the miner more than all other participants.
+
+So instead, <strong>with no formal agreements</strong>, bots begin to bid the minimum extra amount the network allows. Leaving it up to chance, and reducing the gas fee paid to miners.<br /><br /><strong>Various strategies:</strong>
+
+<Figure src="/static/images/x/exploring-the-dark-forest/02.webp" width={1595} height={1484} alt={""} />
+
+<Figure src="/static/images/x/exploring-the-dark-forest/03.webp" width={1600} height={1391} alt={""} />
+
+A deeper look into some of the most effective of these bots, like [0xC0ffeEBABE5D496B2DDE509f9fa189C25cF29671](https://etherscan.io/address/0xc0ffeebabe5d496b2dde509f9fa189c25cf29671) (c0ffeebabe.eth) shows a more disciplined, advanced version.
+
+These sophisticated MEV hunters don't just use simple frontrunning they employ complex smart contracts with:
+
+- Multi-layered obfuscation techniques
+- Transient storage to hide strategy details
+- Dynamic code execution paths
+- Complex gatekeeping mechanisms
+- WETH manipulation capabilities
+- Miner incentivization for better transaction ordering
+
+<p><strong>The level of sophistication is mind-blowing.</strong> Examining their [bytecode reveals handcrafted assembly specifically built to avoid detection, competition, and disruption.](https://hackmd.io/a05ApFVaS_islQ6jwN8FBw)</p>
+
+While improving my bots, I reached for flashbots, a promising solution to this issue, but it doesn't prevent it completely. These same bots monitor not just public mempools, but mined blocks and all transactions within.
+
+This allows bots to re-simulate transactions and uncover patterns which occur over time. I've seen this myself when a profitable transaction from over a day before was copied and resubmitted once found to be profitable again.
+
+The machine learning angle is particularly interesting advanced MEV operators use pattern recognition to build predictive models that anticipate profitable opportunities before they even appear in the mempool.
+
+Basic protection mechanisms like token ownership requirements fail because of addresses like 0x3d782C0C69101358a8267Ba116c86726fDF35F91, which take flashloans of tokens to bypass these checks.
+
+This challenges all contracts implementing profitable open transaction calls cryptokitties as outlined by [@paradigm](https://x.com/paradigm)'s "<strong>Ethereum is a dark forest</strong>" article is a prime example.
+
+<Figure src="/static/images/x/exploring-the-dark-forest/04.webp" width={1595} height={406} alt={""} />
+
+<p><strong>Solutions? Fight fire with fire.</strong></p>
+
+One approach: disallow this behavior at the protocol level, but given humans can't build perfect systems, other exploits will be found and consolidated.
+
+Another: make it simply unprofitable. These bots are dangerous but blind. Their operators analyze mistakes over time, but that's wasted effort.
+
+<Figure src="/static/images/x/exploring-the-dark-forest/05.webp" width={1600} height={900} alt={""} />
+
+One incredible script can confuse thousands of bots for days. It's quite reasonable to build a system where blind bots can't profit in a sea of millions of unprofitable-profitable transactions. Only specialized, knowledge-driven bots will win.
+
+Smart contract designers need to implement:
+
+- Time-locked execution mechanisms
+- Commit-reveal patterns
+- Strategic honeypot transactions
+- Unpredictable execution paths
+
+The MEV landscape is evolving quickly. Understanding these predators is essential to designing systems that maintain economic integrity while discouraging exploitative extraction.
+
+<Figure src="/static/images/x/exploring-the-dark-forest/06.webp" width={1595} height={942} alt={""} />
+
+Check out this great article on baiting MEV bots: [https://degatchi.com/articles/baiting-mev-bots-univ2-token-trappe](https://degatchi.com/articles/baiting-mev-bots-univ2-token-trappe)
+
+For more on MEV, these resources are essential:
+
+- [Ethereum is a Dark Forest](https://www.paradigm.xyz/2020/08/ethereum-is-a-dark-forest) by [@danrobinson](https://x.com/danrobinson) &amp; [@gakonst](https://x.com/gakonst)
+- [Escaping the Dark Forest](https://samczsun.com/escaping-the-dark-forest/) by [@samczsun](https://x.com/samczsun)
+- [Flashbots research](https://www.youtube.com/watch?v=vR1v7AQ8i3k&feature=youtu.be) by [@phildaian](https://x.com/phildaian) and team
+- [MEV-Explore](https://medium.com/flashbots/frontrunning-the-mev-crisis-40629a613752) by [@flashbots](https://x.com/flashbots)
+
+To learn more, watch Scott Bigelow's example here: [https://youtu.be/UZ-NNd6yjFM](https://youtu.be/UZ-NNd6yjFM)
+
+<YouTube id="UZ-NNd6yjFM" />

@@ -1,0 +1,106 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 23,
+ "in_reply_to_screen_name": "Dopoiro",
+ "in_reply_to_status_id_str": "2041633596293968339",
+ "in_reply_to_user_id_str": "1256959214385160195",
+ "lang": "en",
+ "created_at": "2026-04-07T21:47:38.000Z",
+ "display_text_range": [
+  9,
+  287
+ ],
+ "entities": {
+  "user_mentions": [
+   {
+    "id_str": "1256959214385160195",
+    "indices": [
+     0,
+     8
+    ],
+    "name": "ぽいロード@音技術者",
+    "screen_name": "Dopoiro"
+   }
+  ]
+ },
+ "id_str": "2041634028319567900",
+ "text": "@Dopoiro The model is insignificant, it’s their framing. \n\nWho are they selling to now? \n\nIt’s “too dangerous” for the plebs, you won’t get anymore AI, your government will, your employer will. \n\nYou will need to be a good boy to work, you won’t have any privacy left. You will be fodder",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2041634028319567900"
+  ],
+  "editable_until_msecs": "1775602058000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 1,
+ "news_action_type": "conversation",
+ "parent": {
+  "favorite_count": 1,
+  "lang": "en",
+  "reply_count": 1,
+  "retweet_count": 0,
+  "created_at": "2026-04-07T21:45:55.000Z",
+  "display_text_range": [
+   8,
+   283
+  ],
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "1341331548566654977",
+     "indices": [
+      0,
+      7
+     ],
+     "name": "0xSero",
+     "screen_name": "0xSero"
+    }
+   ]
+  },
+  "id_str": "2041633596293968339",
+  "text": "@0xSero Isn't this just the usual Anthropic marketing?\n\nIf it's harmful, they should just align it and restrict it so it can't be jailbroken before releasing it.\n\nUntil AI can produce the precise blueprint for a mind-uploading machine, GPT-3, GPT-5, and mytos are all the same level.",
+  "user": {
+   "id_str": "1256959214385160195",
+   "name": "ぽいロード@音技術者",
+   "screen_name": "Dopoiro",
+   "is_blue_verified": false,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/1956308058923208704/nrvZMhto_normal.jpg"
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2041633596293968339"
+   ],
+   "editable_until_msecs": "1775601955000",
+   "edits_remaining": "5",
+   "is_edit_eligible": false
+  },
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 521,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-07-20T15:40:52.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2079…",
+    "expanded_url": "http://x.com/i/article/2079207547152592896",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/QLwip2035J"
+   }
+  ]
+ },
+ "id_str": "2079230064840106173",
+ "text": "https://t.co/QLwip2035J",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2079230064840106173"
+  ],
+  "editable_until_msecs": "1784565652000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 17,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHNrYSEOX0AAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 1639,
+    "original_img_url": "https://pbs.twimg.com/media/HNrYSEOX0AAh3c6.jpg",
+    "original_img_width": 4096
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDc5MjA3NTQ3MTUyNTkyODk2",
+  "preview_text": "Here's how a community of tinkerers got GLM-5.2 running at near lossless quality on a 15,000$ budget. This article was put together using tens of thousands of analyzed messages in the RTX Pro 6000",
+  "rest_id": "2079207547152592896",
+  "title": "GLM-5.2 at home for 15,000$  "
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

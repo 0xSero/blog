@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 494,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-03-18T22:17:53.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2034…",
+    "expanded_url": "http://x.com/i/article/2034307354385133577",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/pwHnPvUiG2"
+   }
+  ]
+ },
+ "id_str": "2034393884604637358",
+ "text": "https://t.co/pwHnPvUiG2",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2034393884604637358"
+  ],
+  "editable_until_msecs": "1773875873000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 20,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHDuSiL6WsAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 566,
+    "original_img_url": "https://pbs.twimg.com/media/HDuSiL6WsAA1Xku.jpg",
+    "original_img_width": 1415
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDM0MzA3MzU0Mzg1MTMzNTc3",
+  "preview_text": "https://github.com/SarahXC/codex-autoresearch-harness\nhttps://github.com/0xSero/reap-expert-swap/\n@MilksandMatcha and I ran over 100 autoresearch iterations across two setups the last week. Sarah pit GPT-5.4 against Spark  training nanochat, and I",
+  "rest_id": "2034307354385133577",
+  "title": "Don’t trust your agents. On Autoresearch and overfitting. "
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

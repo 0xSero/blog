@@ -1,0 +1,76 @@
+{
+  "id": "2070244434156101974",
+  "url": "https://x.com/loktar00/status/2070244434156101974",
+  "createdAt": "2026-06-25T20:35:11.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Loktar 🇺🇸",
+    "handle": "loktar00",
+    "avatar": "/static/images/x/avatars/loktar00.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Since yesterday all Blackwells went up at Microcenter.. \n\n4500 32gb went up $400 \n5000 48gb went up $900 in my store,\n\nIt's store based currently.. in Ohio for example the 5000 pro is $6999 and the 72gb card is now $8799.\n\nThe Spark will go up after the sale I have no doubt about it.\n\nOnly posting this because if you're on the fence and have the funds and need something \"now\" don't feel bad if you get something, there's 0 indication prices are going to lower."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2070244434156101974-1.webp",
+      "width": 986,
+      "height": 1218,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": {
+    "id": "2069621830969704954",
+    "url": "https://x.com/loktar00/status/2069621830969704954",
+    "createdAt": "2026-06-24T03:21:10.000Z",
+    "lang": "en",
+    "author": {
+      "name": "Loktar 🇺🇸",
+      "handle": "loktar00",
+      "avatar": "/static/images/x/avatars/loktar00.webp",
+      "verified": true,
+      "business": false
+    },
+    "text": [
+      {
+        "t": "text",
+        "v": "Crazy turn of events with Microcenter, the DGX Spark has actually dropped to $3999. \n\nKept hearing sparks would go up, and they've in fact gone down by $500 and there's more stock. I'm just going to say it something is up with the spark and the marketing"
+      }
+    ],
+    "truncated": false,
+    "media": [
+      {
+        "type": "photo",
+        "src": "/static/images/x/posts/2069621830969704954-1.webp",
+        "width": 1009,
+        "height": 1231,
+        "alt": ""
+      }
+    ],
+    "card": null,
+    "article": null,
+    "stats": {
+      "replies": 74,
+      "reposts": null,
+      "likes": 329,
+      "bookmarks": null,
+      "views": null
+    }
+  },
+  "stats": {
+    "replies": 20,
+    "reposts": 3,
+    "likes": 72,
+    "bookmarks": 28,
+    "views": 14757
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2122623256196726857",
+  "url": "https://x.com/0xSero/status/2122623256196726857",
+  "createdAt": "2026-11-17T09:29:55.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Do you want to be friends?"
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": {
+    "title": "Friend of mine.",
+    "preview": "What is a friend? You most likely know what it's like being in rooms full of people, while feeling the crushing weight of loneliness. A feeling that drains the life out of your face. Restlessness",
+    "cover": {
+      "src": "/static/images/x/friend-of-mine/cover.webp",
+      "width": 900,
+      "height": 360,
+      "thumb": "/static/images/x/friend-of-mine/cover-sm.webp"
+    },
+    "href": "/blog/friend-of-mine",
+    "internal": true
+  },
+  "quoted": null,
+  "stats": {
+    "replies": 37,
+    "reposts": 17,
+    "likes": 345,
+    "bookmarks": 194,
+    "views": 71675
+  }
+}

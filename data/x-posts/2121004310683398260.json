@@ -1,0 +1,39 @@
+{
+  "id": "2121004310683398260",
+  "url": "https://x.com/0xSero/status/2121004310683398260",
+  "createdAt": "2026-11-12T22:16:48.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Last time one country had the best weapons and others didn't"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2121004310683398260-1.webp",
+      "width": 1400,
+      "height": 879,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 10,
+    "reposts": 8,
+    "likes": 159,
+    "bookmarks": 7,
+    "views": 6088
+  }
+}

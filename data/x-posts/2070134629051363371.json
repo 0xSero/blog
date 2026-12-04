@@ -1,0 +1,31 @@
+{
+  "id": "2070134629051363371",
+  "url": "https://x.com/MKBHD/status/2070134629051363371",
+  "createdAt": "2026-06-25T13:18:51.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Marques Brownlee",
+    "handle": "MKBHD",
+    "avatar": "/static/images/x/avatars/mkbhd.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Memory price hikes have finally started hitting Apple. Today, they raised some base prices:\n\nMacbook Neo: $599 -> $699\nMacbook Air: $1099 -> $1299\nMacbook Pro: $1699 -> $1999\nMac Studio: $1999 -> $2499\niPad Air $599 - $749\niPad Pro: $999 -> $1199"
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 1171,
+    "reposts": 3773,
+    "likes": 44168,
+    "bookmarks": 4059,
+    "views": 7320941
+  }
+}

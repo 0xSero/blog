@@ -1,0 +1,39 @@
+{
+  "id": "2120372901190996389",
+  "url": "https://x.com/0xSero/status/2120372901190996389",
+  "createdAt": "2026-11-11T04:27:48.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "But preferring a glorious death to a life of defilement, he went forward of his own accord…"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2120372901190996389-1.webp",
+      "width": 1220,
+      "height": 812,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 1,
+    "reposts": null,
+    "likes": 16,
+    "bookmarks": 3,
+    "views": 3097
+  }
+}

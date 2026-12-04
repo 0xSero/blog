@@ -1,0 +1,39 @@
+{
+  "id": "2120337186541502849",
+  "url": "https://x.com/0xSero/status/2120337186541502849",
+  "createdAt": "2026-11-11T02:05:53.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "I tell you, I will not drink from this fruit of the vine from now on until that day when I drink it new with you in my Father’s kingdom."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2120337186541502849-1.webp",
+      "width": 1290,
+      "height": 1878,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 7,
+    "reposts": 3,
+    "likes": 89,
+    "bookmarks": 6,
+    "views": 17914
+  }
+}

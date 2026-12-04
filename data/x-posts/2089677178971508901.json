@@ -1,0 +1,39 @@
+{
+  "id": "2089677178971508901",
+  "url": "https://x.com/0xSero/status/2089677178971508901",
+  "createdAt": "2026-08-18T11:33:58.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Plant eyes on our brains, to cleanse us of our beastly idiocy."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2089677178971508901-1.webp",
+      "width": 750,
+      "height": 562,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 6,
+    "reposts": null,
+    "likes": 21,
+    "bookmarks": 1,
+    "views": 2530
+  }
+}

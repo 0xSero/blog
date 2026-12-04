@@ -1,0 +1,44 @@
+{
+  "id": "2034260962757279765",
+  "url": "https://x.com/0xSero/status/2034260962757279765",
+  "createdAt": "2026-03-18T13:29:42.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "If you have some GPUs + system RAM here's something to give a clanker that'll help you run very large models with CPU offload about 20% faster than default. \n\nI will get this to 5x faster, I need to get a router trained. The idea is proven. Kimi at home.\n\n"
+    },
+    {
+      "t": "link",
+      "v": "github.com/0xSero/reap-ex…",
+      "href": "https://github.com/0xSero/reap-expert-swap"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2034260962757279765-1.webp",
+      "width": 1338,
+      "height": 454,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 11,
+    "reposts": null,
+    "likes": 143,
+    "bookmarks": null,
+    "views": null
+  }
+}

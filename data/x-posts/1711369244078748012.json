@@ -1,0 +1,41 @@
+{
+  "id": "1711369244078748012",
+  "url": "https://x.com/MarioNawfal/status/1711369244078748012",
+  "createdAt": "2023-10-09T13:13:18.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Mario Nawfal",
+    "handle": "MarioNawfal",
+    "avatar": "/static/images/x/avatars/marionawfal.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "🚨BREAKING: Israeli Defense Minister: “No food, No electricity, No fuel, No water. We’re fighting human animals and we act accordingly.\""
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/1711369244078748012-1-poster.webp",
+      "width": 508,
+      "height": 720,
+      "src": "/static/videos/x/1711369244078748012-1.mp4",
+      "durationMs": 15045,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 3025,
+    "reposts": 6460,
+    "likes": 26687,
+    "bookmarks": 844,
+    "views": 7118555
+  }
+}

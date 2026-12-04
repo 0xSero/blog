@@ -1,0 +1,77 @@
+{
+  "id": "2106819620091089347",
+  "url": "https://x.com/0xSero/status/2106819620091089347",
+  "createdAt": "2026-10-04T18:51:54.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Billions will onboard"
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": null,
+  "quoted": {
+    "id": "2106818993667682541",
+    "url": "https://x.com/EricF_Off/status/2106818993667682541",
+    "createdAt": "2026-10-04T18:49:25.000Z",
+    "lang": "en",
+    "author": {
+      "name": "Eric F.",
+      "handle": "EricF_Off",
+      "avatar": "/static/images/x/avatars/ericf_off.webp",
+      "verified": true,
+      "business": false
+    },
+    "text": [
+      {
+        "t": "text",
+        "v": "My first local AI model running on my tiny Omarchy Geekom A8 box!\nThanks to "
+      },
+      {
+        "t": "mention",
+        "v": "@0xSero",
+        "href": "https://x.com/0xSero"
+      },
+      {
+        "t": "text",
+        "v": " for the plugin that makes setup easy."
+      }
+    ],
+    "truncated": false,
+    "media": [
+      {
+        "type": "photo",
+        "src": "/static/images/x/posts/2106818993667682541-1.webp",
+        "width": 1400,
+        "height": 780,
+        "alt": ""
+      }
+    ],
+    "card": null,
+    "article": null,
+    "stats": {
+      "replies": 1,
+      "reposts": null,
+      "likes": 13,
+      "bookmarks": null,
+      "views": null
+    }
+  },
+  "stats": {
+    "replies": 1,
+    "reposts": null,
+    "likes": 48,
+    "bookmarks": 14,
+    "views": 4904
+  }
+}

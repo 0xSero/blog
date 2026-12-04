@@ -1,0 +1,53 @@
+{
+  "id": "2096190767098192066",
+  "url": "https://x.com/0xSero/status/2096190767098192066",
+  "createdAt": "2026-09-05T10:56:38.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "When I was 12 I had so much misery in my life that I truly did not want to experience any emotions anymore\n\nAfter researching the topic I learned that you could sin yourself out of your feelings\n\nDespite not deserving it, god has given me everything I ever wanted\n\nChrist is king"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2096190767098192066-1.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    },
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2096190767098192066-2.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    },
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2096190767098192066-3.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 19,
+    "reposts": 1,
+    "likes": 220,
+    "bookmarks": 13,
+    "views": 7596
+  }
+}

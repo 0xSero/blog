@@ -1,0 +1,31 @@
+{
+  "id": "2097293797835014457",
+  "url": "https://x.com/0xSero/status/2097293797835014457",
+  "createdAt": "2026-09-08T11:59:41.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "\"Evil can solve my problems.\""
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 5,
+    "reposts": 1,
+    "likes": 18,
+    "bookmarks": null,
+    "views": 3466
+  }
+}

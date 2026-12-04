@@ -1,0 +1,328 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 86380,
+ "lang": "en",
+ "created_at": "2026-06-13T00:50:03.000Z",
+ "display_text_range": [
+  0,
+  278
+ ],
+ "entities": {},
+ "id_str": "2065597531644743999",
+ "text": "The US government, citing national security authorities, has issued an export control directive to suspend all access to Fable 5 and Mythos 5 by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees.\n\nThe net effect of",
+ "user": {
+  "id_str": "1353836358901501952",
+  "name": "Anthropic",
+  "screen_name": "AnthropicAI",
+  "is_blue_verified": true,
+  "profile_image_shape": "Square",
+  "verified": false,
+  "verified_type": "Business",
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2065597531644743999"
+  ],
+  "editable_until_msecs": "1781315403000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "conversation_count": 12058,
+ "news_action_type": "conversation",
+ "card": {
+  "card_platform": {
+   "platform": {
+    "audience": {
+     "name": "production"
+    },
+    "device": {
+     "name": "iPhone",
+     "version": "13"
+    }
+   }
+  },
+  "name": "summary_large_image",
+  "url": "https://t.co/bwn0sximKZ",
+  "binding_values": {
+   "photo_image_full_size_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 419,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=800x419",
+     "width": 800
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 147,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=280x150",
+     "width": 280
+    },
+    "type": "IMAGE"
+   },
+   "description": {
+    "string_value": "The US government has issued an export control directive suspending all access to Fable 5 and Mythos 5 by foreign nationals inside or outside the US.",
+    "type": "STRING"
+   },
+   "domain": {
+    "string_value": "www.anthropic.com",
+    "type": "STRING"
+   },
+   "thumbnail_image_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 315,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=600x600",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_small": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 202,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=386x202",
+     "width": 386
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image_original": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1260,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=orig",
+     "width": 2400
+    },
+    "type": "IMAGE"
+   },
+   "site": {
+    "scribe_key": "publisher_id",
+    "type": "USER",
+    "user_value": {
+     "id_str": "1353836358901501952",
+     "path": []
+    }
+   },
+   "photo_image_full_size_small": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 202,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=386x202",
+     "width": 386
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 419,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=800x419",
+     "width": 800
+    },
+    "type": "IMAGE"
+   },
+   "thumbnail_image_small": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 76,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=144x144",
+     "width": 144
+    },
+    "type": "IMAGE"
+   },
+   "creator": {
+    "type": "USER",
+    "user_value": {
+     "id_str": "1353836358901501952",
+     "path": []
+    }
+   },
+   "thumbnail_image_x_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1075,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=2048x2048_2_exp",
+     "width": 2048
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_original": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1260,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=orig",
+     "width": 2400
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_alt_text": {
+    "string_value": "Anthropic logo",
+    "type": "STRING"
+   },
+   "vanity_url": {
+    "scribe_key": "vanity_url",
+    "string_value": "anthropic.com",
+    "type": "STRING"
+   },
+   "photo_image_full_size": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 314,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=600x314",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image_alt_text": {
+    "string_value": "Anthropic logo",
+    "type": "STRING"
+   },
+   "thumbnail_image_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 88.04,
+       "rgb": {
+        "blue": 19,
+        "green": 20,
+        "red": 20
+       }
+      },
+      {
+       "percentage": 7.72,
+       "rgb": {
+        "blue": 201,
+        "green": 201,
+        "red": 201
+       }
+      },
+      {
+       "percentage": 0.27,
+       "rgb": {
+        "blue": 102,
+        "green": 106,
+        "red": 107
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "title": {
+    "string_value": "Statement on the directive to suspend Fable 5 access",
+    "type": "STRING"
+   },
+   "summary_photo_image_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 88.04,
+       "rgb": {
+        "blue": 19,
+        "green": 20,
+        "red": 20
+       }
+      },
+      {
+       "percentage": 7.72,
+       "rgb": {
+        "blue": 201,
+        "green": 201,
+        "red": 201
+       }
+      },
+      {
+       "percentage": 0.27,
+       "rgb": {
+        "blue": 102,
+        "green": 106,
+        "red": 107
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "summary_photo_image_x_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1075,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=2048x2048_2_exp",
+     "width": 2048
+    },
+    "type": "IMAGE"
+   },
+   "summary_photo_image": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 314,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=600x314",
+     "width": 600
+    },
+    "type": "IMAGE"
+   },
+   "photo_image_full_size_color": {
+    "image_color_value": {
+     "palette": [
+      {
+       "percentage": 88.04,
+       "rgb": {
+        "blue": 19,
+        "green": 20,
+        "red": 20
+       }
+      },
+      {
+       "percentage": 7.72,
+       "rgb": {
+        "blue": 201,
+        "green": 201,
+        "red": 201
+       }
+      },
+      {
+       "percentage": 0.27,
+       "rgb": {
+        "blue": 102,
+        "green": 106,
+        "red": 107
+       }
+      }
+     ]
+    },
+    "type": "IMAGE_COLOR"
+   },
+   "photo_image_full_size_x_large": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1075,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=2048x2048_2_exp",
+     "width": 2048
+    },
+    "type": "IMAGE"
+   },
+   "card_url": {
+    "scribe_key": "card_url",
+    "string_value": "https://t.co/bwn0sximKZ",
+    "type": "STRING"
+   },
+   "summary_photo_image_original": {
+    "image_value": {
+     "alt": "Anthropic logo",
+     "height": 1260,
+     "url": "https://pbs.twimg.com/card_img/2126720759540363264/olFcAYVW?format=png&name=orig",
+     "width": 2400
+    },
+    "type": "IMAGE"
+   }
+  }
+ },
+ "isEdited": false,
+ "isStaleEdit": false,
+ "note_tweet": {
+  "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMDY1NTk3NTMxNTA2Mjc0MzA0"
+ }
+}

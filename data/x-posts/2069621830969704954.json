@@ -1,0 +1,39 @@
+{
+  "id": "2069621830969704954",
+  "url": "https://x.com/loktar00/status/2069621830969704954",
+  "createdAt": "2026-06-24T03:21:10.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Loktar 🇺🇸",
+    "handle": "loktar00",
+    "avatar": "/static/images/x/avatars/loktar00.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Crazy turn of events with Microcenter, the DGX Spark has actually dropped to $3999. \n\nKept hearing sparks would go up, and they've in fact gone down by $500 and there's more stock. I'm just going to say it something is up with the spark and the marketing"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2069621830969704954-1.webp",
+      "width": 1009,
+      "height": 1231,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 74,
+    "reposts": null,
+    "likes": 329,
+    "bookmarks": null,
+    "views": null
+  }
+}

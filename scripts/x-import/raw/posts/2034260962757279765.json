@@ -1,0 +1,189 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 143,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-03-18T13:29:42.000Z",
+ "display_text_range": [
+  0,
+  279
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/hx0xVpSBH5",
+    "expanded_url": "https://x.com/0xSero/status/2034260962757279765/photo/1",
+    "indices": [
+     280,
+     303
+    ],
+    "url": "https://t.co/hx0xVpSBH5"
+   }
+  ],
+  "urls": [
+   {
+    "display_url": "github.com/0xSero/reap-ex…",
+    "expanded_url": "https://github.com/0xSero/reap-expert-swap",
+    "indices": [
+     256,
+     279
+    ],
+    "url": "https://t.co/PTvyQ45ua4"
+   }
+  ]
+ },
+ "id_str": "2034260962757279765",
+ "text": "If you have some GPUs + system RAM here's something to give a clanker that'll help you run very large models with CPU offload about 20% faster than default. \n\nI will get this to 5x faster, I need to get a router trained. The idea is proven. Kimi at home.\n\nhttps://t.co/PTvyQ45ua4 https://t.co/hx0xVpSBH5",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2034260962757279765"
+  ],
+  "editable_until_msecs": "1773844182000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/hx0xVpSBH5",
+   "expanded_url": "https://x.com/0xSero/status/2034260962757279765/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    280,
+    303
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HDsljywXYAAe1Ne.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 454,
+      "w": 811,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 454,
+      "w": 454,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 454,
+      "w": 398,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 454,
+      "w": 227,
+      "x": 53,
+      "y": 0
+     },
+     {
+      "h": 454,
+      "w": 1338,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 454,
+    "width": 1338
+   },
+   "sizes": {
+    "large": {
+     "h": 454,
+     "resize": "fit",
+     "w": 1338
+    },
+    "medium": {
+     "h": 407,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 231,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/hx0xVpSBH5"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 454,
+     "w": 811,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 454,
+     "w": 454,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 454,
+     "w": 398,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 454,
+     "w": 227,
+     "x": 53,
+     "y": 0
+    },
+    {
+     "h": 454,
+     "w": 1338,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2034260962757279765/photo/1",
+   "url": "https://pbs.twimg.com/media/HDsljywXYAAe1Ne.jpg",
+   "width": 1338,
+   "height": 454
+  }
+ ],
+ "conversation_count": 11,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

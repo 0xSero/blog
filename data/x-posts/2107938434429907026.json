@@ -1,0 +1,41 @@
+{
+  "id": "2107938434429907026",
+  "url": "https://x.com/0xSero/status/2107938434429907026",
+  "createdAt": "2026-10-07T20:57:41.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Local AI v6.11.2 on Omarchy is out. \n\nLook how I'm running GLM-5.3-Flash on a SINGLE RTX 3090 at exl3-3bpw\n\nWhat I'm doing is putting parts of the model on NVMe, parts on DDR4 RAM, and the GPU is used as a station of sorts, we send the math to be done there. \n\nI value freedom"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/2107938434429907026-1-poster.webp",
+      "width": 490,
+      "height": 270,
+      "src": "/static/videos/x/2107938434429907026-1.mp4",
+      "durationMs": 175768,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 13,
+    "reposts": 10,
+    "likes": 294,
+    "bookmarks": 145,
+    "views": 14103
+  }
+}

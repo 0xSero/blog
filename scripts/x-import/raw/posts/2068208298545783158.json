@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 139,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-06-20T05:44:18.000Z",
+ "display_text_range": [
+  0,
+  6
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/olquK7J6ih",
+    "expanded_url": "https://x.com/0xSero/status/2068208298545783158/photo/1",
+    "indices": [
+     7,
+     30
+    ],
+    "url": "https://t.co/olquK7J6ih"
+   }
+  ]
+ },
+ "id_str": "2068208298545783158",
+ "text": "I want https://t.co/olquK7J6ih",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2068208298545783158"
+  ],
+  "editable_until_msecs": "1781937858000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/olquK7J6ih",
+   "expanded_url": "https://x.com/0xSero/status/2068208298545783158/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    7,
+    30
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HLPAfBAWAAAieff.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 600,
+      "w": 1072,
+      "x": 0,
+      "y": 155
+     },
+     {
+      "h": 804,
+      "w": 804,
+      "x": 160,
+      "y": 0
+     },
+     {
+      "h": 804,
+      "w": 705,
+      "x": 210,
+      "y": 0
+     },
+     {
+      "h": 804,
+      "w": 402,
+      "x": 361,
+      "y": 0
+     },
+     {
+      "h": 804,
+      "w": 1072,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 804,
+    "width": 1072
+   },
+   "sizes": {
+    "large": {
+     "h": 804,
+     "resize": "fit",
+     "w": 1072
+    },
+    "medium": {
+     "h": 804,
+     "resize": "fit",
+     "w": 1072
+    },
+    "small": {
+     "h": 510,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/olquK7J6ih"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 600,
+     "w": 1072,
+     "x": 0,
+     "y": 155
+    },
+    {
+     "h": 804,
+     "w": 804,
+     "x": 160,
+     "y": 0
+    },
+    {
+     "h": 804,
+     "w": 705,
+     "x": 210,
+     "y": 0
+    },
+    {
+     "h": 804,
+     "w": 402,
+     "x": 361,
+     "y": 0
+    },
+    {
+     "h": 804,
+     "w": 1072,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2068208298545783158/photo/1",
+   "url": "https://pbs.twimg.com/media/HLPAfBAWAAAieff.jpg",
+   "width": 1072,
+   "height": 804
+  }
+ ],
+ "conversation_count": 21,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

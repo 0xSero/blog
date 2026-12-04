@@ -1,0 +1,42 @@
+{
+  "id": "2097371015248540151",
+  "url": "https://x.com/0xSero/status/2097371015248540151",
+  "createdAt": "2026-09-08T17:06:31.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Do you want to be free?"
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": {
+    "title": "On Hell and Evil.",
+    "preview": "As a child I never empathised with the heroes of any stories and content I consumed, I always felt the concept of GOOD is childish, how can someone be good in a world who's foundation is built on",
+    "cover": {
+      "src": "/static/images/x/on-hell-and-evil/cover.webp",
+      "width": 1800,
+      "height": 720,
+      "thumb": "/static/images/x/on-hell-and-evil/cover-sm.webp"
+    },
+    "href": "/blog/on-hell-and-evil",
+    "internal": true
+  },
+  "quoted": null,
+  "stats": {
+    "replies": 33,
+    "reposts": 25,
+    "likes": 242,
+    "bookmarks": 183,
+    "views": 91652
+  }
+}

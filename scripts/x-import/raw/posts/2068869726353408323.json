@@ -1,0 +1,185 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 363,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-06-22T01:32:35.000Z",
+ "display_text_range": [
+  0,
+  195
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/Mre5PSOWYV",
+    "expanded_url": "https://x.com/0xSero/status/2068869726353408323/video/1",
+    "indices": [
+     196,
+     219
+    ],
+    "url": "https://t.co/Mre5PSOWYV"
+   }
+  ]
+ },
+ "id_str": "2068869726353408323",
+ "text": "GLM-5.2-REAP-NVFP4 \n\nThis experiment I calibrated the model on 30,000+ samples of my agent sessions, tweets, writing, and codebases. \n\nPretty charming, every dataset produced something different. https://t.co/Mre5PSOWYV",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2068869726353408323"
+  ],
+  "editable_until_msecs": "1782095555000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "mediaDetails": [
+  {
+   "additional_media_info": {},
+   "display_url": "pic.x.com/Mre5PSOWYV",
+   "expanded_url": "https://x.com/0xSero/status/2068869726353408323/video/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    196,
+    219
+   ],
+   "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2068868882165805056/img/xXM5koOC79sYfvk7.jpg",
+   "original_info": {
+    "focus_rects": [],
+    "height": 1912,
+    "width": 2458
+   },
+   "sizes": {
+    "large": {
+     "h": 1593,
+     "resize": "fit",
+     "w": 2048
+    },
+    "medium": {
+     "h": 933,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 529,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "video",
+   "url": "https://t.co/Mre5PSOWYV",
+   "video_info": {
+    "aspect_ratio": [
+     1229,
+     956
+    ],
+    "duration_millis": 18628,
+    "variants": [
+     {
+      "content_type": "application/x-mpegURL",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/pl/pApiLO4y-p-3ZpKV.m3u8"
+     },
+     {
+      "bitrate": 256000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/346x270/fNHMGosDWjigYytN.mp4"
+     },
+     {
+      "bitrate": 832000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/462x360/SnTlwut8_U_T9l-d.mp4"
+     },
+     {
+      "bitrate": 2176000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/924x720/1aXV0gEMJcatvm51.mp4"
+     },
+     {
+      "bitrate": 10368000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/1388x1080/CO0v74L3EeI_OV4k.mp4"
+     },
+     {
+      "bitrate": 25128000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/2458x1912/gUuEFe-MJcYGa_Lz.mp4"
+     }
+    ]
+   }
+  }
+ ],
+ "photos": [],
+ "video": {
+  "aspectRatio": [
+   1229,
+   956
+  ],
+  "contentType": "media_entity",
+  "durationMs": 18628,
+  "mediaAvailability": {
+   "status": "available"
+  },
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2068868882165805056/img/xXM5koOC79sYfvk7.jpg",
+  "variants": [
+   {
+    "type": "application/x-mpegURL",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/pl/pApiLO4y-p-3ZpKV.m3u8"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/346x270/fNHMGosDWjigYytN.mp4"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/462x360/SnTlwut8_U_T9l-d.mp4"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/924x720/1aXV0gEMJcatvm51.mp4"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/1388x1080/CO0v74L3EeI_OV4k.mp4"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2068868882165805056/vid/avc1/2458x1912/gUuEFe-MJcYGa_Lz.mp4"
+   }
+  ],
+  "videoId": {
+   "type": "tweet",
+   "id": "2068869726353408323"
+  },
+  "viewCount": 0
+ },
+ "conversation_count": 20,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

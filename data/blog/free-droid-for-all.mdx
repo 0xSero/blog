@@ -1,0 +1,393 @@
+---
+title: "Free Droid for all."
+date: "2026-04-03T10:22:53.000Z"
+category: "Engineering"
+tags: ["Agents","Guides"]
+draft: false
+summary: "Bring your own keys, route through a local proxy, or point at a self-hosted endpoint. Droid lets you swap in any LLM that speaks the Anthropic, Responses, or OpenAI API format. You edit two JSON…"
+images: ["/static/images/x/free-droid-for-all/og.jpg"]
+cover: "/static/images/x/free-droid-for-all/cover.webp"
+coverThumb: "/static/images/x/free-droid-for-all/cover-sm.webp"
+coverWidth: 1800
+coverHeight: 720
+readingMinutes: 3
+xId: "2040012153885761973"
+xUrl: "https://x.com/0xSero/status/2040012153885761973"
+xReplies: 47
+xReposts: 75
+xLikes: 939
+xBookmarks: 1613
+xViews: 194072
+---
+
+## How to set up Factory Droid with any model
+
+Bring your own keys, route through a local proxy, or point at a self-hosted endpoint.
+
+Droid lets you swap in any LLM that speaks the Anthropic, Responses, or OpenAI API format. You edit two JSON files, restart Droid, and your models show up in the model picker. That's it.<br /><br />This guide will show you how to bring your own subscriptions into Droid, I have been using this feature for over 6 months now, and it's been my favourite harness sine then.
+
+You don't even need to read this, give it to any clanker, and let it figure the setup out for you, shouldn't take longer than 30 minutes to get it done forever.
+
+> Note: I would still recommend paying 20\$ a month, Gemini-3.1 works best in their harness. I also love their web/desktop which requires the basic sub. I still happily for it, it's an amazing service. Up to you, though.
+
+<p><strong>Resources you will need:</strong><br /><br />1. [https://github.com/automazeio/vibeproxy](https://github.com/automazeio/vibeproxy) - For MacOS<br />2. [https://github.com/router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - For Linux and Windows<br />2. [https://docs.factory.ai/cli/byok/overview](https://docs.factory.ai/cli/byok/overview) - For all Platforms</p>
+
+<LinkCard url="https://github.com/automazeio/vibeproxy" />
+
+<LinkCard url="https://github.com/router-for-me/CLIProxyAPI" />
+
+<LinkCard url="https://docs.factory.ai/cli/byok/overview" />
+
+* * *
+
+<XPost id="2027104794289263104" />
+
+### Where the config lives
+
+Two files in your home directory. You need to update both when adding a model:
+
+- <strong>\~/.factory/settings.json</strong> - registers the model in Droid's UI, plus stores your defaults and preferences
+
+### Adding a model
+
+First, open \~/.factory/settings.json and add an entry to the customModels array:
+
+```json
+{
+   "customModels": [
+    {
+      "model": "gpt-5.4(high)",
+      "id": "custom:GPT-5.4-Codex-High-[ChatGPT-Pro]-0",
+      "index": 0,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.4 Codex High [ChatGPT Pro]",
+      "noImageSupport": false,
+      "provider": "openai"
+    },
+    {
+      "model": "claude-opus-4.6",
+      "id": "custom:Claude-Opus-4.6-Thinking-High-[GitHub-Copilot]-1",
+      "index": 1,
+      "baseUrl": "http://localhost:8317",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "Claude Opus 4.6 Thinking High [GitHub Copilot]",
+      "extraArgs": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        },
+        "max_tokens": 64000
+      },
+      "noImageSupport": false,
+      "provider": "anthropic"
+    },
+  ]
+}
+```
+
+* * *
+
+### Provider Types
+
+There are three values for provider, and each one changes how Droid talks to the API.
+
+<p><strong>"anthropic"</strong></p>
+
+For any API that uses the Anthropic Messages format. The base URL should NOT end in /v1.
+
+"base\_url": "[https://api.anthropic.com](https://api.anthropic.com)"   // or any anthropic compatible api<br />"provider": "anthropic"
+
+Works with: Claude Max Subscription, any proxy that speaks the Anthropic format (MiniMax, Kimi, ZAI's anthropic endpoint).
+
+<p><strong>"openai"</strong></p>
+
+For native OpenAI endpoints. The base URL should end in /v1.
+
+"base\_url": "[https://api.openai.com/v1](https://api.openai.com/v1)", // or any responses compatible api<br />"provider": "openai"
+
+Works with: OpenAI, GPT models through a local proxy.
+
+<p><strong>"generic-chat-completion-api"</strong></p>
+
+The catch-all. Use this for any OpenAI-compatible endpoint that isn't actually Responses. Same /v1 convention.
+
+"base\_url": "[https://api.example.com/v1](https://api.example.com/v1)",<br />"provider": "generic-chat-completion-api"
+
+Works with: self-hosted models, local AI endpoints, Gemini proxies, Cursor proxy, anything that looks like the OpenAI Chat Completions API.
+
+* * *
+
+### Using your subscriptions with VibeProxy
+
+1. <strong>Install vibeproxy</strong> [https://github.com/automazeio/vibeproxy](https://github.com/automazeio/vibeproxy)
+2. Trigger OpenAI Plus/Pro, Claude Pro/Max, Github Copilot oauth
+3. Vibeproxy catches the oauth keys, and exposes an endpoint
+4. Put endpoint (localhost:8317 for example) as you provider url
+
+If you run a local proxy like VibeProxy, you can route multiple providers through a single gateway. The proxy handles auth, so you don't put real API keys in the config.
+
+For Anthropic models through the proxy, here's my config after setting up vibeproxy
+
+<Figure src="/static/images/x/free-droid-for-all/01.webp" width={1270} height={602} alt={""} />
+
+VibeProxy and CLIProxyAPI both allow you to authenticate with your chatgpt/anthropic/github-copilot subs, it takes those keys and exposes them via the configure url. <br /><br />You can hit the localhost:8317/v1/models to see all the models available, use the model ids in your configurations.
+
+* * *
+
+### Real Configuration Example:
+
+Thanks to [@benvargas](https://x.com/benvargas) for correcting my mistake, I've been using \~/.factory/config.json and settings.json when I only ever needed the latter.
+
+```json
+{
+  "diffMode": "github",
+  "ideExtensionPromptedAt": {},
+  "ideActivationNudgedForVersion": {},
+  "enableCompletionBell": true,
+  "completionSound": "fx-ok01",
+  "awaitingInputSound": "fx-ack01",
+  "soundFocusMode": "always",
+  "commandAllowlist": [
+    "ls",
+    "pwd",
+    "dir",
+    "git status",
+    "git diff",
+    "git log",
+    "git show",
+    "git blame",
+    "git ls-files"
+  ],
+  "commandDenylist": [
+    "rm -rf /",
+    "rm -rf /*",
+    "rm -rf .",
+    "rm -rf ~",
+    "rm -rf ~/*",
+    "rm -rf $HOME",
+    "rm -r /",
+    "rm -r /*",
+    "rm -r ~",
+    "rm -r ~/*",
+    "mkfs",
+    "mkfs.ext4",
+    "mkfs.ext3",
+    "mkfs.vfat",
+    "mkfs.ntfs",
+    "dd if=/dev/zero of=/dev",
+    "dd of=/dev",
+    "shutdown",
+    "reboot",
+    "halt",
+    "poweroff",
+    "init 0",
+    "init 6",
+    ":(){ :|: & };:",
+    ":() { :|:& };:",
+    "chmod -R 777 /",
+    "chmod -R 000 /",
+    "chown -R",
+    "powershell Remove-Item -Recurse -Force",
+    "Format-Volume",
+    "format.com"
+  ],
+  "includeCoAuthoredByDroid": false,
+  "enableDroidShield": false,
+  "todoDisplayMode": "pinned",
+  "allowBackgroundProcesses": true,
+  "showThinkingInMainView": false,
+  "ideAutoConnect": false,
+  "showTokenUsageIndicator": true,
+  "enableWarmup": true,
+  "enableCustomDroids": true,
+  "enableReadinessReport": false,
+  "enableHooks": false,
+  "completionSoundFocusMode": "always",
+  "enableSkills": false,
+  "autonomyLevel": "auto-medium",
+  "specSaveEnabled": true,
+  "sessionDefaultSettings": {
+    "model": "custom:Kimi-K2.5-Turbo-[Fireworks]-13",
+    "reasoningEffort": "none",
+    "autonomyMode": "auto-high",
+    "specModeReasoningEffort": "none",
+    "specModeModel": "custom:Claude-Opus-4.6-Thinking-High-[GitHub-Copilot]-1"
+  },
+  "customModels": [
+    {
+      "model": "gpt-5.4(high)",
+      "id": "custom:GPT-5.4-Codex-High-[ChatGPT-Pro]-0",
+      "index": 0,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.4 Codex High [ChatGPT Pro]",
+      "noImageSupport": false,
+      "provider": "openai"
+    },
+    {
+      "model": "claude-opus-4.6",
+      "id": "custom:Claude-Opus-4.6-Thinking-High-[GitHub-Copilot]-1",
+      "index": 1,
+      "baseUrl": "http://localhost:8317",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "Claude Opus 4.6 Thinking High [GitHub Copilot]",
+      "extraArgs": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        },
+        "max_tokens": 64000
+      },
+      "noImageSupport": false,
+      "provider": "anthropic"
+    },
+    {
+      "model": "hf:moonshotai/Kimi-K2.5",
+      "id": "custom:Kimi-K2.5-[Synthetic]-2",
+      "index": 2,
+      "baseUrl": "https://api.synthetic.new/openai/v1",
+      "apiKey": "SYNTHETIC_API_KEY",
+      "displayName": "Kimi K2.5 [Synthetic]",
+      "maxOutputTokens": 262144,
+      "noImageSupport": false,
+      "provider": "generic-chat-completion-api"
+    },
+    {
+      "model": "hf:nvidia/Kimi-K2.5-NVFP4",
+      "id": "custom:Kimi-K2.5-NVFP4-[Synthetic]-3",
+      "index": 3,
+      "baseUrl": "https://api.synthetic.new/openai/v1",
+      "apiKey": "SYNTHETIC_API_KEY",
+      "displayName": "Kimi K2.5 NVFP4 [Synthetic]",
+      "maxOutputTokens": 65536,
+      "noImageSupport": false,
+      "provider": "generic-chat-completion-api"
+    },
+    {
+      "model": "claude-opus-4.5",
+      "id": "custom:Claude-Opus-4.5-[GitHub-Copilot]-4",
+      "index": 4,
+      "baseUrl": "http://localhost:8317",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "Claude Opus 4.5 [GitHub Copilot]",
+      "noImageSupport": false,
+      "provider": "anthropic"
+    },
+    {
+      "model": "claude-sonnet-4.5",
+      "id": "custom:Claude-Sonnet-4.5-[GitHub-Copilot]-5",
+      "index": 5,
+      "baseUrl": "http://localhost:8317",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "Claude Sonnet 4.5 [GitHub Copilot]",
+      "noImageSupport": false,
+      "provider": "anthropic"
+    },
+    {
+      "model": "claude-haiku-4.5",
+      "id": "custom:Claude-Haiku-4.5-[GitHub-Copilot]-6",
+      "index": 6,
+      "baseUrl": "http://localhost:8317",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "Claude Haiku 4.5 [GitHub Copilot]",
+      "noImageSupport": false,
+      "provider": "anthropic"
+    },
+    {
+      "model": "gpt-5.4(xhigh)",
+      "id": "custom:GPT-5.4-Codex-XHigh-[ChatGPT-Pro]-7",
+      "index": 7,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.4 Codex XHigh [ChatGPT Pro]",
+      "noImageSupport": false,
+      "provider": "openai"
+    },
+    {
+      "model": "gpt-5.4(medium)",
+      "id": "custom:GPT-5.4-Codex-Medium-[ChatGPT-Pro]-8",
+      "index": 8,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.4 Codex Medium [ChatGPT Pro]",
+      "noImageSupport": false,
+      "provider": "openai"
+    },
+    {
+      "model": "gpt-5.4(low)",
+      "id": "custom:GPT-5.4-Codex-Low-[ChatGPT-Pro]-9",
+      "index": 9,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.4 Codex Low [ChatGPT Pro]",
+      "noImageSupport": false,
+      "provider": "openai"
+    },
+    {
+      "model": "hf:zai-org/GLM-4.7",
+      "id": "custom:GLM-4.7-[Synthetic]-10",
+      "index": 10,
+      "baseUrl": "https://api.synthetic.new/openai/v1",
+      "apiKey": "SYNTHETIC_API_KEY",
+      "displayName": "GLM-4.7 [Synthetic]",
+      "maxOutputTokens": 65536,
+      "noImageSupport": true,
+      "provider": "generic-chat-completion-api"
+    },
+    {
+      "model": "hf:MiniMaxAI/MiniMax-M2.5",
+      "id": "custom:MiniMax-M2.5-[Synthetic]-11",
+      "index": 11,
+      "baseUrl": "https://api.synthetic.new/openai/v1",
+      "apiKey": "SYNTHETIC_API_KEY",
+      "displayName": "MiniMax M2.5 [Synthetic]",
+      "maxOutputTokens": 65536,
+      "noImageSupport": true,
+      "provider": "generic-chat-completion-api"
+    },
+    {
+      "model": "gpt-5.3-codex-spark",
+      "id": "custom:GPT-5.3-Codex-Spark-[ChatGPT-Pro]-12",
+      "index": 12,
+      "baseUrl": "http://localhost:8317/v1",
+      "apiKey": "CLI_PROXY_API_KEY",
+      "displayName": "GPT-5.3 Codex Spark [ChatGPT Pro]",
+      "noImageSupport": true,
+      "provider": "openai"
+    },
+    {
+      "model": "accounts/fireworks/routers/kimi-k2p5-turbo",
+      "id": "custom:Kimi-K2.5-Turbo-[Fireworks]-13",
+      "index": 13,
+      "baseUrl": "https://api.fireworks.ai/inference/v1",
+      "apiKey": "FIREWORKS_API_KEY",
+      "displayName": "Kimi K2.5 Turbo [Fireworks]",
+      "maxOutputTokens": 256000,
+      "noImageSupport": false,
+      "provider": "generic-chat-completion-api"
+    }
+  ],
+  "logoAnimation": "off",
+  "terminalColorMode": "light",
+  "enabledPlugins": {
+    "core@factory-plugins": true
+  },
+  "theme": "factory-light"
+  }
+```
+
+* * *
+
+### Common mistakes
+
+- Forgetting /v1 on OpenAI/generic base URLs, or adding it to Anthropic ones
+- Setting supports\_images: true on a model that doesn't support vision (causes 400 errors when you paste a screenshot)
+- Leaving api\_key empty instead of using a vibeproxy configure password for using your subs in Droid
+- Getting the model ID wrong. The model field has to match what the API actually expects, not what you want to call it. That's what model\_display\_name is for
+
+ENJOY

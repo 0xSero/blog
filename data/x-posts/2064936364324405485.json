@@ -1,0 +1,39 @@
+{
+  "id": "2064936364324405485",
+  "url": "https://x.com/0xSero/status/2064936364324405485",
+  "createdAt": "2026-06-11T05:02:48.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Going down the rabbit hole, let's see what happens."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2064936364324405485-1.webp",
+      "width": 1400,
+      "height": 1865,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 3,
+    "reposts": null,
+    "likes": 39,
+    "bookmarks": null,
+    "views": null
+  }
+}

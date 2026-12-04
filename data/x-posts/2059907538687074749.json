@@ -1,0 +1,78 @@
+{
+  "id": "2059907538687074749",
+  "url": "https://x.com/0xSero/status/2059907538687074749",
+  "createdAt": "2026-05-28T08:00:03.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Dense models like Gemma-4-31B & Qwen-3.6-27B can be just as intelligent as something like Kimi \n\nFor every token generated the entire model is active and computing. Unlike MoEs which on average only activate 8% of the model. \n\nThe tradeoff is speed vs smarts."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2059907538687074749-1.webp",
+      "width": 1260,
+      "height": 845,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": {
+    "id": "2059898036348764626",
+    "url": "https://x.com/witcheer/status/2059898036348764626",
+    "createdAt": "2026-05-28T07:22:17.000Z",
+    "lang": "en",
+    "author": {
+      "name": "witcheer",
+      "handle": "witcheer",
+      "avatar": "/static/images/x/avatars/witcheer.webp",
+      "verified": true,
+      "business": false
+    },
+    "text": [
+      {
+        "t": "text",
+        "v": "~ why MoE models feel faster ~\n\ntested Qwen3.6-35B-A3B (MoE, 3B active) vs Qwen3.6-27B (dense)\nsame quant (Q4_K_M), RTX 5090 32GB\n\n>prompt processing: 2.4x faster across all context lengths\n>text generation: 271 vs 77 t/s → 3.5x\n\nbut both degrade ~17% at 16K context. this is due to attention and VRAM.\n\nMoE activates 3B of 35B params per token - big-model quality at small-model speed.\n\nthe tradeoff: more VRAM to store the full weights, even though most are idle per token.\n\nfull context sweep (pp128→pp16384) in the first comment ↓"
+      }
+    ],
+    "truncated": false,
+    "media": [
+      {
+        "type": "video",
+        "poster": "/static/images/x/posts/2059898036348764626-1-poster.webp",
+        "width": 1200,
+        "height": 674,
+        "src": null,
+        "durationMs": 18048,
+        "alt": ""
+      }
+    ],
+    "card": null,
+    "article": null,
+    "stats": {
+      "replies": 13,
+      "reposts": null,
+      "likes": 80,
+      "bookmarks": null,
+      "views": null
+    }
+  },
+  "stats": {
+    "replies": 19,
+    "reposts": 18,
+    "likes": 254,
+    "bookmarks": 83,
+    "views": 20015
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 185,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-08-20T12:34:26.000Z",
+ "display_text_range": [
+  0,
+  44
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2090…",
+    "expanded_url": "https://x.com/i/article/2090371333330817024",
+    "indices": [
+     21,
+     44
+    ],
+    "url": "https://t.co/5JhnK7jLva"
+   }
+  ]
+ },
+ "id_str": "2090417172090585113",
+ "text": "Do you dare to look? https://t.co/5JhnK7jLva",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2090417172090585113"
+  ],
+  "editable_until_msecs": "1787232866000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 23,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHQKj/eLXsAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 1613,
+    "original_img_url": "https://pbs.twimg.com/media/HQKj_eLXsAAo7I1.jpg",
+    "original_img_width": 4032
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDkwMzcxMzMzMzMwODE3MDI0",
+  "preview_text": "What Does It Mean?\nOver the last year I have been collecting all of the data I ever produced, every email I've ever sent, all that I've written, AI agent sessions, tweets, commits. \nI share this in",
+  "rest_id": "2090371333330817024",
+  "title": "An Audience of One."
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

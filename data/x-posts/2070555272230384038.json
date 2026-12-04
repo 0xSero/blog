@@ -1,0 +1,42 @@
+{
+  "id": "2070555272230384038",
+  "url": "https://x.com/OpenAI/status/2070555272230384038",
+  "createdAt": "2026-06-26T17:10:20.000Z",
+  "lang": "en",
+  "author": {
+    "name": "OpenAI",
+    "handle": "OpenAI",
+    "avatar": "/static/images/x/avatars/openai.webp",
+    "verified": true,
+    "business": true
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Introducing a limited preview of GPT-5.6 Sol, our next generation frontier model, as well as GPT-5.6 Terra, a balanced model for efficient, everyday work, and GPT-5.6 Luna, a fast and affordable model for high-volume work."
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": {
+    "href": "https://openai.com/index/previewing-gpt-5-6-sol/",
+    "domain": "openai.com",
+    "title": "Previewing GPT-5.6 Sol: a next-generation model",
+    "description": "OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.",
+    "image": {
+      "src": "/static/images/x/cards/a7ee08afe985.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "large": true
+  },
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 3512,
+    "reposts": 10865,
+    "likes": 39660,
+    "bookmarks": 6457,
+    "views": 18971750
+  }
+}

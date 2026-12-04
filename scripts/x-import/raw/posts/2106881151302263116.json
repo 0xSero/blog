@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 15,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-10-04T22:56:25.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2106…",
+    "expanded_url": "https://x.com/i/article/2106852069403770880",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/dyppXiCXpi"
+   }
+  ]
+ },
+ "id_str": "2106881151302263116",
+ "text": "https://t.co/dyppXiCXpi",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2106881151302263116"
+  ],
+  "editable_until_msecs": "1791158185000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 3,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHT0lMT3W8AAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 493,
+    "original_img_url": "https://pbs.twimg.com/media/HT0lMT3W8AAjUf6.jpg",
+    "original_img_width": 1232
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMTA2ODUyMDY5NDAzNzcwODgw",
+  "preview_text": "Love of a child\nWe all love, from the moment we are spawned into our human forms we have no choice but to love. How else could we live? \n\nWhen my son was born I saw the world split in front of me, I",
+  "rest_id": "2106852069403770880",
+  "title": "Love"
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

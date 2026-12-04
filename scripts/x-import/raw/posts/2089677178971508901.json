@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 21,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-08-18T11:33:58.000Z",
+ "display_text_range": [
+  0,
+  62
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/k48SrLnbFt",
+    "expanded_url": "https://x.com/0xSero/status/2089677178971508901/photo/1",
+    "indices": [
+     63,
+     86
+    ],
+    "url": "https://t.co/k48SrLnbFt"
+   }
+  ]
+ },
+ "id_str": "2089677178971508901",
+ "text": "Plant eyes on our brains, to cleanse us of our beastly idiocy. https://t.co/k48SrLnbFt",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2089677178971508901"
+  ],
+  "editable_until_msecs": "1787056438000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/k48SrLnbFt",
+   "expanded_url": "https://x.com/0xSero/status/2089677178971508901/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    63,
+    86
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HQAGUTqXoAAlORw.png",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 420,
+      "w": 750,
+      "x": 0,
+      "y": 33
+     },
+     {
+      "h": 562,
+      "w": 562,
+      "x": 74,
+      "y": 0
+     },
+     {
+      "h": 562,
+      "w": 493,
+      "x": 109,
+      "y": 0
+     },
+     {
+      "h": 562,
+      "w": 281,
+      "x": 215,
+      "y": 0
+     },
+     {
+      "h": 562,
+      "w": 750,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 562,
+    "width": 750
+   },
+   "sizes": {
+    "large": {
+     "h": 562,
+     "resize": "fit",
+     "w": 750
+    },
+    "medium": {
+     "h": 562,
+     "resize": "fit",
+     "w": 750
+    },
+    "small": {
+     "h": 510,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/k48SrLnbFt"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 420,
+     "w": 750,
+     "x": 0,
+     "y": 33
+    },
+    {
+     "h": 562,
+     "w": 562,
+     "x": 74,
+     "y": 0
+    },
+    {
+     "h": 562,
+     "w": 493,
+     "x": 109,
+     "y": 0
+    },
+    {
+     "h": 562,
+     "w": 281,
+     "x": 215,
+     "y": 0
+    },
+    {
+     "h": 562,
+     "w": 750,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2089677178971508901/photo/1",
+   "url": "https://pbs.twimg.com/media/HQAGUTqXoAAlORw.png",
+   "width": 750,
+   "height": 562
+  }
+ ],
+ "conversation_count": 6,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2102725534513791171",
+  "url": "https://x.com/dhh/status/2102725534513791171",
+  "createdAt": "2026-09-23T11:43:28.000Z",
+  "lang": "en",
+  "author": {
+    "name": "DHH",
+    "handle": "dhh",
+    "avatar": "/static/images/x/avatars/dhh.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "The Omacom Foundation is becoming a premier sponsor of "
+    },
+    {
+      "t": "mention",
+      "v": "@0xSero",
+      "href": "https://x.com/0xSero"
+    },
+    {
+      "t": "text",
+      "v": "’s work on local AI for the next three years, through his company Sybil Solutions! We’re going to collaborate on making local models work beautifully out of the box on Omarchy."
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": {
+    "href": "https://omarchy.org/news/2026/09/omacom-foundation-to-be-premier-sponsor-of-0xsero/",
+    "domain": "omarchy.org",
+    "title": "Omacom Foundation to be premier sponsor of 0xSero's work on local AI - Omarchy News",
+    "description": "The Omacom Foundation is becoming a premier sponsor of 0xSero’s work on local AI for the next three years, through his company Sybil Solutions!",
+    "image": {
+      "src": "/static/images/x/cards/c0145c3ddbd0.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "large": true
+  },
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 162,
+    "reposts": 131,
+    "likes": 2262,
+    "bookmarks": 147,
+    "views": 125779
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2035022588439581076",
+  "url": "https://x.com/0xSero/status/2035022588439581076",
+  "createdAt": "2026-03-20T15:56:08.000Z",
+  "lang": "zxx",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": {
+    "title": "Open Source must win. ",
+    "preview": "This article is my mission statement, and a commitment for the next decade of my life. What's on the Horizon This article will sound like a schizo ramble, so prepare. To start off I want to state",
+    "cover": {
+      "src": "/static/images/x/open-source-must-win/cover.webp",
+      "width": 1065,
+      "height": 426,
+      "thumb": "/static/images/x/open-source-must-win/cover-sm.webp"
+    },
+    "href": "/blog/open-source-must-win",
+    "internal": true
+  },
+  "quoted": null,
+  "stats": {
+    "replies": 176,
+    "reposts": 745,
+    "likes": 3677,
+    "bookmarks": 2658,
+    "views": 1442523
+  }
+}

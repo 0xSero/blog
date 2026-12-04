@@ -1,0 +1,156 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 878,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-02-26T19:33:39.000Z",
+ "display_text_range": [
+  0,
+  168
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/WZ8VlWuKNE",
+    "expanded_url": "https://x.com/FactoryAI/status/2027104794289263104/video/1",
+    "indices": [
+     169,
+     192
+    ],
+    "url": "https://t.co/WZ8VlWuKNE"
+   }
+  ]
+ },
+ "id_str": "2027104794289263104",
+ "text": "Droids can now pursue goals autonomously over multi-day horizons. You describe what you want, approve the plan, and come back to finished work.\n\nWe call these Missions. https://t.co/WZ8VlWuKNE",
+ "user": {
+  "id_str": "1644135335734157313",
+  "name": "Factory",
+  "screen_name": "factory",
+  "is_blue_verified": true,
+  "profile_image_shape": "Square",
+  "verified": false,
+  "verified_type": "Business",
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1768168785733980160/a4hWTSfN_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2027104794289263104"
+  ],
+  "editable_until_msecs": "1772138019000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "mediaDetails": [
+  {
+   "additional_media_info": {},
+   "display_url": "pic.x.com/WZ8VlWuKNE",
+   "expanded_url": "https://x.com/FactoryAI/status/2027104794289263104/video/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    169,
+    192
+   ],
+   "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2027104736001015808/img/qQri6YN8QIdJs06O.jpg",
+   "original_info": {
+    "focus_rects": [],
+    "height": 1080,
+    "width": 1920
+   },
+   "sizes": {
+    "large": {
+     "h": 1080,
+     "resize": "fit",
+     "w": 1920
+    },
+    "medium": {
+     "h": 675,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 383,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "video",
+   "url": "https://t.co/WZ8VlWuKNE",
+   "video_info": {
+    "aspect_ratio": [
+     16,
+     9
+    ],
+    "duration_millis": 6047,
+    "variants": [
+     {
+      "content_type": "application/x-mpegURL",
+      "url": "https://video.twimg.com/amplify_video/2027104736001015808/pl/oEQDBg68JTFAyWYZ.m3u8?tag=14"
+     },
+     {
+      "bitrate": 288000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/480x270/ykyL_-qcTmLqXuY7.mp4?tag=14"
+     },
+     {
+      "bitrate": 832000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/640x360/8jqaV-1Bvw9RxgeD.mp4?tag=14"
+     },
+     {
+      "bitrate": 2176000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/1280x720/RHsVZ4Ofnmz3WaXs.mp4?tag=14"
+     }
+    ]
+   }
+  }
+ ],
+ "photos": [],
+ "video": {
+  "aspectRatio": [
+   16,
+   9
+  ],
+  "contentType": "media_entity",
+  "durationMs": 6047,
+  "mediaAvailability": {
+   "status": "available"
+  },
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2027104736001015808/img/qQri6YN8QIdJs06O.jpg",
+  "variants": [
+   {
+    "type": "application/x-mpegURL",
+    "src": "https://video.twimg.com/amplify_video/2027104736001015808/pl/oEQDBg68JTFAyWYZ.m3u8?tag=14"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/480x270/ykyL_-qcTmLqXuY7.mp4?tag=14"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/640x360/8jqaV-1Bvw9RxgeD.mp4?tag=14"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/amplify_video/2027104736001015808/vid/avc1/1280x720/RHsVZ4Ofnmz3WaXs.mp4?tag=14"
+   }
+  ],
+  "videoId": {
+   "type": "tweet",
+   "id": "2027104794289263104"
+  },
+  "viewCount": 0
+ },
+ "conversation_count": 49,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

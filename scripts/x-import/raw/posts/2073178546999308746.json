@@ -1,0 +1,293 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 141,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-07-03T22:54:18.000Z",
+ "display_text_range": [
+  0,
+  71
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/cC8OpgtXOJ",
+    "expanded_url": "https://x.com/0xSero/status/2073178546999308746/photo/1",
+    "indices": [
+     72,
+     95
+    ],
+    "url": "https://t.co/cC8OpgtXOJ"
+   }
+  ]
+ },
+ "id_str": "2073178546999308746",
+ "text": "How can we step over the ill and dying everyday? \n\nDo we have no shame? https://t.co/cC8OpgtXOJ",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2073178546999308746"
+  ],
+  "editable_until_msecs": "1783122858000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/cC8OpgtXOJ",
+   "expanded_url": "https://x.com/0xSero/status/2073178546999308746/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    72,
+    95
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HMVo5HbaQAAdEz0.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 1147,
+      "w": 2048,
+      "x": 0,
+      "y": 195
+     },
+     {
+      "h": 1536,
+      "w": 1536,
+      "x": 307,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 1347,
+      "x": 402,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 768,
+      "x": 691,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 2048,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1536,
+    "width": 2048
+   },
+   "sizes": {
+    "large": {
+     "h": 1536,
+     "resize": "fit",
+     "w": 2048
+    },
+    "medium": {
+     "h": 900,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 510,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/cC8OpgtXOJ"
+  },
+  {
+   "display_url": "pic.x.com/cC8OpgtXOJ",
+   "expanded_url": "https://x.com/0xSero/status/2073178546999308746/photo/2",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    72,
+    95
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HMVo5HcboAAUMt3.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 1147,
+      "w": 2048,
+      "x": 0,
+      "y": 92
+     },
+     {
+      "h": 1536,
+      "w": 1536,
+      "x": 204,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 1347,
+      "x": 299,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 768,
+      "x": 588,
+      "y": 0
+     },
+     {
+      "h": 1536,
+      "w": 2048,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1536,
+    "width": 2048
+   },
+   "sizes": {
+    "large": {
+     "h": 1536,
+     "resize": "fit",
+     "w": 2048
+    },
+    "medium": {
+     "h": 900,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 510,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/cC8OpgtXOJ"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 1147,
+     "w": 2048,
+     "x": 0,
+     "y": 195
+    },
+    {
+     "h": 1536,
+     "w": 1536,
+     "x": 307,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 1347,
+     "x": 402,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 768,
+     "x": 691,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 2048,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2073178546999308746/photo/1",
+   "url": "https://pbs.twimg.com/media/HMVo5HbaQAAdEz0.jpg",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 1147,
+     "w": 2048,
+     "x": 0,
+     "y": 92
+    },
+    {
+     "h": 1536,
+     "w": 1536,
+     "x": 204,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 1347,
+     "x": 299,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 768,
+     "x": 588,
+     "y": 0
+    },
+    {
+     "h": 1536,
+     "w": 2048,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2073178546999308746/photo/2",
+   "url": "https://pbs.twimg.com/media/HMVo5HcboAAUMt3.jpg",
+   "width": 2048,
+   "height": 1536
+  }
+ ],
+ "conversation_count": 35,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,11 @@
+{
+ "expanded": false,
+ "id": "2065597531644743999",
+ "length": 610,
+ "segments": [
+  {
+   "t": "text",
+   "v": "The US government, citing national security authorities, has issued an export control directive to suspend all access to Fable 5 and Mythos 5 by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees.\n\nThe net effect of this order is that we must abruptly disable Fable 5 and Mythos 5 for all our customers to ensure compliance.\n\nAccess to all other Claude models is not affected.\n\nWe apologize for this disruption to our customers. We believe this is a misunderstanding and are working to restore access as soon as possible.\n\nRead our full statement:"
+  }
+ ]
+}

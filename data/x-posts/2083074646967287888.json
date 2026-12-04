@@ -1,0 +1,39 @@
+{
+  "id": "2083074646967287888",
+  "url": "https://x.com/0xSero/status/2083074646967287888",
+  "createdAt": "2026-07-31T06:17:52.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "And if I go and prepare a place for you, I will come back and take you to be with me that you also may be where I am."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2083074646967287888-1.webp",
+      "width": 679,
+      "height": 627,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 8,
+    "reposts": 3,
+    "likes": 59,
+    "bookmarks": 4,
+    "views": 3031
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "2033830245707530556",
+  "url": "https://x.com/0xSero/status/2033830245707530556",
+  "createdAt": "2026-03-17T08:58:11.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "I mostly agree with Mo. \n\nI have been victim to this dozens of times, whether it be fake tests that do nothing, insecure integrations, useEffects everywhere. \n\nIt does make you delusional because it is extremely convincing and has the skills to lie effectively"
+    }
+  ],
+  "truncated": false,
+  "media": [],
+  "card": null,
+  "article": null,
+  "quoted": {
+    "id": "2033532603433619845",
+    "url": "https://x.com/atmoio/status/2033532603433619845",
+    "createdAt": "2026-03-16T13:15:28.000Z",
+    "lang": "in",
+    "author": {
+      "name": "Mo",
+      "handle": "atmoio",
+      "avatar": "/static/images/x/avatars/atmoio.webp",
+      "verified": true,
+      "business": false
+    },
+    "text": [
+      {
+        "t": "text",
+        "v": "AI is making CEOs delusional"
+      }
+    ],
+    "truncated": false,
+    "media": [
+      {
+        "type": "video",
+        "poster": "/static/images/x/posts/2033532603433619845-1-poster.webp",
+        "width": 1200,
+        "height": 675,
+        "src": null,
+        "durationMs": 449300,
+        "alt": ""
+      }
+    ],
+    "card": null,
+    "article": null,
+    "stats": {
+      "replies": 983,
+      "reposts": null,
+      "likes": 19062,
+      "bookmarks": null,
+      "views": null
+    }
+  },
+  "stats": {
+    "replies": 10,
+    "reposts": null,
+    "likes": 130,
+    "bookmarks": null,
+    "views": null
+  }
+}

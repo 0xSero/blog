@@ -1,0 +1,365 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 13,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-10-04T18:49:25.000Z",
+ "display_text_range": [
+  0,
+  121
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/zVhI8WalBp",
+    "expanded_url": "https://x.com/EricF_Off/status/2106818993667682541/photo/1",
+    "indices": [
+     122,
+     145
+    ],
+    "url": "https://t.co/zVhI8WalBp"
+   }
+  ],
+  "user_mentions": [
+   {
+    "id_str": "1341331548566654977",
+    "indices": [
+     76,
+     83
+    ],
+    "name": "0xSero",
+    "screen_name": "0xSero"
+   }
+  ]
+ },
+ "id_str": "2106818993667682541",
+ "text": "My first local AI model running on my tiny Omarchy Geekom A8 box!\nThanks to @0xSero for the plugin that makes setup easy. https://t.co/zVhI8WalBp",
+ "user": {
+  "id_str": "729472760",
+  "name": "Eric F.",
+  "screen_name": "EricF_Off",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2106718669107556352/ksil4CBV_normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2106818993667682541"
+  ],
+  "editable_until_msecs": "1791143365000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/zVhI8WalBp",
+   "expanded_url": "https://x.com/EricF_Off/status/2106818993667682541/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    122,
+    145
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HTzq5X5WgAAcwrW.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 1032,
+      "w": 1843,
+      "x": 5,
+      "y": 0
+     },
+     {
+      "h": 1032,
+      "w": 1032,
+      "x": 410,
+      "y": 0
+     },
+     {
+      "h": 1032,
+      "w": 905,
+      "x": 474,
+      "y": 0
+     },
+     {
+      "h": 1032,
+      "w": 516,
+      "x": 668,
+      "y": 0
+     },
+     {
+      "h": 1032,
+      "w": 1853,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1032,
+    "width": 1853
+   },
+   "sizes": {
+    "large": {
+     "h": 1032,
+     "resize": "fit",
+     "w": 1853
+    },
+    "medium": {
+     "h": 668,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 379,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/zVhI8WalBp"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 1032,
+     "w": 1843,
+     "x": 5,
+     "y": 0
+    },
+    {
+     "h": 1032,
+     "w": 1032,
+     "x": 410,
+     "y": 0
+    },
+    {
+     "h": 1032,
+     "w": 905,
+     "x": 474,
+     "y": 0
+    },
+    {
+     "h": 1032,
+     "w": 516,
+     "x": 668,
+     "y": 0
+    },
+    {
+     "h": 1032,
+     "w": 1853,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/EricF_Off/status/2106818993667682541/photo/1",
+   "url": "https://pbs.twimg.com/media/HTzq5X5WgAAcwrW.jpg",
+   "width": 1853,
+   "height": 1032
+  }
+ ],
+ "conversation_count": 1,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 322,
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 11,
+  "retweet_count": 15,
+  "created_at": "2026-10-04T17:43:41.000Z",
+  "display_text_range": [
+   0,
+   84
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/CYOX3S2VRA",
+     "expanded_url": "https://x.com/0xSero/status/2106802452607467836/photo/1",
+     "indices": [
+      85,
+      108
+     ],
+     "url": "https://t.co/CYOX3S2VRA"
+    }
+   ],
+   "urls": [
+    {
+     "display_url": "plugins.omarchy.org/plugin.html?id…",
+     "expanded_url": "https://plugins.omarchy.org/plugin.html?id=sero.local-ai",
+     "indices": [
+      61,
+      84
+     ],
+     "url": "https://t.co/pcP2P3wbQ5"
+    }
+   ]
+  },
+  "id_str": "2106802452607467836",
+  "text": "Local AI on Omarchy is verified now!\n\nHelp me make it better\nhttps://t.co/pcP2P3wbQ5 https://t.co/CYOX3S2VRA",
+  "user": {
+   "id_str": "1341331548566654977",
+   "name": "0xSero",
+   "screen_name": "0xSero",
+   "is_blue_verified": true,
+   "profile_image_shape": "Circle",
+   "verified": false,
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+   "highlighted_label": {
+    "badge": {
+     "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+    },
+    "description": "EXO Labs",
+    "url": {
+     "url": "https://twitter.com/exolabs",
+     "url_type": "DeepLink"
+    },
+    "user_label_display_type": "Badge",
+    "user_label_type": "BusinessLabel"
+   }
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2106802452607467836"
+   ],
+   "editable_until_msecs": "1791139421000",
+   "edits_remaining": "5",
+   "is_edit_eligible": true
+  },
+  "mediaDetails": [
+   {
+    "display_url": "pic.x.com/CYOX3S2VRA",
+    "expanded_url": "https://x.com/0xSero/status/2106802452607467836/photo/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     85,
+     108
+    ],
+    "media_url_https": "https://pbs.twimg.com/media/HTzdf3VXQAApsGZ.jpg",
+    "original_info": {
+     "focus_rects": [
+      {
+       "h": 568,
+       "w": 1014,
+       "x": 0,
+       "y": 354
+      },
+      {
+       "h": 1014,
+       "w": 1014,
+       "x": 0,
+       "y": 96
+      },
+      {
+       "h": 1110,
+       "w": 974,
+       "x": 20,
+       "y": 0
+      },
+      {
+       "h": 1110,
+       "w": 555,
+       "x": 230,
+       "y": 0
+      },
+      {
+       "h": 1110,
+       "w": 1014,
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "height": 1110,
+     "width": 1014
+    },
+    "sizes": {
+     "large": {
+      "h": 1110,
+      "resize": "fit",
+      "w": 1014
+     },
+     "medium": {
+      "h": 1110,
+      "resize": "fit",
+      "w": 1014
+     },
+     "small": {
+      "h": 680,
+      "resize": "fit",
+      "w": 621
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "photo",
+    "url": "https://t.co/CYOX3S2VRA"
+   }
+  ],
+  "photos": [
+   {
+    "backgroundColor": {
+     "red": 204,
+     "green": 214,
+     "blue": 221
+    },
+    "cropCandidates": [
+     {
+      "h": 568,
+      "w": 1014,
+      "x": 0,
+      "y": 354
+     },
+     {
+      "h": 1014,
+      "w": 1014,
+      "x": 0,
+      "y": 96
+     },
+     {
+      "h": 1110,
+      "w": 974,
+      "x": 20,
+      "y": 0
+     },
+     {
+      "h": 1110,
+      "w": 555,
+      "x": 230,
+      "y": 0
+     },
+     {
+      "h": 1110,
+      "w": 1014,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "expandedUrl": "https://x.com/0xSero/status/2106802452607467836/photo/1",
+    "url": "https://pbs.twimg.com/media/HTzdf3VXQAApsGZ.jpg",
+    "width": 1014,
+    "height": 1110
+   }
+  ],
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

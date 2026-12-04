@@ -1,0 +1,41 @@
+{
+  "id": "2067520769798951158",
+  "url": "https://x.com/0xSero/status/2067520769798951158",
+  "createdAt": "2026-06-18T08:12:18.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "GLM-5.2 ONE SHOT - REAP + NVFP4\n\nThis is the best 1 shot minecraft clone I've seen built locally. \n\n- Night day system\n- Full item system\n- Animals \n- Infinite environment \n- Beautiful blocks \n- Character moves\n- Smooth controls\n\n---- 1 bug \n\nI can't click mine/craft"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/2067520769798951158-1-poster.webp",
+      "width": 574,
+      "height": 360,
+      "src": "/static/videos/x/2067520769798951158-1.mp4",
+      "durationMs": 50910,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 26,
+    "reposts": 12,
+    "likes": 197,
+    "bookmarks": 50,
+    "views": 14405
+  }
+}

@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 21,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-08-18T09:42:44.000Z",
+ "display_text_range": [
+  0,
+  168
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/ssR4hi31rs",
+    "expanded_url": "https://x.com/0xSero/status/2089649186530635986/photo/1",
+    "indices": [
+     169,
+     192
+    ],
+    "url": "https://t.co/ssR4hi31rs"
+   }
+  ]
+ },
+ "id_str": "2089649186530635986",
+ "text": "\"For the good that I would I do not: but the evil which I would not, that I do.\n\nNow if I do that I would not, it is no more I that do it, but sin that dwelleth in me.\" https://t.co/ssR4hi31rs",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2089649186530635986"
+  ],
+  "editable_until_msecs": "1787049764000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/ssR4hi31rs",
+   "expanded_url": "https://x.com/0xSero/status/2089649186530635986/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    169,
+    192
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HP_s0m6W0AAT5rh.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 560,
+      "w": 1000,
+      "x": 0,
+      "y": 144
+     },
+     {
+      "h": 752,
+      "w": 752,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 752,
+      "w": 660,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 752,
+      "w": 376,
+      "x": 136,
+      "y": 0
+     },
+     {
+      "h": 752,
+      "w": 1000,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 752,
+    "width": 1000
+   },
+   "sizes": {
+    "large": {
+     "h": 752,
+     "resize": "fit",
+     "w": 1000
+    },
+    "medium": {
+     "h": 752,
+     "resize": "fit",
+     "w": 1000
+    },
+    "small": {
+     "h": 511,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/ssR4hi31rs"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 560,
+     "w": 1000,
+     "x": 0,
+     "y": 144
+    },
+    {
+     "h": 752,
+     "w": 752,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 752,
+     "w": 660,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 752,
+     "w": 376,
+     "x": 136,
+     "y": 0
+    },
+    {
+     "h": 752,
+     "w": 1000,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2089649186530635986/photo/1",
+   "url": "https://pbs.twimg.com/media/HP_s0m6W0AAT5rh.jpg",
+   "width": 1000,
+   "height": 752
+  }
+ ],
+ "conversation_count": 1,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 43,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-10-11T23:39:45.000Z",
+ "display_text_range": [
+  0,
+  113
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2109…",
+    "expanded_url": "https://x.com/i/article/2109397560892719104",
+    "indices": [
+     90,
+     113
+    ],
+    "url": "https://t.co/SniD9YN8nH"
+   }
+  ]
+ },
+ "id_str": "2109428774622359897",
+ "text": "I really enjoyed reading Samuel what a great book to read with intention. Little puzzles. https://t.co/SniD9YN8nH",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2109428774622359897"
+  ],
+  "editable_until_msecs": "1791765585000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 3,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHUYyDd1XgAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 1200,
+    "original_img_url": "https://pbs.twimg.com/media/HUYyDd1XgAAxOVl.jpg",
+    "original_img_width": 3000
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMTA5Mzk3NTYwODkyNzE5MTA0",
+  "preview_text": "Saul's Fear.\nSamuel was tasked to mediate between his people and his god. Samuel's people demanded a king, someone who could fight their wars, and lead them among the nations.\nGod's will was rejected",
+  "rest_id": "2109397560892719104",
+  "title": "Fear & Faith"
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

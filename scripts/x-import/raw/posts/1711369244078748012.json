@@ -1,0 +1,161 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 26687,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2023-10-09T13:13:18.000Z",
+ "display_text_range": [
+  0,
+  136
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/SZ1uk1AZ5q",
+    "expanded_url": "https://x.com/MarioNawfal/status/1711369244078748012/video/1",
+    "indices": [
+     136,
+     159
+    ],
+    "url": "https://t.co/SZ1uk1AZ5q"
+   }
+  ]
+ },
+ "id_str": "1711369244078748012",
+ "text": "🚨BREAKING: Israeli Defense Minister: “No food, No electricity, No fuel, No water. We’re fighting human animals and we act accordingly.\" https://t.co/SZ1uk1AZ5q",
+ "user": {
+  "id_str": "1319287761048723458",
+  "name": "Mario Nawfal",
+  "screen_name": "MarioNawfal",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/1938244629071015936/UwtzYY-R_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/2012162102283407360/U-fPj6wg_bigger.jpg"
+   },
+   "description": "0xMarioNawfal",
+   "url": {
+    "url": "https://twitter.com/RoundtableSpace",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "1711369244078748012"
+  ],
+  "editable_until_msecs": "1696860798000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "additional_media_info": {},
+   "display_url": "pic.x.com/SZ1uk1AZ5q",
+   "expanded_url": "https://x.com/MarioNawfal/status/1711369244078748012/video/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    136,
+    159
+   ],
+   "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1711369116487966720/pu/img/hMpf2BjPq7QRwPSt.jpg",
+   "original_info": {
+    "focus_rects": [],
+    "height": 720,
+    "width": 508
+   },
+   "sizes": {
+    "large": {
+     "h": 720,
+     "resize": "fit",
+     "w": 508
+    },
+    "medium": {
+     "h": 720,
+     "resize": "fit",
+     "w": 508
+    },
+    "small": {
+     "h": 680,
+     "resize": "fit",
+     "w": 480
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "video",
+   "url": "https://t.co/SZ1uk1AZ5q",
+   "video_info": {
+    "aspect_ratio": [
+     127,
+     180
+    ],
+    "duration_millis": 15045,
+    "variants": [
+     {
+      "content_type": "application/x-mpegURL",
+      "url": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/pl/kWJbwTk5eFwpXEr5.m3u8?tag=12&v=63a"
+     },
+     {
+      "bitrate": 632000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/vid/avc1/320x452/4iWhgR8LZwi1nNG2.mp4?tag=12"
+     },
+     {
+      "bitrate": 950000,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/vid/avc1/508x720/b3rJG_qD7n4pKPMZ.mp4?tag=12"
+     }
+    ]
+   }
+  }
+ ],
+ "photos": [],
+ "video": {
+  "aspectRatio": [
+   127,
+   180
+  ],
+  "contentType": "media_entity",
+  "durationMs": 15045,
+  "mediaAvailability": {
+   "status": "available"
+  },
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1711369116487966720/pu/img/hMpf2BjPq7QRwPSt.jpg",
+  "variants": [
+   {
+    "type": "application/x-mpegURL",
+    "src": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/pl/kWJbwTk5eFwpXEr5.m3u8?tag=12&v=63a"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/vid/avc1/320x452/4iWhgR8LZwi1nNG2.mp4?tag=12"
+   },
+   {
+    "type": "video/mp4",
+    "src": "https://video.twimg.com/ext_tw_video/1711369116487966720/pu/vid/avc1/508x720/b3rJG_qD7n4pKPMZ.mp4?tag=12"
+   }
+  ],
+  "videoId": {
+   "type": "tweet",
+   "id": "1711369244078748012"
+  },
+  "viewCount": 0
+ },
+ "conversation_count": 3025,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false,
+ "note_tweet": {
+  "id": "Tm90ZVR3ZWV0UmVzdWx0czoxNzExMzY5MjQ0MDM2NzY3NzQ1"
+ }
+}

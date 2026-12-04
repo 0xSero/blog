@@ -1,0 +1,76 @@
+{
+  "id": "2108298929318298098",
+  "url": "https://x.com/Nateemerson/status/2108298929318298098",
+  "createdAt": "2026-10-08T20:50:09.000Z",
+  "lang": "en",
+  "author": {
+    "name": "Nate",
+    "handle": "Nateemerson",
+    "avatar": "/static/images/x/avatars/nateemerson.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "Sero got to me just in time to save me from a boring Ubuntu LTS…"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2108298929318298098-1.webp",
+      "width": 1400,
+      "height": 993,
+      "alt": "Photo of monitor showing Omarchy installer with “Installed Omarchy in 1m2s”"
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": {
+    "id": "2108260146195407081",
+    "url": "https://x.com/Nateemerson/status/2108260146195407081",
+    "createdAt": "2026-10-08T18:16:03.000Z",
+    "lang": "en",
+    "author": {
+      "name": "Nate",
+      "handle": "Nateemerson",
+      "avatar": "/static/images/x/avatars/nateemerson.webp",
+      "verified": true,
+      "business": false
+    },
+    "text": [
+      {
+        "t": "text",
+        "v": "Installing OSes on my new build today…was gonna go Ubuntu LTS for stability and standards’ sake….can I be of use with Ubuntu LTS or are you gonna convince me to switch to an Omarchy ISO at the final hour?"
+      }
+    ],
+    "truncated": false,
+    "media": [
+      {
+        "type": "photo",
+        "src": "/static/images/x/posts/2108260146195407081-1.webp",
+        "width": 1400,
+        "height": 1867,
+        "alt": ""
+      }
+    ],
+    "card": null,
+    "article": null,
+    "stats": {
+      "replies": 3,
+      "reposts": null,
+      "likes": 3,
+      "bookmarks": null,
+      "views": null
+    }
+  },
+  "stats": {
+    "replies": 1,
+    "reposts": 1,
+    "likes": 6,
+    "bookmarks": null,
+    "views": 2598
+  }
+}

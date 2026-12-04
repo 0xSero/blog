@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 120,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-03-07T15:32:42.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2030…",
+    "expanded_url": "http://x.com/i/article/2030301869004718080",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/oaNpgtyQiB"
+   }
+  ]
+ },
+ "id_str": "2030305649586778604",
+ "text": "https://t.co/oaNpgtyQiB",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2030305649586778604"
+  ],
+  "editable_until_msecs": "1772901162000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 7,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHC0WfMXbwAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 550,
+    "original_img_url": "https://pbs.twimg.com/media/HC0WfMXbwAASExa.jpg",
+    "original_img_width": 1376
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDMwMzAxODY5MDA0NzE4MDgw",
+  "preview_text": "Am I addicted to AI? \nI grew up feeling extremely dis-empowered in life, I couldn't get an education, I had to work a really bad job, I had no car or home, and my family lived across the world.\nWhen I",
+  "rest_id": "2030301869004718080",
+  "title": "On addiction and AI."
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

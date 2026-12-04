@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 5,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2025-05-05T15:03:26.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/1919…",
+    "expanded_url": "http://x.com/i/article/1919403207211577344",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/8Opx1StKvU"
+   }
+  ]
+ },
+ "id_str": "1919407597913821550",
+ "text": "https://t.co/8Opx1StKvU",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "1919407597913821550"
+  ],
+  "editable_until_msecs": "1746461006000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 0,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABGqMYPK0WgAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 1037,
+    "original_img_url": "https://pbs.twimg.com/media/GqMYPK0WgAAitzH.jpg",
+    "original_img_width": 2592
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToxOTE5NDAzMjA3MjExNTc3MzQ0",
+  "preview_text": "Mastering AI-Assisted Coding: The Ultimate Guide to Cursor & Claude Code\nAI-assisted coding has fundamentally transformed how I build software. After spending months deeply exploring and optimizing my",
+  "rest_id": "1919403207211577344",
+  "title": "AI assisted coding, my experience."
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

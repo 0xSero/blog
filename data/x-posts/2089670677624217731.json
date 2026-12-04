@@ -1,0 +1,39 @@
+{
+  "id": "2089670677624217731",
+  "url": "https://x.com/0xSero/status/2089670677624217731",
+  "createdAt": "2026-08-18T11:08:08.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "The blood makes us human, makes us more than human, makes us human no more."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2089670677624217731-1.webp",
+      "width": 1376,
+      "height": 1234,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 3,
+    "reposts": null,
+    "likes": 22,
+    "bookmarks": 1,
+    "views": 2608
+  }
+}

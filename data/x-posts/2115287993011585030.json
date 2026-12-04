@@ -1,0 +1,39 @@
+{
+  "id": "2115287993011585030",
+  "url": "https://x.com/0xSero/status/2115287993011585030",
+  "createdAt": "2026-10-28T03:42:12.000Z",
+  "lang": "hu",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "melt"
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "photo",
+      "src": "/static/images/x/posts/2115287993011585030-1.webp",
+      "width": 1400,
+      "height": 875,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 14,
+    "reposts": 10,
+    "likes": 73,
+    "bookmarks": 5,
+    "views": 20309
+  }
+}

@@ -1,0 +1,178 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 22,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-08-18T11:08:08.000Z",
+ "display_text_range": [
+  0,
+  75
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/yij98jWRy7",
+    "expanded_url": "https://x.com/0xSero/status/2089670677624217731/photo/1",
+    "indices": [
+     76,
+     99
+    ],
+    "url": "https://t.co/yij98jWRy7"
+   }
+  ]
+ },
+ "id_str": "2089670677624217731",
+ "text": "The blood makes us human, makes us more than human, makes us human no more. https://t.co/yij98jWRy7",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2089670677624217731"
+  ],
+  "editable_until_msecs": "1787054888000",
+  "edits_remaining": "5",
+  "is_edit_eligible": true
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/yij98jWRy7",
+   "expanded_url": "https://x.com/0xSero/status/2089670677624217731/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    76,
+    99
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HQAAGabWIAAyNVQ.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 771,
+      "w": 1376,
+      "x": 0,
+      "y": 62
+     },
+     {
+      "h": 1234,
+      "w": 1234,
+      "x": 142,
+      "y": 0
+     },
+     {
+      "h": 1234,
+      "w": 1082,
+      "x": 294,
+      "y": 0
+     },
+     {
+      "h": 1234,
+      "w": 617,
+      "x": 620,
+      "y": 0
+     },
+     {
+      "h": 1234,
+      "w": 1376,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 1234,
+    "width": 1376
+   },
+   "sizes": {
+    "large": {
+     "h": 1234,
+     "resize": "fit",
+     "w": 1376
+    },
+    "medium": {
+     "h": 1076,
+     "resize": "fit",
+     "w": 1200
+    },
+    "small": {
+     "h": 610,
+     "resize": "fit",
+     "w": 680
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/yij98jWRy7"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 771,
+     "w": 1376,
+     "x": 0,
+     "y": 62
+    },
+    {
+     "h": 1234,
+     "w": 1234,
+     "x": 142,
+     "y": 0
+    },
+    {
+     "h": 1234,
+     "w": 1082,
+     "x": 294,
+     "y": 0
+    },
+    {
+     "h": 1234,
+     "w": 617,
+     "x": 620,
+     "y": 0
+    },
+    {
+     "h": 1234,
+     "w": 1376,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/0xSero/status/2089670677624217731/photo/1",
+   "url": "https://pbs.twimg.com/media/HQAAGabWIAAyNVQ.jpg",
+   "width": 1376,
+   "height": 1234
+  }
+ ],
+ "conversation_count": 3,
+ "news_action_type": "conversation",
+ "isEdited": false,
+ "isStaleEdit": false
+}

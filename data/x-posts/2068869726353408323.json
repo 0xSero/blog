@@ -1,0 +1,41 @@
+{
+  "id": "2068869726353408323",
+  "url": "https://x.com/0xSero/status/2068869726353408323",
+  "createdAt": "2026-06-22T01:32:35.000Z",
+  "lang": "en",
+  "author": {
+    "name": "0xSero",
+    "handle": "0xSero",
+    "avatar": "/static/images/x/avatars/0xsero.webp",
+    "verified": true,
+    "business": false
+  },
+  "text": [
+    {
+      "t": "text",
+      "v": "GLM-5.2-REAP-NVFP4 \n\nThis experiment I calibrated the model on 30,000+ samples of my agent sessions, tweets, writing, and codebases. \n\nPretty charming, every dataset produced something different."
+    }
+  ],
+  "truncated": false,
+  "media": [
+    {
+      "type": "video",
+      "poster": "/static/images/x/posts/2068869726353408323-1-poster.webp",
+      "width": 924,
+      "height": 720,
+      "src": "/static/videos/x/2068869726353408323-1.mp4",
+      "durationMs": 18628,
+      "alt": ""
+    }
+  ],
+  "card": null,
+  "article": null,
+  "quoted": null,
+  "stats": {
+    "replies": 20,
+    "reposts": 9,
+    "likes": 363,
+    "bookmarks": 103,
+    "views": 22663
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 12,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-12-04T13:39:47.000Z",
+ "display_text_range": [
+  0,
+  51
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2128…",
+    "expanded_url": "https://x.com/i/article/2128814940769177600",
+    "indices": [
+     28,
+     51
+    ],
+    "url": "https://t.co/XGiaJxcXnI"
+   }
+  ]
+ },
+ "id_str": "2128846730749726915",
+ "text": "How I fixed my broken self. https://t.co/XGiaJxcXnI",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2128846730749726915"
+  ],
+  "editable_until_msecs": "1796395187000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 0,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHYsunC0XMAAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 2142,
+    "original_img_url": "https://pbs.twimg.com/media/HYsunC0XMAAjpnu.jpg",
+    "original_img_width": 4096
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMTI4ODE0OTQwNzY5MTc3NjAw",
+  "preview_text": "Can you play the hand that you've been dealt?\nI've written ad nauseam about everything I dislike in the world, including in myself. Looking back after the purge, I am grateful I've done so but I can",
+  "rest_id": "2128814940769177600",
+  "title": "Free yourself one step at a time"
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

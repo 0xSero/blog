@@ -1,0 +1,353 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 7236,
+ "lang": "en",
+ "possibly_sensitive": false,
+ "created_at": "2026-06-18T12:40:30.000Z",
+ "display_text_range": [
+  0,
+  273
+ ],
+ "entities": {
+  "media": [
+   {
+    "display_url": "pic.x.com/qIPuU63W9D",
+    "expanded_url": "https://x.com/UnslothAI/status/2067588262156501497/photo/1",
+    "indices": [
+     273,
+     296
+    ],
+    "url": "https://t.co/qIPuU63W9D"
+   }
+  ],
+  "urls": [
+   {
+    "display_url": "unsloth.ai/docs/models/gl…",
+    "expanded_url": "https://unsloth.ai/docs/models/glm-5.2",
+    "indices": [
+     219,
+     242
+    ],
+    "url": "https://t.co/bI7FeeKHDd"
+   },
+   {
+    "display_url": "huggingface.co/unsloth/GLM-5.…",
+    "expanded_url": "https://huggingface.co/unsloth/GLM-5.2-GGUF",
+    "indices": [
+     249,
+     272
+    ],
+    "url": "https://t.co/BMkxswdj5N"
+   }
+  ]
+ },
+ "id_str": "2067588262156501497",
+ "text": "GLM-5.2 can now be run locally!🔥\n\nThe 2-bit model retains ~82% accuracy after we shrunk it from 1.51TB to 238GB (-84% size).\n\nRun on a 256GB Mac or RAM/VRAM setups.\n\nGLM-5.2 is the strongest open model to date.\n\nGuide: https://t.co/bI7FeeKHDd\nGGUF: https://t.co/BMkxswdj5N https://t.co/qIPuU63W9D",
+ "user": {
+  "id_str": "1730159888402395136",
+  "name": "Unsloth AI",
+  "screen_name": "UnslothAI",
+  "is_blue_verified": true,
+  "profile_image_shape": "Square",
+  "verified": false,
+  "verified_type": "Business",
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2036313340616777728/OLALWB2__normal.jpg"
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2067588262156501497"
+  ],
+  "editable_until_msecs": "1781790030000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "mediaDetails": [
+  {
+   "display_url": "pic.x.com/qIPuU63W9D",
+   "expanded_url": "https://x.com/UnslothAI/status/2067588262156501497/photo/1",
+   "ext_media_availability": {
+    "status": "Available"
+   },
+   "indices": [
+    273,
+    296
+   ],
+   "media_url_https": "https://pbs.twimg.com/media/HLGMdgbaUAAXoj1.jpg",
+   "original_info": {
+    "focus_rects": [
+     {
+      "h": 2046,
+      "w": 3654,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 3654,
+      "w": 3654,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 4096,
+      "w": 3593,
+      "x": 61,
+      "y": 0
+     },
+     {
+      "h": 4096,
+      "w": 2048,
+      "x": 1606,
+      "y": 0
+     },
+     {
+      "h": 4096,
+      "w": 3654,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "height": 4096,
+    "width": 3654
+   },
+   "sizes": {
+    "large": {
+     "h": 2048,
+     "resize": "fit",
+     "w": 1827
+    },
+    "medium": {
+     "h": 1200,
+     "resize": "fit",
+     "w": 1071
+    },
+    "small": {
+     "h": 680,
+     "resize": "fit",
+     "w": 607
+    },
+    "thumb": {
+     "h": 150,
+     "resize": "crop",
+     "w": 150
+    }
+   },
+   "type": "photo",
+   "url": "https://t.co/qIPuU63W9D"
+  }
+ ],
+ "photos": [
+  {
+   "backgroundColor": {
+    "red": 204,
+    "green": 214,
+    "blue": 221
+   },
+   "cropCandidates": [
+    {
+     "h": 2046,
+     "w": 3654,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 3654,
+     "w": 3654,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 4096,
+     "w": 3593,
+     "x": 61,
+     "y": 0
+    },
+    {
+     "h": 4096,
+     "w": 2048,
+     "x": 1606,
+     "y": 0
+    },
+    {
+     "h": 4096,
+     "w": 3654,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "expandedUrl": "https://x.com/UnslothAI/status/2067588262156501497/photo/1",
+   "url": "https://pbs.twimg.com/media/HLGMdgbaUAAXoj1.jpg",
+   "width": 3654,
+   "height": 4096
+  }
+ ],
+ "conversation_count": 265,
+ "news_action_type": "conversation",
+ "quoted_tweet": {
+  "favorite_count": 13041,
+  "lang": "en",
+  "possibly_sensitive": false,
+  "reply_count": 717,
+  "retweet_count": 1719,
+  "created_at": "2026-06-16T17:40:19.000Z",
+  "display_text_range": [
+   0,
+   277
+  ],
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/SjGPSVhePJ",
+     "expanded_url": "https://x.com/Zai_org/status/2066938937344495629/photo/1",
+     "indices": [
+      278,
+      301
+     ],
+     "url": "https://t.co/SjGPSVhePJ"
+    }
+   ]
+  },
+  "id_str": "2066938937344495629",
+  "text": "Introducing GLM-5.2: Frontier Intelligence, Open Weights\n\n- Significant improvements in coding and agentic tasks\n- Strong long-horizon capabilities with a 1M context window\n- Two levels of reasoning effort: GLM-5.2 (max) pushes the limits, while GLM-5.2 (high) strikes a strong https://t.co/SjGPSVhePJ",
+  "user": {
+   "id_str": "1726486879456096256",
+   "name": "Z.ai",
+   "screen_name": "Zai_org",
+   "is_blue_verified": false,
+   "profile_image_shape": "Square",
+   "verified": false,
+   "verified_type": "Business",
+   "profile_image_url_https": "https://pbs.twimg.com/profile_images/1970775077181411328/W8XKaUIh_normal.jpg"
+  },
+  "edit_control": {
+   "edit_tweet_ids": [
+    "2066938937344495629"
+   ],
+   "editable_until_msecs": "1781635219000",
+   "edits_remaining": "5",
+   "is_edit_eligible": false
+  },
+  "mediaDetails": [
+   {
+    "display_url": "pic.x.com/SjGPSVhePJ",
+    "expanded_url": "https://x.com/Zai_org/status/2066938937344495629/photo/1",
+    "ext_media_availability": {
+     "status": "Available"
+    },
+    "indices": [
+     278,
+     301
+    ],
+    "media_url_https": "https://pbs.twimg.com/media/HK84LPRXQAA6x0_.jpg",
+    "original_info": {
+     "focus_rects": [
+      {
+       "h": 2294,
+       "w": 4096,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 2720,
+       "w": 2720,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 2720,
+       "w": 2386,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 2720,
+       "w": 1360,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": 2720,
+       "w": 4096,
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "height": 2720,
+     "width": 4096
+    },
+    "sizes": {
+     "large": {
+      "h": 1360,
+      "resize": "fit",
+      "w": 2048
+     },
+     "medium": {
+      "h": 797,
+      "resize": "fit",
+      "w": 1200
+     },
+     "small": {
+      "h": 452,
+      "resize": "fit",
+      "w": 680
+     },
+     "thumb": {
+      "h": 150,
+      "resize": "crop",
+      "w": 150
+     }
+    },
+    "type": "photo",
+    "url": "https://t.co/SjGPSVhePJ"
+   }
+  ],
+  "photos": [
+   {
+    "backgroundColor": {
+     "red": 204,
+     "green": 214,
+     "blue": 221
+    },
+    "cropCandidates": [
+     {
+      "h": 2294,
+      "w": 4096,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 2720,
+      "w": 2720,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 2720,
+      "w": 2386,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 2720,
+      "w": 1360,
+      "x": 0,
+      "y": 0
+     },
+     {
+      "h": 2720,
+      "w": 4096,
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "expandedUrl": "https://x.com/Zai_org/status/2066938937344495629/photo/1",
+    "url": "https://pbs.twimg.com/media/HK84LPRXQAA6x0_.jpg",
+    "width": 4096,
+    "height": 2720
+   }
+  ],
+  "isEdited": false,
+  "isStaleEdit": false
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}

@@ -1,0 +1,52 @@
+{
+ "expanded": false,
+ "id": "2066938937344495629",
+ "length": 529,
+ "segments": [
+  {
+   "t": "text",
+   "v": "Introducing GLM-5.2: Frontier Intelligence, Open Weights\n\n- Significant improvements in coding and agentic tasks\n- Strong long-horizon capabilities with a 1M context window\n- Two levels of reasoning effort: GLM-5.2 (max) pushes the limits, while GLM-5.2 (high) strikes a strong balance between performance and token efficiency\n- MIT-licensed open weights\n- Same API pricing as GLM-5.1\n\nTech Blog: "
+  },
+  {
+   "href": "http://z.ai/blog/glm-5.2",
+   "t": "link",
+   "v": "z.ai/blog/glm-5.2"
+  },
+  {
+   "t": "text",
+   "v": "\nWeights: "
+  },
+  {
+   "href": "http://huggingface.co/zai-org/GLM-5.2",
+   "t": "link",
+   "v": "huggingface.co/zai-org/GLM-5.2"
+  },
+  {
+   "t": "text",
+   "v": "\nAPI: "
+  },
+  {
+   "href": "http://docs.z.ai/guides/llm/glm-5.2",
+   "t": "link",
+   "v": "docs.z.ai/guides/llm/glm…"
+  },
+  {
+   "t": "text",
+   "v": "\nCoding Plan: "
+  },
+  {
+   "href": "http://z.ai/subscribe",
+   "t": "link",
+   "v": "z.ai/subscribe"
+  },
+  {
+   "t": "text",
+   "v": "\nChat: "
+  },
+  {
+   "href": "http://chat.z.ai",
+   "t": "link",
+   "v": "chat.z.ai"
+  }
+ ]
+}

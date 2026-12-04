@@ -1,0 +1,74 @@
+{
+ "__typename": "Tweet",
+ "favorite_count": 1967,
+ "lang": "zxx",
+ "possibly_sensitive": false,
+ "created_at": "2026-06-26T20:20:57.000Z",
+ "display_text_range": [
+  0,
+  23
+ ],
+ "entities": {
+  "urls": [
+   {
+    "display_url": "x.com/i/article/2070…",
+    "expanded_url": "http://x.com/i/article/2070592846554361856",
+    "indices": [
+     0,
+     23
+    ],
+    "url": "https://t.co/mCKYSBtzne"
+   }
+  ]
+ },
+ "id_str": "2070603243797844338",
+ "text": "https://t.co/mCKYSBtzne",
+ "user": {
+  "id_str": "1341331548566654977",
+  "name": "0xSero",
+  "screen_name": "0xSero",
+  "is_blue_verified": true,
+  "profile_image_shape": "Circle",
+  "verified": false,
+  "profile_image_url_https": "https://pbs.twimg.com/profile_images/2128600027551371264/dIzUha8g_normal.jpg",
+  "highlighted_label": {
+   "badge": {
+    "url": "https://pbs.twimg.com/profile_images/1772318997569998848/si2_A2yj_bigger.jpg"
+   },
+   "description": "EXO Labs",
+   "url": {
+    "url": "https://twitter.com/exolabs",
+    "url_type": "DeepLink"
+   },
+   "user_label_display_type": "Badge",
+   "user_label_type": "BusinessLabel"
+  }
+ },
+ "edit_control": {
+  "edit_tweet_ids": [
+   "2070603243797844338"
+  ],
+  "editable_until_msecs": "1782508857000",
+  "edits_remaining": "5",
+  "is_edit_eligible": false
+ },
+ "conversation_count": 88,
+ "news_action_type": "conversation",
+ "article": {
+  "cover_media": {
+   "id": "QXBpTWVkaWE6DAAFCgABHLxAT1LW8AAKAAISnV3vzlcQAQAA",
+   "media_info": {
+    "__typename": "ApiImage",
+    "original_img_height": 467,
+    "original_img_url": "https://pbs.twimg.com/media/HLxAT1LW8AAOYKc.jpg",
+    "original_img_width": 1168
+   }
+  },
+  "id": "QXJ0aWNsZUVudGl0eToyMDcwNTkyODQ2NTU0MzYxODU2",
+  "preview_text": "Whether you want to believe it or not, the powers that be are reacting to the distribution of intelligence and power in the way they always do. \n\nBy capturing the points of development and",
+  "rest_id": "2070592846554361856",
+  "title": "It's NOW or NEVER "
+ },
+ "isEdited": false,
+ "isStaleEdit": false
+}
