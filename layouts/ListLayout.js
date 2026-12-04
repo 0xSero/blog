@@ -1,93 +1,157 @@
-import Link from '@/components/Link'
-import Tag, { TagList } from '@/components/Tag'
-import siteMetadata from '@/data/siteMetadata'
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
+import { FeaturePost, PostRow } from '@/components/PostCard'
 import Pagination from '@/components/Pagination'
-import formatDate from '@/lib/utils/formatDate'
+import { Search } from '@/components/icons'
+import { yearOf } from '@/lib/format'
 
-export default function ListLayout({ posts, title, initialDisplayPosts = [], pagination }) {
-  const [searchValue, setSearchValue] = useState('')
-  const filteredBlogPosts = posts.filter((frontMatter) => {
-    const searchContent =
-      frontMatter.title + frontMatter.summary + (frontMatter.tags || []).join(' ')
-    return searchContent.toLowerCase().includes(searchValue.toLowerCase())
-  })
+const matches = (post, query) => {
+  if (!query) return true
+  const haystack = [post.title, post.summary, post.category, ...(post.tags || [])]
+    .join(' ')
+    .toLowerCase()
+  return query
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean)
+    .every((word) => haystack.includes(word))
+}
 
-  // If initialDisplayPosts exist, display it if no searchValue is specified
-  const displayPosts =
-    initialDisplayPosts.length > 0 && !searchValue ? initialDisplayPosts : filteredBlogPosts
+/**
+ * The writing index: lead story, category filter, search, then posts by year.
+ * `feature` shows the newest post large when nothing is being filtered.
+ */
+export default function ListLayout({
+  posts,
+  title,
+  eyebrow = 'Writing',
+  intro,
+  feature = false,
+  pagination,
+}) {
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState('All')
+
+  const categories = useMemo(() => {
+    const counts = {}
+    for (const post of posts) {
+      if (post.category) counts[post.category] = (counts[post.category] || 0) + 1
+    }
+    return Object.keys(counts).sort((a, b) => counts[b] - counts[a])
+  }, [posts])
+
+  const filtered = useMemo(
+    () =>
+      posts.filter(
+        (post) => (category === 'All' || post.category === category) && matches(post, query.trim())
+      ),
+    [posts, category, query]
+  )
+
+  const filtering = Boolean(query.trim()) || category !== 'All'
+  const lead = feature && !filtering && filtered.length > 0 ? filtered[0] : null
+  const rest = lead ? filtered.slice(1) : filtered
+
+  const byYear = []
+  for (const post of rest) {
+    const year = yearOf(post.date) || 'Undated'
+    const group = byYear[byYear.length - 1]
+    if (group && group.year === year) group.posts.push(post)
+    else byYear.push({ year, posts: [post] })
+  }
 
   return (
-    <>
-      {/* Hero Section */}
-      <div className="section-breathe">
-        <h1 className="mb-4 text-4xl font-semibold text-text-primary md:text-5xl">{title}</h1>
-        <p className="max-w-2xl text-lg text-text-secondary">
-          Insights on software development, AI, and technology.
-        </p>
-      </div>
+    <div className="page pt-top">
+      <header className="max-w-3xl">
+        <p className="eyebrow">{eyebrow}</p>
+        <h1 className="title-1 mt-5">{title}</h1>
+        {intro && <p className="lede mt-6">{intro}</p>}
+      </header>
 
-      {/* Search */}
-      <div className="relative mb-8 max-w-lg">
-        <input
-          aria-label="Search articles"
-          type="text"
-          onChange={(e) => setSearchValue(e.target.value)}
-          placeholder="Search articles..."
-          className="border-border-default block w-full rounded-lg border bg-surface-elevated px-4 py-3 text-text-primary placeholder-text-muted focus:border-border-accent focus:outline-none focus:ring-2 focus:ring-border-accent"
-        />
-        <svg
-          className="absolute right-4 top-3.5 h-5 w-5 text-text-muted"
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth={2}
-            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-          />
-        </svg>
-      </div>
-
-      {/* Blog Grid - Japanese Minimalism: no cards, asymmetric dividers */}
-      <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
-        {!filteredBlogPosts.length && (
-          <p className="col-span-full text-center text-text-secondary">No posts found.</p>
+      <div className="mt-14 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+        {categories.length > 1 ? (
+          <div className="no-scrollbar -mx-gutter flex gap-2 overflow-x-auto px-gutter md:mx-0 md:flex-wrap md:px-0">
+            {['All', ...categories].map((name) => (
+              <button
+                key={name}
+                type="button"
+                className="chip shrink-0"
+                aria-pressed={category === name}
+                onClick={() => setCategory(name)}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <span />
         )}
-        {displayPosts.map((frontMatter) => {
-          const { slug, date, title, summary, tags } = frontMatter
-          return (
-            <article key={slug} className="group divider-asymmetric relative pb-8">
-              {/* Tags */}
-              <div className="mb-3">
-                <TagList tags={tags} limit={2} />
-              </div>
-
-              {/* Title */}
-              <h2 className="mb-2 text-xl font-semibold text-text-primary transition-colors group-hover:text-accent-subtle">
-                <Link href={`/blog/${slug}`}>{title}</Link>
-              </h2>
-
-              {/* Summary */}
-              <p className="line-clamp-2 mb-4 flex-1 text-sm text-text-secondary">{summary}</p>
-
-              {/* Date */}
-              <time className="text-sm text-text-muted" dateTime={date}>
-                {formatDate(date)}
-              </time>
-            </article>
-          )
-        })}
+        <div className="relative w-full md:w-72">
+          <label htmlFor="post-search" className="sr-only">
+            Search writing
+          </label>
+          <Search
+            size={16}
+            className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-ink-faint"
+          />
+          <input
+            id="post-search"
+            type="search"
+            name="q"
+            autoComplete="off"
+            placeholder="Search writing"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            className="input py-2.5 pl-10 text-[0.9375rem]"
+          />
+        </div>
       </div>
 
-      {pagination && pagination.totalPages > 1 && !searchValue && (
-        <div className="mt-12">
+      <p className="sr-only" role="status" aria-live="polite">
+        {filtering ? `${filtered.length} ${filtered.length === 1 ? 'result' : 'results'}` : ''}
+      </p>
+
+      {lead && (
+        <div className="mt-14">
+          <FeaturePost post={lead} eager />
+        </div>
+      )}
+
+      {filtered.length === 0 && (
+        <div className="py-20 text-center">
+          <p className="font-serif text-2xl text-ink">Nothing matches that.</p>
+          <p className="mt-2 text-ink-soft">Try a different word, or clear the filters.</p>
+          <button
+            type="button"
+            className="btn-ghost mt-6"
+            onClick={() => {
+              setQuery('')
+              setCategory('All')
+            }}
+          >
+            Clear filters
+          </button>
+        </div>
+      )}
+
+      {byYear.map((group) => (
+        <section key={group.year} className="mt-24" aria-label={`Published in ${group.year}`}>
+          <div className="flex items-baseline gap-4 border-b border-ink/15 pb-5">
+            <h2 className="tabular font-serif text-3xl leading-none text-ink">{group.year}</h2>
+            <span className="eyebrow">
+              {group.posts.length} {group.posts.length === 1 ? 'piece' : 'pieces'}
+            </span>
+          </div>
+          {group.posts.map((post) => (
+            <PostRow key={post.slug} post={post} />
+          ))}
+        </section>
+      ))}
+
+      {pagination && pagination.totalPages > 1 && !filtering && (
+        <div className="mt-10">
           <Pagination currentPage={pagination.currentPage} totalPages={pagination.totalPages} />
         </div>
       )}
-    </>
+    </div>
   )
 }

@@ -1,0 +1,37 @@
+/*
+ * Design tokens.
+ *
+ * Two themes share one set of names. "Ink" is the default dark theme: warm black,
+ * parchment text, one red accent. "Vellum" is its light counterpart. Values are RGB
+ * triplets so Tailwind can apply opacity (`text-ink/70`, `border-ink/10`).
+ * Every text color below passes WCAG AA against its background.
+ */
+:root {
+  --bg: 244 239 228;
+  --raised: 251 248 241;
+  --sunken: 235 228 213;
+  --ink: 33 29 23;
+  --ink-soft: 78 71 60;
+  --ink-faint: 111 103 89;
+  --accent: 178 34 28;
+  --accent-strong: 150 24 20;
+  --positive: 40 104 66;
+  --negative: 168 48 38;
+  --shadow: 60 45 20;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 15 14 12;
+  --raised: 23 21 18;
+  --sunken: 10 9 8;
+  --ink: 236 230 218;
+  --ink-soft: 185 176 161;
+  --ink-faint: 138 130 117;
+  --accent: 235 64 52;
+  --accent-strong: 246 104 88;
+  --positive: 124 190 142;
+  --negative: 235 126 110;
+  --shadow: 0 0 0;
+  color-scheme: dark;
+}

@@ -1,207 +1,94 @@
-import { PageSEO } from '@/components/SEO'
-import { SlideUp } from '@/lib/transitions/PageTransition'
 import Link from '@/components/Link'
-import { useEffect, useRef } from 'react'
-
-const sponsors = [
-  {
-    name: 'Anthropic',
-    description: 'Claude Code Warsaw',
-    href: 'https://anthropic.com',
-  },
-  {
-    name: 'Factory AI',
-    description: 'Droid CLI support',
-    href: 'https://factory.ai',
-  },
-  {
-    name: 'Nvidia',
-    description: 'Compute for LLM compressions Nemotron, Qwen',
-    href: 'https://nvidia.com',
-  },
-  {
-    name: 'TNG Technology',
-    description: 'Compute for research on LLM compression',
-    href: 'https://tngtech.com',
-  },
-  {
-    name: 'Lambda AI',
-    description: 'Compute for GLM-5.1-REAP',
-    href: 'https://lambdalabs.com',
-  },
-  {
-    name: 'Prime Intellect',
-    description: 'Compute for GLM-4.7-REAP',
-    href: 'https://primeintellect.ai',
-  },
-  {
-    name: 'Hot Aisle',
-    description: 'Compute for AMD support in vllm-studio',
-    href: 'https://hotaisle.com',
-  },
-]
+import { PageSEO } from '@/components/SEO'
+import { ArrowRight, ArrowUpRight } from '@/components/icons'
+import siteMetadata from '@/data/siteMetadata'
+import supporters from '@/data/supporters'
 
 export default function Sponsors() {
-  const canvasRef = useRef(null)
-
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas) return
-
-    const ctx = canvas.getContext('2d')
-    let animationId
-    let particles = []
-    let scale = 1
-
-    const resize = () => {
-      scale = Math.min(window.devicePixelRatio || 1, 2)
-      canvas.width = window.innerWidth * scale
-      canvas.height = window.innerHeight * scale
-      canvas.style.width = `${window.innerWidth}px`
-      canvas.style.height = `${window.innerHeight}px`
-      ctx.setTransform(scale, 0, 0, scale, 0, 0)
-
-      const particleCount = Math.min(
-        Math.floor((window.innerWidth * window.innerHeight) / 20000),
-        60
-      )
-      particles = Array.from({ length: particleCount }, () => ({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        vx: (Math.random() - 0.5) * 0.2,
-        vy: (Math.random() - 0.5) * 0.2,
-        radius: Math.random() * 1.2 + 0.3,
-        alpha: Math.random() * 0.2 + 0.05,
-      }))
-    }
-
-    const animate = () => {
-      const width = canvas.width / scale
-      const height = canvas.height / scale
-
-      ctx.fillStyle = 'hsl(30, 5%, 10.5%)'
-      ctx.fillRect(0, 0, width, height)
-
-      particles.forEach((p) => {
-        p.x += p.vx
-        p.y += p.vy
-        if (p.x < 0 || p.x > width) p.vx *= -1
-        if (p.y < 0 || p.y > height) p.vy *= -1
-
-        ctx.beginPath()
-        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2)
-        ctx.fillStyle = `hsla(40, 20%, 80%, ${p.alpha})`
-        ctx.fill()
-      })
-
-      for (let i = 0; i < particles.length; i++) {
-        for (let j = i + 1; j < particles.length; j++) {
-          const dx = particles[i].x - particles[j].x
-          const dy = particles[i].y - particles[j].y
-          const dist = Math.sqrt(dx * dx + dy * dy)
-          if (dist < 120) {
-            const alpha = (1 - dist / 120) * 0.1
-            ctx.beginPath()
-            ctx.moveTo(particles[i].x, particles[i].y)
-            ctx.lineTo(particles[j].x, particles[j].y)
-            ctx.strokeStyle = `hsla(40, 15%, 70%, ${alpha})`
-            ctx.lineWidth = 0.5
-            ctx.stroke()
-          }
-        }
-      }
-
-      animationId = requestAnimationFrame(animate)
-    }
-
-    resize()
-    window.addEventListener('resize', resize)
-    animationId = requestAnimationFrame(animate)
-
-    return () => {
-      window.removeEventListener('resize', resize)
-      if (animationId) cancelAnimationFrame(animationId)
-    }
-  }, [])
+  const premier = supporters.filter((s) => s.premier)
+  const others = supporters.filter((s) => !s.premier)
 
   return (
     <>
       <PageSEO
-        title="Sponsors - Sero"
-        description="Companies supporting our work in AI and open source."
+        title={`Supporters | ${siteMetadata.title}`}
+        description="The companies and foundations whose grants, compute and tools make the open-source work at Sybil Solutions possible."
       />
 
-      <canvas
-        ref={canvasRef}
-        className="fixed inset-0 -z-10"
-        style={{ backgroundColor: 'hsl(30, 5%, 10.5%)' }}
-      />
+      <div className="page pt-top">
+        <header className="max-w-3xl">
+          <p className="eyebrow">Supporters</p>
+          <h1 className="title-1 mt-4">The work is free because of them.</h1>
+          <p className="lede mt-5">
+            Compressing a frontier model can take a rack of GPUs for a day. These are the people and
+            companies who paid for that, with grants, compute and tools, and asked for nothing
+            closed in return.
+          </p>
+        </header>
 
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-4xl text-center">
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-4 sm:text-sm sm:tracking-[0.3em]">
-              Supported By
-            </p>
-            <h1 className="mb-4 text-3xl font-semibold tracking-tight text-text-primary sm:mb-6 sm:text-4xl md:text-5xl">
-              Sponsors & Partners
-            </h1>
-            <p className="mx-auto max-w-2xl text-base leading-relaxed text-text-secondary sm:text-lg">
-              These companies have supported our work in AI, open source, and developer
-              infrastructure. Their partnership enables us to build better tools for everyone.
-            </p>
-          </div>
-        </SlideUp>
-      </section>
+        {premier.map((s) => (
+          <a
+            key={s.name}
+            href={s.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-12 block rounded-xl border border-accent/50 bg-raised p-8 transition-colors hover:border-accent sm:p-12"
+          >
+            <p className="eyebrow text-accent">Premier sponsor</p>
+            <h2 className="title-1 mt-4 flex flex-wrap items-center gap-x-4 transition-colors group-hover:text-accent">
+              {s.name}
+              <ArrowUpRight
+                size={26}
+                className="text-ink-faint transition-colors group-hover:text-accent"
+              />
+            </h2>
+            <p className="lede mt-4 max-w-2xl">{s.description}.</p>
+          </a>
+        ))}
 
-      <section className="section-breathe px-4 sm:px-6">
-        <div className="mx-auto max-w-3xl">
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {sponsors.map((sponsor, i) => (
-              <SlideUp key={sponsor.name} delay={i * 0.05}>
-                <Link
-                  href={sponsor.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group block"
-                >
-                  <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-5 text-center transition-all hover:border-border-strong hover:bg-surface-elevated sm:p-6">
-                    <h3 className="text-base font-semibold text-text-primary sm:text-lg">
-                      {sponsor.name}
-                    </h3>
-                    <p className="mt-1 text-sm text-text-secondary">{sponsor.description}</p>
-                    <span className="mt-2 block text-xs text-text-muted transition-colors group-hover:text-accent-subtle">
-                      Visit →
-                    </span>
-                  </div>
-                </Link>
-              </SlideUp>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-2xl text-center">
-            <div className="bg-surface-elevated/50 rounded-2xl border border-border-subtle p-6 text-center sm:p-8 md:p-12">
-              <h2 className="mb-3 text-xl font-semibold text-text-primary sm:mb-4 sm:text-2xl">
-                Become a Sponsor
-              </h2>
-              <p className="mb-4 text-sm leading-relaxed text-text-secondary sm:mb-6 sm:text-base">
-                If you're building tools that make AI more accessible and want to support open
-                source development, let's talk.
-              </p>
-              <Link
-                href="/contact"
-                className="inline-block w-full rounded-lg bg-text-primary px-6 py-3 text-sm font-medium text-surface-base transition-all hover:opacity-90 sm:w-auto sm:px-8"
+        <ul className="mt-6 grid sm:grid-cols-2 sm:gap-x-12 lg:grid-cols-3">
+          {others.map((s) => (
+            <li key={s.name} className="border-b border-ink/10">
+              <a
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block py-7"
               >
-                Contact us
-              </Link>
-            </div>
+                <h2 className="title-3 flex items-center gap-2 transition-colors group-hover:text-accent">
+                  {s.name}
+                  <ArrowUpRight
+                    size={15}
+                    className="text-ink-faint transition-colors group-hover:text-accent"
+                  />
+                </h2>
+                <p className="mt-2 text-[0.9375rem] leading-relaxed text-ink-soft">
+                  {s.description}
+                </p>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <section className="mt-section grid gap-8 rounded-xl border border-ink/[0.14] bg-raised p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-8">
+            <h2 className="title-2">Back the next release.</h2>
+            <p className="mt-3 max-w-xl text-ink-soft">
+              Compute, hardware and funding all turn directly into open models and tools. If you
+              want to help as a company, write to me. If you want to help as a person, the donate
+              page is open.
+            </p>
           </div>
-        </SlideUp>
-      </section>
+          <div className="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">
+            <Link href="/contact" className="btn-primary">
+              Become a supporter <ArrowRight size={15} />
+            </Link>
+            <Link href={siteMetadata.donate} className="btn-ghost">
+              Donate <ArrowUpRight size={14} />
+            </Link>
+          </div>
+        </section>
+      </div>
     </>
   )
 }

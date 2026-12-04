@@ -2,11 +2,12 @@ const siteMetadata = {
   title: 'Sybil Solutions',
   author: 'Sybil Solutions',
   headerTitle: 'Sybil Solutions',
-  description: 'Expert software development, AI agents, and consulting services.',
+  description:
+    'Local AI research, open-source tools and essays by 0xSero. Frontier models on hardware you own.',
   language: 'en-us',
-  theme: 'dark', // system, dark or light - default to dark for Sybil Solutions
+  theme: 'dark', // dark (ink) or light (vellum); visitors can switch in the header
   siteUrl: 'https://www.sybilsolutions.ai',
-  siteRepo: 'https://github.com/0xSero',
+  siteRepo: 'https://github.com/0xSero/blog',
   siteLogo: '/static/images/logo.png',
   image: '/static/images/og-image.png',
   socialBanner: '/static/images/og-image.png',
@@ -14,9 +15,20 @@ const siteMetadata = {
   github: 'https://github.com/0xSero',
   twitter: 'https://x.com/0xSero',
   huggingface: 'https://huggingface.co/0xSero',
-  youtube: '',
+  youtube: 'https://www.youtube.com/@0xSero',
   linkedin: 'https://www.linkedin.com/in/sero-346b85202/',
   locale: 'en-US',
+  handle: '0xSero',
+  community: 'https://x.com/i/communities/1977290446129766441',
+  donate: 'https://donate.sybilsolutions.ai/',
+  // Public figures shown on the home page, checked by hand on 2026-12-04.
+  // YouTube subscribers come from data/youtube.json and GitHub stars from data/github.json.
+  stats: {
+    xFollowers: 85900,
+    communityMembers: 6500,
+  },
+  // Contact form delivery (https://web3forms.com). This is a public, client-side key.
+  web3formsKey: '0a0ecb80-ba96-44f8-9efa-579664e6fe05',
   analytics: {
     // If you want to use an analytics provider you have to add it to the
     // content security policy in the `next.config.js` file.

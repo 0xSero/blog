@@ -1,0 +1,1127 @@
+{
+  "updated": "2026-12-04T11:51:00.166Z",
+  "totalStars": 18983,
+  "repoCount": 160,
+  "repos": {
+    "0xSero/0xSero.github.io": {
+      "stars": 0,
+      "description": "Hosted build of the Homeless Atlas (generated; source in 0xSero/homeless-atlas)",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-11-20T08:10:30Z"
+    },
+    "0xSero/4x-6000-pro-ds4-flash-0731": {
+      "stars": 14,
+      "description": "",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-08-12T15:39:14Z"
+    },
+    "0xSero/ai-hardware-dates": {
+      "stars": 0,
+      "description": "Source-checked dates for the 'A Decade of AI Hardware Innovation' chart",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-09-01T22:24:30Z"
+    },
+    "0xSero/Ai-slop": {
+      "stars": 0,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-12T23:37:52Z"
+    },
+    "0xSero/alleycat": {
+      "stars": 58,
+      "description": "",
+      "language": "Rust",
+      "homepage": "",
+      "pushed": "2026-09-29T16:39:44Z"
+    },
+    "0xSero/artrec": {
+      "stars": 8,
+      "description": "Personal recommender for public-domain classical art (medieval, Renaissance, visionary, Symbolist), with a Claude Code skill",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-17T00:20:03Z"
+    },
+    "0xSero/ascii-art": {
+      "stars": 366,
+      "description": "Dot-lattice art: photo to two-tone dot map to seamless animated loop (engine + scripts)",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-10-25T04:41:20Z"
+    },
+    "0xSero/augustine-wiki": {
+      "stars": 1,
+      "description": "Augustine of Hippo: his writing broken into six arcs, with every passage quoted verbatim from public-domain sources",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-10-07T18:25:30Z"
+    },
+    "0xSero/Azul": {
+      "stars": 165,
+      "description": "Browse the world in the comfort of your terminal",
+      "language": "Rust",
+      "homepage": "",
+      "pushed": "2026-01-08T15:13:49Z"
+    },
+    "0xSero/blackwell-gpu-wiki": {
+      "stars": 33,
+      "description": "Educational reference: NVIDIA Blackwell SM100 vs SM120, NVFP4, tcgen05, MoE inference on consumer Blackwell",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-09-03T12:23:51Z"
+    },
+    "0xSero/claude-acp-server": {
+      "stars": 91,
+      "description": "Anthropic-compatible HTTP facade over claude-agent-acp",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-11-21T13:57:02Z"
+    },
+    "0xSero/claude-scratchpad": {
+      "stars": 1,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-06T13:03:21Z"
+    },
+    "0xSero/claude-skill-dir": {
+      "stars": 3,
+      "description": "",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2025-11-17T06:00:17Z"
+    },
+    "0xSero/deepseek-spark": {
+      "stars": 27,
+      "description": "",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-09-03T12:22:39Z"
+    },
+    "0xSero/deepseek-v4-flash-0731-spark-sparkinfer": {
+      "stars": 166,
+      "description": "Pinned one-DGX-Spark Docker recipe for DeepSeek V4 Flash with EXL3, SparkInfer, and 262K NVFP4 MLA KV cache",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-03T12:22:32Z"
+    },
+    "0xSero/deepseek-v4-flash-sm120": {
+      "stars": 36,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-04-26T13:46:29Z"
+    },
+    "0xSero/DeepSeek-V4.1-Flash-Two-Sparks": {
+      "stars": 95,
+      "description": "DeepSeek-V4.1-Flash on two DGX Sparks: EXL3 routed experts, 262k context, 2M-token KV, vision, tools, MTP, bundled with Pi",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-10-03T19:59:55Z"
+    },
+    "0xSero/deuterocanon-reader": {
+      "stars": 6,
+      "description": "Phone-first PDF + web reader for the deuterocanonical books (World English Bible, Catholic Edition, public domain)",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-12-02T16:34:30Z"
+    },
+    "0xSero/dgx-spark-fleet": {
+      "stars": 3,
+      "description": "Agent skill: set up and run 1 to 4 NVIDIA DGX Sparks. Linking, best models per fleet size, recipes, fixes.",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-09-25T22:27:34Z"
+    },
+    "0xSero/dinosaur-counting-game": {
+      "stars": 0,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://dinosaur-counting-game.vercel.app",
+      "pushed": "2025-12-08T15:48:18Z"
+    },
+    "0xSero/droid-plugins": {
+      "stars": 1,
+      "description": "ACME Corp approved Droid plugins - Enterprise Plugin Registry demo",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-03-26T22:29:46Z"
+    },
+    "0xSero/dspine-trainer": {
+      "stars": 13,
+      "description": "Train a DSpine speculative-decoding drafter on your own data",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-09T18:46:39Z"
+    },
+    "0xSero/dspine-training-skill": {
+      "stars": 1,
+      "description": "Agent skill for training, capturing hidden states for, evaluating, and serving DSpine speculative-decoding drafters (SpecForge PR #1038)",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-11-27T10:24:08Z"
+    },
+    "0xSero/dsv4-reap-routing": {
+      "stars": 0,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-18T17:39:20Z"
+    },
+    "0xSero/dynaprune": {
+      "stars": 1,
+      "description": "Observation-driven dynamic pruning: configure what a model loses from external observations. Verification-first system design, schemas, and minimal reference code.",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-09-13T16:16:06Z"
+    },
+    "0xSero/ender-v3-harness": {
+      "stars": 0,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-09T10:53:02Z"
+    },
+    "0xSero/exolabs-landing": {
+      "stars": 1,
+      "description": "",
+      "language": "HTML",
+      "homepage": "https://exolabs-landing.vercel.app",
+      "pushed": "2026-05-12T03:21:18Z"
+    },
+    "0xSero/factory-cursor-bridge": {
+      "stars": 85,
+      "description": "Unified BYOK proxy that wires ~/.factory/config.json models into Cursor IDE",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-03-27T13:13:25Z"
+    },
+    "0xSero/free-jensen": {
+      "stars": 1,
+      "description": "Independent fan petition to reinstate Jensen Huang as NVIDIA CEO. Not affiliated with NVIDIA. For sentiment analysis.",
+      "language": "JavaScript",
+      "homepage": "https://free-jensen.pages.dev/",
+      "pushed": "2026-11-14T01:20:58Z"
+    },
+    "0xSero/generalized-frontrunner": {
+      "stars": 1,
+      "description": "",
+      "language": "Rust",
+      "homepage": "",
+      "pushed": "2025-11-06T13:24:04Z"
+    },
+    "0xSero/glm-5.2-nonuniform": {
+      "stars": 3,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-07-05T18:52:11Z"
+    },
+    "0xSero/glm-5.2-sm120": {
+      "stars": 155,
+      "description": "GLM-5.2-NVFP4-REAP-469B serving on SM120 (4× RTX PRO 6000 Blackwell) — one-command vLLM launch recipe, 250K context, DeepSeek Sparse Attention + MTP speculative decode",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-06-19T01:51:08Z"
+    },
+    "0xSero/glm-5.3-flash-4x-rtx-pro-6000": {
+      "stars": 4,
+      "description": "Pinned Local Inference Lab R35 GLM-5.3-Flash Docker deployment for 4x RTX PRO 6000: vision, video, 400k context, image history pruning and measured evidence",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-13T16:04:03Z"
+    },
+    "0xSero/GLM-5.3-Flash-DGX-Spark": {
+      "stars": 56,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-13T19:39:56Z"
+    },
+    "0xSero/glm-5.3-flash-sglang-sm120": {
+      "stars": 17,
+      "description": "Exact SGLang runtime for GLM-5.3-Flash-NVFP4 on 4x RTX PRO 6000 Blackwell (SM120): flashinfer_cutlass MoE, DSA+KDA attention, NEXTN MTP5, six baked SM120 patches",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-27T09:58:21Z"
+    },
+    "0xSero/glm-5.3-flash-sglang-sm121": {
+      "stars": 13,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-27T02:11:24Z"
+    },
+    "0xSero/glm-5.3-flash-spark-mosaic": {
+      "stars": 5,
+      "description": "GLM-5.3 Flash on one DGX Spark: M288 mixed-precision mosaic (mul1) + native MTP (mcg) serving recipe with measured evidence",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-18T19:59:01Z"
+    },
+    "0xSero/glm-5.3-low-bit-tr3-wiki": {
+      "stars": 8,
+      "description": "Wiki for the GLM-5.3 Flash low-bitrate TR3 quantization campaign: architecture, EXL3/TR3 encoding, K2/K3/K4 tiers, validation gates, and quality metrics.",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-08-31T12:00:08Z"
+    },
+    "0xSero/glm-vision": {
+      "stars": 14,
+      "description": "Teach GLM-5.2 to see art: minimal frozen-backbone vision-projector training (method by Harry Partridge)",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-07-18T10:24:41Z"
+    },
+    "0xSero/glm5.2-nf3-hybrid-terminal-bench": {
+      "stars": 0,
+      "description": "",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-07-20T10:22:23Z"
+    },
+    "0xSero/glm52-exl3-4x-rtx-pro-6000": {
+      "stars": 11,
+      "description": "Reproducible GLM-5.2 EXL3 MTP3 serving and thermal profile for 4x RTX PRO 6000 Blackwell",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-07-31T16:12:10Z"
+    },
+    "0xSero/glm52-hybrid-sm120-deploy": {
+      "stars": 12,
+      "description": "",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-07-08T11:21:16Z"
+    },
+    "0xSero/gospel-of-john-study-pages": {
+      "stars": 0,
+      "description": "Public GitHub Pages edition of the Gospel of John study slides and plan",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-12-03T13:52:38Z"
+    },
+    "0xSero/gx10-dual-rack": {
+      "stars": 8,
+      "description": "3D-printable dual rack for 2x ASUS Ascent GX10 (150x150x51 mm) with QSFP112 cable routing",
+      "language": "OpenSCAD",
+      "homepage": "",
+      "pushed": "2026-10-25T04:33:37Z"
+    },
+    "0xSero/harness": {
+      "stars": 1,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-12-13T13:09:06Z"
+    },
+    "0xSero/harness-bridge": {
+      "stars": 93,
+      "description": "Point any coding harness (Claude Code, Codex, OpenCode, Pi, OMP, Crush, Copilot, Grok…) at any OpenAI/Anthropic/Responses-compatible inference endpoint. Core library + CLI + macOS tray + web UI.",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-09-27T21:28:21Z"
+    },
+    "0xSero/hf-model-benchmarks": {
+      "stars": 1,
+      "description": "Self-contained wiki-style matrix of Hugging Face models + benchmark scores (scraped from HF)",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-08-01T01:52:31Z"
+    },
+    "0xSero/home-rl-wiki": {
+      "stars": 4,
+      "description": "Wikipedia-style wiki on RL post-training with LoRA on home hardware",
+      "language": "HTML",
+      "homepage": "https://0xsero.github.io/home-rl-wiki/",
+      "pushed": "2026-11-02T01:59:34Z"
+    },
+    "0xSero/homeless-atlas": {
+      "stars": 17,
+      "description": "Every homelessness organization, contract, count, institution and law in the US as a searchable, map-driven public-record wiki",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-11-22T22:44:08Z"
+    },
+    "0xSero/hot-chips-x-registry": {
+      "stars": 1,
+      "description": "Read-only Hot Chips 2026 X API monitor and searchable hardware launch registry",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-26T00:05:15Z"
+    },
+    "0xSero/ihelpu": {
+      "stars": 4,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://ihelpu.vercel.app",
+      "pushed": "2025-11-25T17:11:07Z"
+    },
+    "0xSero/info-pl": {
+      "stars": 2,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://info-pl.vercel.app",
+      "pushed": "2025-12-08T15:50:05Z"
+    },
+    "0xSero/Inkling-Small-2-Sparks": {
+      "stars": 18,
+      "description": "Inkling-Small-NVFP4 on 2x NVIDIA DGX Spark (GB10/SM121): pinned vLLM config, MTP speculative decoding, 60 tok/s peak c1. One-command bring-up.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-22T08:48:12Z"
+    },
+    "0xSero/inkling2-exl3": {
+      "stars": 6,
+      "description": "One-command serving/speed sweeps for Inkling-2-Small EXL3 on 4x 96GB Blackwell (exllamav3 overlay)",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-15T13:53:40Z"
+    },
+    "0xSero/jesus-in-john": {
+      "stars": 2,
+      "description": "Everything Jesus says in the Gospel of John — red-letter extraction (WEB), a 100×200mm PDF for phone reading, and verse-keyed JSON",
+      "language": "Typst",
+      "homepage": "",
+      "pushed": "2026-11-01T17:34:26Z"
+    },
+    "0xSero/kimi-k2-6-nvfp4-sglang": {
+      "stars": 9,
+      "description": "Clean SGLang Docker deployment for 0xSero/Kimi-K2.6-519B-NVFP4 at 256k context",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-06-02T21:32:09Z"
+    },
+    "0xSero/learning-vault": {
+      "stars": 5,
+      "description": "Obsidian learning vault — layered wiki (primitives / research / applied / sources) of the God research and the methods behind it",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-08-19T14:58:18Z"
+    },
+    "0xSero/lego-offload": {
+      "stars": 0,
+      "description": "Let a cloud coding agent work with private data it never sees: six verified bricks, a sandbox room, local models",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-06T02:02:19Z"
+    },
+    "0xSero/LensExtractScript": {
+      "stars": 2,
+      "description": "A node script to find all Lens in a CSV user addresses",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2023-10-23T09:46:38Z"
+    },
+    "0xSero/litter": {
+      "stars": 2548,
+      "description": "",
+      "language": "Rust",
+      "homepage": "",
+      "pushed": "2026-10-01T03:20:33Z"
+    },
+    "0xSero/local-ai-alpha-access-form": {
+      "stars": 1,
+      "description": "",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-09-03T11:43:21Z"
+    },
+    "0xSero/local-ai-data": {
+      "stars": 2,
+      "description": "Local AI data: every model, build, hardware record, price, benchmark and community measurement behind the Local AI registry (moved from local-ai-registry, full history)",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-09-30T11:45:10Z"
+    },
+    "0xSero/local-ai-deck": {
+      "stars": 0,
+      "description": "",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-09-03T11:43:16Z"
+    },
+    "0xSero/local-ai-guide": {
+      "stars": 3,
+      "description": "A Guide to Local AI — self-hosted LLM inference reference",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-09-03T11:43:11Z"
+    },
+    "0xSero/local-ai-hub": {
+      "stars": 0,
+      "description": "",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-09-30T11:45:14Z"
+    },
+    "0xSero/local-ai-scanner-cli": {
+      "stars": 5,
+      "description": "Cached hardware price scanner CLI for local.ai — GPUs, Apple Silicon, AMD, memory across 5 regions and 15 retailers. CSV/JSON data exports. Effect v4.",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-09-30T11:45:20Z"
+    },
+    "0xSero/local-ai-tools": {
+      "stars": 1,
+      "description": "Hardware-aware local AI registry, interfaces, and documentation",
+      "language": "TypeScript",
+      "homepage": "https://0xsero.github.io/local-ai-tools/",
+      "pushed": "2026-09-03T11:42:56Z"
+    },
+    "0xSero/mac-mini-m4-linux": {
+      "stars": 0,
+      "description": "Mac mini M4 (J773g/T8132) Linux/Omarchy bring-up: hash-pinned artifacts, m1n1 DCP notes, Ethernet and NVMe diagnostics. Not a working install yet.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-28T21:41:05Z"
+    },
+    "0xSero/manage.ai": {
+      "stars": 1,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-11-14T16:58:03Z"
+    },
+    "0xSero/Marketing-and-brand-data": {
+      "stars": 0,
+      "description": "",
+      "language": "Python",
+      "homepage": "https://marketing-and-brand-data.vercel.app",
+      "pushed": "2025-11-08T14:26:08Z"
+    },
+    "0xSero/mem-layer": {
+      "stars": 78,
+      "description": "Organise your AI's memories with graph database entries",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-12-02T11:04:28Z"
+    },
+    "0xSero/minimax-m2-proxy": {
+      "stars": 38,
+      "description": "A proxy for minimax-m2, enabling interleaved thinking, and tool calls. ",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-21T16:05:20Z"
+    },
+    "0xSero/minimax-m3-nvfp4-sglang": {
+      "stars": 4,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-06-13T19:54:11Z"
+    },
+    "0xSero/minimax-m3-sm120": {
+      "stars": 23,
+      "description": "MiniMax-M3 (MXFP4, MSA) serving on SM120 (RTX PRO 6000 Blackwell) — patched vLLM image + launch recipe, 192K context",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-06-15T06:38:47Z"
+    },
+    "0xSero/model-toolkit": {
+      "stars": 7,
+      "description": "Practical model evaluation and compression tools: Terminal-Bench, DeepSWE, GPQA, KL divergence, REAP, EXL3, and reproducible evidence.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-10T09:13:35Z"
+    },
+    "0xSero/moe-compress": {
+      "stars": 182,
+      "description": "Model-agnostic MoE compression automation: build calibration bundles, run REAP/quantization/benchmark/publish stages, and render auditable reports.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-03-22T15:51:38Z"
+    },
+    "0xSero/msclab-site": {
+      "stars": 0,
+      "description": "MSC Lab website (static, EN/PL)",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-12-03T19:37:20Z"
+    },
+    "0xSero/omarchy-hf-agent": {
+      "stars": 3,
+      "description": "Open any coding agent on a Hugging Face Inference Providers model, from one button on the Omarchy bar",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-09-30T11:45:24Z"
+    },
+    "0xSero/omarchy-local-ai": {
+      "stars": 203,
+      "description": "Local AI for Omarchy: the model validated for your GPU, one button on the bar. Start serves it, any coding agent opens on it, one click shares it on your tailnet.",
+      "language": "Shell",
+      "homepage": "https://local.sybilsolutions.ai",
+      "pushed": "2026-12-04T03:26:33Z"
+    },
+    "0xSero/omarchy-local-intelligence": {
+      "stars": 0,
+      "description": "Interactive architecture wiki for Omarchy local AI, immutable inference recipes, and evidence-led promotion",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-09-03T11:43:01Z"
+    },
+    "0xSero/omarchy-on-arch": {
+      "stars": 0,
+      "description": "Patched Omarchy online installer: install Omarchy on an existing vanilla Arch (btrfs + Limine) and land on Omarchy 4.x",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-11-14T16:42:59Z"
+    },
+    "0xSero/open-queue": {
+      "stars": 149,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-12-28T19:56:01Z"
+    },
+    "0xSero/open-trees": {
+      "stars": 76,
+      "description": "An Opencode plugin for managing git worktrees. ",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-12-02T15:43:59Z"
+    },
+    "0xSero/orchestra": {
+      "stars": 285,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-01-16T17:08:18Z"
+    },
+    "0xSero/orchestrator": {
+      "stars": 1,
+      "description": "infinitely running llm tasks",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-11-08T22:10:51Z"
+    },
+    "0xSero/parcels": {
+      "stars": 175,
+      "description": "Ship your repo + live coding-agent session (Claude Code / Codex / pi / Droid) to another machine over Tailscale; it resumes in tmux and keeps working.",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-09-03T12:22:45Z"
+    },
+    "0xSero/parchi": {
+      "stars": 548,
+      "description": "Your AI friend right in your browser",
+      "language": "TypeScript",
+      "homepage": "https://parchi.ai",
+      "pushed": "2026-10-30T05:05:26Z"
+    },
+    "0xSero/partisia-bc-docs": {
+      "stars": 0,
+      "description": "",
+      "language": "",
+      "homepage": "",
+      "pushed": "2025-03-27T10:03:48Z"
+    },
+    "0xSero/pi-acp": {
+      "stars": 33,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-01-21T19:03:09Z"
+    },
+    "0xSero/pi-brain": {
+      "stars": 184,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-03-30T22:26:34Z"
+    },
+    "0xSero/pi-readiness-report": {
+      "stars": 7,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-01-22T14:20:50Z"
+    },
+    "0xSero/poidh-v3": {
+      "stars": 0,
+      "description": "",
+      "language": "Solidity",
+      "homepage": "",
+      "pushed": "2026-01-13T16:11:32Z"
+    },
+    "0xSero/polish-saas": {
+      "stars": 0,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-09T15:46:56Z"
+    },
+    "0xSero/reap-expert-swap": {
+      "stars": 154,
+      "description": "How much experts do we need to serve a model?",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-03-18T13:23:26Z"
+    },
+    "0xSero/reap-mlx": {
+      "stars": 58,
+      "description": "REAP expert pruning for MoE LLMs on Apple Silicon via MLX",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-03-16T14:50:02Z"
+    },
+    "0xSero/reap-odyssey": {
+      "stars": 2,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://reap-odyssey.vercel.app",
+      "pushed": "2026-01-19T13:48:43Z"
+    },
+    "0xSero/reap-ryzen-max": {
+      "stars": 2,
+      "description": "Generic REAP (Routed-Expert Activation Profiling) observer for HuggingFace MoE models. Runs on CPU / NVIDIA / AMD Ryzen AI MAX+ 395 (Strix Halo, gfx1151 ROCm). Fixes the mean-of-means accumulator bug in earlier observers.",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-05-01T11:08:23Z"
+    },
+    "0xSero/research-context-manager": {
+      "stars": 6,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-12-06T11:01:37Z"
+    },
+    "0xSero/research-map": {
+      "stars": 1,
+      "description": "",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-08-14T16:14:49Z"
+    },
+    "0xSero/research-skills": {
+      "stars": 9,
+      "description": "Agent skills for researching orgs, channels and people into a markdown knowledge base: YouTube transcript translation, third-party coverage mapping, multilingual brain search",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-05T01:27:21Z"
+    },
+    "0xSero/Security-env": {
+      "stars": 0,
+      "description": "",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2025-11-11T22:45:51Z"
+    },
+    "0xSero/Seroxdesign": {
+      "stars": 1,
+      "description": "Welcome to my profile!",
+      "language": "",
+      "homepage": "",
+      "pushed": "2024-06-12T14:37:57Z"
+    },
+    "0xSero/skills": {
+      "stars": 1,
+      "description": "",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-06-28T19:54:03Z"
+    },
+    "0xSero/skills-directory": {
+      "stars": 2,
+      "description": "",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-05-26T18:53:41Z"
+    },
+    "0xSero/Step-5-Preview-Four-Sparks": {
+      "stars": 2,
+      "description": "Serve StepFun Step-5-Preview (EXL3) on four NVIDIA DGX Spark with vLLM TP4, plus Pi integration",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-10-06T18:15:41Z"
+    },
+    "0xSero/story-generator": {
+      "stars": 1,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://story-generator-vert.vercel.app",
+      "pushed": "2025-12-08T15:50:38Z"
+    },
+    "0xSero/storyboard-to-video-system": {
+      "stars": 60,
+      "description": "Story spec -> consistent Codex stills -> MiniMax H3 first/last-frame clips -> stitched silent videos. Agent SKILL.md included.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-24T07:11:09Z"
+    },
+    "0xSero/stPendle-docs": {
+      "stars": 0,
+      "description": "",
+      "language": "MDX",
+      "homepage": "https://st-pendle-docs.vercel.app",
+      "pushed": "2025-10-12T08:29:17Z"
+    },
+    "0xSero/stPendle-landing": {
+      "stars": 0,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "https://st-pendle-landing.vercel.app",
+      "pushed": "2025-10-09T16:06:12Z"
+    },
+    "0xSero/stPendle-web": {
+      "stars": 0,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-10-08T09:15:09Z"
+    },
+    "0xSero/swarm-together": {
+      "stars": 0,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-11-06T10:48:54Z"
+    },
+    "0xSero/tailscale-mullvad-toggle": {
+      "stars": 32,
+      "description": "No-cloud Tailscale Mullvad exit-node toggle with CLI and SwiftBar menu bar UI",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-07-10T16:05:08Z"
+    },
+    "0xSero/third-party-writing": {
+      "stars": 4,
+      "description": "Agent skill + CLI: find, verify and map everything third parties wrote about an org/channel/person from seed links; outputs a navigable markdown wiki",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-05T00:41:34Z"
+    },
+    "0xSero/Training-recipes": {
+      "stars": 2,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-14T21:13:31Z"
+    },
+    "0xSero/turboquant": {
+      "stars": 1830,
+      "description": "TurboQuant: Near-optimal KV cache quantization for LLM inference (3-bit keys, 2-bit values) with Triton kernels + vLLM integration",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-03T12:22:26Z"
+    },
+    "0xSero/turboquant-vulkan": {
+      "stars": 4,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-04-20T21:30:56Z"
+    },
+    "0xSero/us-library-census-wiki": {
+      "stars": 7,
+      "description": "Interactive wiki mapping every US public/private library and government website — 46,410 nodes with MapLibre GL JS",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-08-30T07:29:20Z"
+    },
+    "0xSero/video-edit": {
+      "stars": 94,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-04T19:38:21Z"
+    },
+    "0xSero/vllm-paged-experts": {
+      "stars": 1,
+      "description": "",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-06-28T19:54:07Z"
+    },
+    "0xSero/vlm-computer-use": {
+      "stars": 2,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2025-11-06T20:59:06Z"
+    },
+    "0xSero/whisper-home": {
+      "stars": 1,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2025-11-09T11:08:46Z"
+    },
+    "0xSero/who-built-the-ruler": {
+      "stars": 13,
+      "description": "Provenance audit of all nine evaluations in the Artificial Analysis Intelligence Index v5: authors, funding, judges, leak surfaces, and ties to OpenAI, Anthropic, Google and SpaceX AI",
+      "language": "HTML",
+      "homepage": "https://0xsero.github.io/who-built-the-ruler/",
+      "pushed": "2026-11-22T02:35:02Z"
+    },
+    "0xSero/why-i-like-ds4-flash": {
+      "stars": 4,
+      "description": "a model which can reason",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-06-22T00:21:44Z"
+    },
+    "0xSero/youtube-translate-skill": {
+      "stars": 46,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-05T00:13:18Z"
+    },
+    "0xSero/zksync-staker": {
+      "stars": 1,
+      "description": "",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-01-19T20:19:13Z"
+    },
+    "sybil-solutions/.github": {
+      "stars": 0,
+      "description": "Organization profile and dashboard for Sybil Solutions",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-10-18T20:21:32Z"
+    },
+    "sybil-solutions/ai-data-extraction": {
+      "stars": 1359,
+      "description": "extract all your personal data history from cursor, codex, claude-code, windsurf, and trae",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-07T12:22:00Z"
+    },
+    "sybil-solutions/all-historical-evidence-of-jesus-christ": {
+      "stars": 251,
+      "description": "Evidence archive for Jesus of Nazareth: research dossier (PDF), New Testament, gnostic and extracanonical gospels, church fathers, ancient witnesses, Roman legal documents, archaeology, and all 238 cited references — searchable reader at https://sybil-solutions.github.io/all-historical-evidence-of-jesus-christ/",
+      "language": "Python",
+      "homepage": "https://sybil-solutions.github.io/all-historical-evidence-of-jesus-christ/",
+      "pushed": "2026-10-27T19:45:30Z"
+    },
+    "sybil-solutions/bible-quotes-wiki": {
+      "stars": 6,
+      "description": "KJV catalogue of every saying attributed to God and Jesus, plus a curated page of Jesus speaking of himself",
+      "language": "HTML",
+      "homepage": "https://sybil-solutions.github.io/bible-quotes-wiki/",
+      "pushed": "2026-08-19T10:23:13Z"
+    },
+    "sybil-solutions/codex-shim": {
+      "stars": 1070,
+      "description": "Local Responses-API shim that exposes Factory BYOK models (and optional ChatGPT GPT-5.5 passthrough) to Codex Desktop.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-12T08:47:02Z"
+    },
+    "sybil-solutions/deepseek-v4.1-flash-1017-exl3-spark": {
+      "stars": 4,
+      "description": "DeepSeek-V4.1-Flash-1017 EXL3 2.7 bpw for 2x DGX Spark: full recipe (sudoingX method), calibration builder, plan, logs, panel KLD",
+      "language": "Shell",
+      "homepage": "",
+      "pushed": "2026-10-18T18:08:30Z"
+    },
+    "sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000": {
+      "stars": 117,
+      "description": "DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-17T10:11:13Z"
+    },
+    "sybil-solutions/dsv41-flash-offload": {
+      "stars": 160,
+      "description": "DeepSeek-V4.1-Flash EXL3 on one 24 GB RTX 3090 + DDR4 + NVMe: staged-DMA prefill, AVX2 CPU expert tier, elastic VRAM expert cache, Engram on disk, OpenAI API",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-12T08:47:07Z"
+    },
+    "sybil-solutions/exl3xpu": {
+      "stars": 38,
+      "description": "EXL3 (exllamav3 trellis) inference on Intel Arc Battlemage: bit-exact ESIMD kernels as a vLLM XPU plugin",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-26T12:01:26Z"
+    },
+    "sybil-solutions/framework-research": {
+      "stars": 7,
+      "description": "Research artifacts: pushing LLM inference on Strix Halo (Framework Desktop) + RTX 3090 via llama.cpp RPC. 34 missions.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-04-20T09:45:39Z"
+    },
+    "sybil-solutions/glm-flash-lite": {
+      "stars": 353,
+      "description": "GLM-5.3-Flash EXL3 on one 24 GB RTX 3090 + DDR4: elastic GPU expert cache, zero-copy experts, AVX2 CPU tier, OpenAI API",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-18T08:29:55Z"
+    },
+    "sybil-solutions/gnostic-gospels": {
+      "stars": 18,
+      "description": "Eleven gnostic gospels as phone-readable PDFs, in reading order",
+      "language": "",
+      "homepage": "",
+      "pushed": "2026-10-20T14:34:33Z"
+    },
+    "sybil-solutions/historical-evidence-for-john-the-baptist": {
+      "stars": 10,
+      "description": "Evidence archive for John the Baptist: the research dossier (PDF), Josephus and Origen, the Gospels in the World English Bible, the Qur'an on Yahya, the archaeology of Machaerus and the Jordan, Mandaean and Islamic tradition, and all 94 cited sources — searchable reader at https://sybil-solutions.github.io/historical-evidence-for-john-the-baptist/",
+      "language": "Python",
+      "homepage": "https://sybil-solutions.github.io/historical-evidence-for-john-the-baptist/",
+      "pushed": "2026-10-27T19:45:28Z"
+    },
+    "sybil-solutions/inference-optimisation-skill": {
+      "stars": 3213,
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-28T14:44:33Z"
+    },
+    "sybil-solutions/local-ai-app": {
+      "stars": 73,
+      "description": "Local AI: start local models from registry recipes, watch them, and open your coding agents.",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-12-01T13:20:03Z"
+    },
+    "sybil-solutions/local-ai-images": {
+      "stars": 10,
+      "description": "Attested container images pinned by the local-ai registry",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-12-01T07:25:11Z"
+    },
+    "sybil-solutions/local-ai-recipe-kit": {
+      "stars": 27,
+      "description": "Run a big model on your own GPU, measure it with one protocol, and submit the result. Intake for local-ai-registry recipes.",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-02T03:20:33Z"
+    },
+    "sybil-solutions/local-ai-registry": {
+      "stars": 521,
+      "description": "Local AI registry: one validated recipe per machine, with the evidence attached",
+      "language": "Python",
+      "homepage": "https://local.sybilsolutions.ai",
+      "pushed": "2026-12-04T10:21:34Z"
+    },
+    "sybil-solutions/local-ai-releases": {
+      "stars": 3,
+      "description": "Downloads for Local AI: the Mac app and the Linux installer",
+      "language": "",
+      "homepage": "https://local.sybilsolutions.ai/download/",
+      "pushed": "2026-11-15T18:50:58Z"
+    },
+    "sybil-solutions/local-ai-usage": {
+      "stars": 0,
+      "description": "Install counter for the Local AI Omarchy plugin (Cloudflare Worker + D1)",
+      "language": "JavaScript",
+      "homepage": "",
+      "pushed": "2026-10-10T23:07:00Z"
+    },
+    "sybil-solutions/local-studio": {
+      "stars": 1867,
+      "description": "Control panel for VLLM, Sglang, llama.cpp, exllamav3",
+      "language": "TypeScript",
+      "homepage": "https://localstudio.ai",
+      "pushed": "2026-10-26T16:26:14Z"
+    },
+    "sybil-solutions/local-studio-site": {
+      "stars": 0,
+      "description": "Frontend https://localstudio.ai",
+      "language": "TypeScript",
+      "homepage": "",
+      "pushed": "2026-10-05T11:59:06Z"
+    },
+    "sybil-solutions/moetier": {
+      "stars": 7,
+      "description": "Minimal data-first standard for MoE expert placement and scheduling across VRAM, RAM and NVMe (records + 500-line core + simulator)",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-12T08:47:03Z"
+    },
+    "sybil-solutions/omarchy-bible": {
+      "stars": 0,
+      "description": "A fast, typeset Bible reader in the Omarchy bar — seven public-domain translations, search, highlights, notes and bookmarks.",
+      "language": "QML",
+      "homepage": "",
+      "pushed": "2026-10-27T19:43:25Z"
+    },
+    "sybil-solutions/prefill-cost": {
+      "stars": 1,
+      "description": "Every measured prefill in the sybil-solutions campaigns: what a prompt costs to process when the weights live on M.2, RAID0, host RAM, USB or a shared pool",
+      "language": "Python",
+      "homepage": "https://sybil-solutions.github.io/prefill-cost/",
+      "pushed": "2026-10-29T17:27:44Z"
+    },
+    "sybil-solutions/qwen-serve": {
+      "stars": 70,
+      "description": "Fastest validated sglang recipe for Qwen3.8-27B (AWQ-INT4 + DSpark) on RTX 3090s — 1×/2×/4× GPU presets, image+video, full benchmarks",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-17T03:37:56Z"
+    },
+    "sybil-solutions/qwen36-b70": {
+      "stars": 3,
+      "description": "Qwen3.6-35B-A3B on Intel Arc B70 + RTX 3090: sglang XPU, EXL3, configs, benchmarks",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-08-25T18:04:28Z"
+    },
+    "sybil-solutions/qwen38-b70": {
+      "stars": 22,
+      "description": "",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-09-01T22:41:13Z"
+    },
+    "sybil-solutions/qwen38-flash-next-3090-usb-offload": {
+      "stars": 10,
+      "description": "Qwen3.8-Flash-Next EXL3 3bpw on one RTX 3090 over USB plus a Mac mini M4: patches, shim, kernels, results",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-01T01:22:54Z"
+    },
+    "sybil-solutions/qwen38-flash-next-b70-offload": {
+      "stars": 22,
+      "description": "Qwen3.8-Flash-Next on one Intel Arc Pro B70 with experts on NVMe and 32 GB host RAM: SGLang + exl3xpu tier, staged NVMe prefill, SYCL sparse attention, measured results",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-08T20:59:45Z"
+    },
+    "sybil-solutions/scripture-art-galleries": {
+      "stars": 1,
+      "description": "Six galleries of public-domain paintings with a short line of scripture set into each plate",
+      "language": "HTML",
+      "homepage": "https://sybil-solutions.github.io/scripture-art-galleries/",
+      "pushed": "2026-10-07T14:50:19Z"
+    },
+    "sybil-solutions/sglang-moet": {
+      "stars": 19,
+      "description": "SGLang-native serving for the Moet sign-symmetric W2 expert format with SM120 W2/W4 kernels, GLM-5.2 NVFP4 TP4 on 4x RTX PRO 6000",
+      "language": "Sass",
+      "homepage": "",
+      "pushed": "2026-07-10T09:47:34Z"
+    },
+    "sybil-solutions/skill-distill": {
+      "stars": 1156,
+      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-21T03:48:01Z"
+    },
+    "sybil-solutions/spark-stack": {
+      "stars": 1,
+      "description": "One container that prepares, serves, frees, and reports on three models across two DGX Sparks, wired to the DeepSeek harness",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-10-22T07:20:30Z"
+    },
+    "sybil-solutions/trellis-serve": {
+      "stars": 19,
+      "description": "EXL3 (ExLlamaV3 trellis quantization) in stock SGLang and vLLM on RTX 3090 and Intel Arc B70, bit-exact with ExLlamaV3",
+      "language": "Python",
+      "homepage": "",
+      "pushed": "2026-11-22T01:20:18Z"
+    }
+  }
+}

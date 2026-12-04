@@ -1,526 +1,290 @@
-import { useEffect, useRef } from 'react'
-import { PageSEO } from '@/components/SEO'
+/* eslint-disable @next/next/no-img-element */
 import Link from '@/components/Link'
-import SocialIcon from '@/components/social-icons'
-import { SlideUp } from '@/lib/transitions/PageTransition'
+import { PageSEO } from '@/components/SEO'
+import { ArrowRight, GitHubLogo, LinkedInLogo, Mail, XLogo, YouTubeLogo } from '@/components/icons'
+import siteMetadata from '@/data/siteMetadata'
+import github from '@/data/github.json'
+import huggingface from '@/data/huggingface.json'
+import youtube from '@/data/youtube.json'
+import { formatCount, formatNumber } from '@/lib/format'
 
-// Particle system for background
-class Particle {
-  constructor(canvas) {
-    this.canvas = canvas
-    this.reset()
-  }
-
-  reset() {
-    this.x = Math.random() * this.canvas.width
-    this.y = Math.random() * this.canvas.height
-    this.vx = (Math.random() - 0.5) * 0.3
-    this.vy = (Math.random() - 0.5) * 0.3
-    this.radius = Math.random() * 1.5 + 0.5
-    this.alpha = Math.random() * 0.3 + 0.1
-  }
-
-  update() {
-    this.x += this.vx
-    this.y += this.vy
-
-    if (this.x < 0 || this.x > this.canvas.width) this.vx *= -1
-    if (this.y < 0 || this.y > this.canvas.height) this.vy *= -1
-  }
-
-  draw(ctx) {
-    ctx.beginPath()
-    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2)
-    ctx.fillStyle = `hsla(40, 20%, 80%, ${this.alpha})`
-    ctx.fill()
+export async function getStaticProps() {
+  const stars = (repo) => (github.repos[repo] ? github.repos[repo].stars : null)
+  return {
+    props: {
+      numbers: {
+        repos: github.repoCount,
+        stars: github.totalStars,
+        models: huggingface.modelCount,
+        videos: youtube.videos.length,
+        subscribers: youtube.channel.subscribers,
+        turboquant: stars('0xSero/turboquant'),
+        localStudio: stars('sybil-solutions/local-studio'),
+        parchi: stars('0xSero/parchi'),
+        registry: stars('sybil-solutions/local-ai-registry'),
+        moeCompress: stars('0xSero/moe-compress'),
+        skill: stars('sybil-solutions/inference-optimisation-skill'),
+      },
+    },
   }
 }
 
-// Connection lines between nearby particles
-function drawConnections(ctx, particles, maxDist = 100) {
-  for (let i = 0; i < particles.length; i++) {
-    for (let j = i + 1; j < particles.length; j++) {
-      const dx = particles[i].x - particles[j].x
-      const dy = particles[i].y - particles[j].y
-      const dist = Math.sqrt(dx * dx + dy * dy)
+const A = ({ href, children }) => (
+  <Link
+    href={href}
+    className="text-ink underline decoration-accent/70 underline-offset-4 transition-colors hover:text-accent"
+  >
+    {children}
+  </Link>
+)
 
-      if (dist < maxDist) {
-        const alpha = (1 - dist / maxDist) * 0.15
-        ctx.beginPath()
-        ctx.moveTo(particles[i].x, particles[i].y)
-        ctx.lineTo(particles[j].x, particles[j].y)
-        ctx.strokeStyle = `hsla(40, 15%, 70%, ${alpha})`
-        ctx.lineWidth = 0.5
-        ctx.stroke()
-      }
-    }
-  }
-}
+const Social = ({ href, label, children }) => (
+  <a
+    href={href}
+    target={href.startsWith('mailto:') ? undefined : '_blank'}
+    rel="noopener noreferrer"
+    aria-label={label}
+    className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 text-ink-soft transition-colors hover:border-accent hover:text-accent"
+  >
+    {children}
+  </a>
+)
 
-export default function About() {
-  const canvasRef = useRef(null)
-
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas) return
-
-    const ctx = canvas.getContext('2d')
-    let animationId
-    let particles = []
-    let scale = 1
-
-    const resize = () => {
-      scale = Math.min(window.devicePixelRatio || 1, 2)
-      canvas.width = window.innerWidth * scale
-      canvas.height = window.innerHeight * scale
-      canvas.style.width = `${window.innerWidth}px`
-      canvas.style.height = `${window.innerHeight}px`
-      ctx.setTransform(scale, 0, 0, scale, 0, 0)
-
-      // Recreate particles on resize
-      const particleCount = Math.min(
-        Math.floor((window.innerWidth * window.innerHeight) / 15000),
-        80
-      )
-      particles = Array.from({ length: particleCount }, () => new Particle(canvas))
-    }
-
-    const animate = () => {
-      const width = canvas.width / scale
-      const height = canvas.height / scale
-
-      // Clear with base color
-      ctx.fillStyle = 'hsl(30, 5%, 10.5%)'
-      ctx.fillRect(0, 0, width, height)
-
-      // Update and draw particles
-      particles.forEach((p) => {
-        p.update()
-        p.draw(ctx)
-      })
-
-      // Draw connections
-      drawConnections(ctx, particles, 120)
-
-      animationId = requestAnimationFrame(animate)
-    }
-
-    resize()
-    window.addEventListener('resize', resize)
-    animationId = requestAnimationFrame(animate)
-
-    return () => {
-      window.removeEventListener('resize', resize)
-      if (animationId) cancelAnimationFrame(animationId)
-    }
-  }, [])
-
+export default function About({ numbers: n }) {
   const journey = [
     {
-      era: 'The Beginning',
-      title: 'Content Protection',
-      description:
-        'Started helping creators remove stolen content, fake accounts, and doxxed information from the web. DMCA takedowns, GDPR requests, hunting down impersonators.',
-      insight: 'Learned that the systems we build shape who has power.',
+      era: 'The beginning',
+      title: 'Content protection',
+      body: 'I started out helping creators remove stolen content, fake accounts and doxxed information from the web. DMCA takedowns, GDPR requests, hunting down impersonators.',
+      insight: 'The systems we build shape who has power.',
     },
     {
-      era: 'The Shift',
-      title: 'Open Source & AI',
-      description:
-        'Building production tools for developers. TurboQuant for KV cache quantization, vLLM Studio for local inference, Parchi for browser AI agents. 200+ repos, 1,200+ stars.',
+      era: 'The shift',
+      title: 'Open source and AI',
+      body: `Then came production tools for developers, built in public: ${
+        n.repos
+      } repositories and ${formatNumber(
+        n.stars
+      )} stars later, the best known are TurboQuant, Local Studio and Parchi.`,
       insight: 'The best tools give you control, not dependency.',
     },
     {
       era: 'Now',
-      title: 'Systems & Infrastructure',
-      description:
-        'Running local LLMs on 8x 3090s. Contributing to Warp, ExLlamaV3, and vLLM ecosystems. Building the boring plumbing that makes AI work in production.',
+      title: 'Local AI, for everyone',
+      body: 'Today I compress frontier models until they fit on hardware people can buy, publish the recipes, and build the plumbing that makes them usable day to day.',
       insight: 'Infrastructure should be invisible.',
     },
   ]
 
+  const work = [
+    {
+      title: 'AI infrastructure',
+      body: (
+        <>
+          <A href="https://github.com/0xSero/turboquant">TurboQuant</A> (
+          {formatNumber(n.turboquant)} stars) for KV cache quantization.{' '}
+          <A href="https://localstudio.ai">Local Studio</A> ({formatNumber(n.localStudio)} stars), a
+          control panel for local inference. The{' '}
+          <A href="https://local.sybilsolutions.ai">Local AI Registry</A>, one validated recipe per
+          machine. I run models at home because I do not trust corporations with my data.
+        </>
+      ),
+    },
+    {
+      title: 'Models and research',
+      body: (
+        <>
+          <A href={siteMetadata.huggingface}>{n.models} open models on Hugging Face</A>, most of
+          them frontier mixture-of-experts models pruned with REAP and quantized to run on a few
+          GPUs. <A href="https://github.com/0xSero/moe-compress">MoE Compress</A> automates the
+          pipeline, and the write-ups live in the <A href="/blog">essays</A>.
+        </>
+      ),
+    },
+    {
+      title: 'Developer tools',
+      body: (
+        <>
+          <A href="https://parchi.ai">Parchi</A>, an AI friend in your browser. An{' '}
+          <A href="https://github.com/sybil-solutions/inference-optimisation-skill">
+            inference optimisation skill
+          </A>{' '}
+          ({formatNumber(n.skill)} stars) that teaches coding agents to tune local model serving.
+          Bridges and shims so any agent can talk to any model.
+        </>
+      ),
+    },
+    {
+      title: 'Video and conversation',
+      body: (
+        <>
+          <A href="/videos">{n.videos} videos</A> for {formatCount(n.subscribers)} subscribers:
+          talks, build logs and benchmarks. Before that, the{' '}
+          <A href="/podcasts">Ethers Club podcast</A>, talking to builders about technology,
+          business and life.
+        </>
+      ),
+    },
+  ]
+
   const beliefs = [
-    { label: 'Build in Public', description: '200+ repos, most of them open source' },
-    { label: 'Local First', description: 'Run models locally. Own your data.' },
-    { label: 'Boring Reliability', description: 'The best infrastructure is invisible' },
-    { label: 'Say No', description: 'To projects that extract value without creating it' },
+    { label: 'Build in public', body: `${n.repos} repositories, nearly all of them open source.` },
+    { label: 'Local first', body: 'Run models locally. Own your data.' },
+    {
+      label: 'Boring reliability',
+      body: 'The best infrastructure is the kind you never think about.',
+    },
+    { label: 'Say no', body: 'To projects that extract value without creating it.' },
   ]
 
   return (
     <>
       <PageSEO
-        title="About - Sero"
-        description="Father, builder, podcaster. I build tools that give people control."
+        title={`About | ${siteMetadata.title}`}
+        description="Father, builder, podcaster. 0xSero builds open-source tools that give people control over their own AI."
       />
 
-      {/* Background Canvas */}
-      <canvas
-        ref={canvasRef}
-        className="fixed inset-0 -z-10"
-        style={{ backgroundColor: 'hsl(30, 5%, 10.5%)' }}
-      />
-
-      {/* Hero Section */}
-      <section className="section-breathe relative px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-4xl text-center">
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-4 sm:text-sm sm:tracking-[0.3em]">
-              Father · Builder · Podcaster
-            </p>
-            <h1 className="mb-4 text-3xl font-semibold tracking-tight text-text-primary sm:mb-6 sm:text-4xl md:text-6xl">
-              I build tools that
-              <span className="block text-accent-subtle">give people control.</span>
+      <div className="page pt-top">
+        {/* ------------------------------------------------------ hero */}
+        <header className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <p className="eyebrow">About / Father, builder, podcaster</p>
+            <h1 className="title-1 mt-4 max-w-[16ch]">
+              I build tools that <em className="italic text-accent">give people control.</em>
             </h1>
-            <p className="mx-auto max-w-2xl text-base leading-relaxed text-text-secondary sm:text-lg md:text-xl">
-              I build production software and open-source tools. Currently focused on AI
-              infrastructure, local inference, and developer tooling. Being a father changed how I
-              see technology. My kid is going to inherit this internet.
+            <p className="lede mt-6 max-w-2xl">
+              I am 0xSero. I build production software and open-source tools, focused on AI
+              infrastructure, local inference and developer tooling. Becoming a father changed how I
+              see technology: my kids are going to inherit this internet.
             </p>
+            <div className="mt-8 flex flex-wrap gap-2.5">
+              <Social href={siteMetadata.twitter} label="0xSero on X">
+                <XLogo size={16} />
+              </Social>
+              <Social href={siteMetadata.youtube} label="0xSero on YouTube">
+                <YouTubeLogo size={18} />
+              </Social>
+              <Social href={siteMetadata.github} label="0xSero on GitHub">
+                <GitHubLogo size={18} />
+              </Social>
+              <Social href={siteMetadata.linkedin} label="LinkedIn">
+                <LinkedInLogo size={16} />
+              </Social>
+              <Social href={`mailto:${siteMetadata.email}`} label="Email">
+                <Mail size={17} />
+              </Social>
+            </div>
           </div>
-        </SlideUp>
-
-        {/* Social Links */}
-        <SlideUp delay={0.1}>
-          <div className="mt-8 flex justify-center gap-5 sm:mt-10 sm:gap-6">
-            <SocialIcon kind="github" href="https://github.com/0xSero" size="6" />
-            <SocialIcon kind="twitter" href="https://x.com/0xSero" size="6" />
-            <SocialIcon kind="huggingface" href="https://huggingface.co/0xSero" size="6" />
-            <SocialIcon kind="mail" href="mailto:admin@serotonindesigns.com" size="6" />
-            <SocialIcon
-              kind="linkedin"
-              href="https://www.linkedin.com/in/sero-346b85202/"
-              size="6"
-            />
+          <div className="lg:col-span-4">
+            <div className="mx-auto w-56 overflow-hidden rounded-arch border border-ink/15 bg-sunken sm:w-64 lg:ml-auto lg:mr-0">
+              <img
+                src="/static/images/x/avatars/0xsero-lg.webp"
+                width={400}
+                height={400}
+                alt="0xSero's profile picture: a painting of a figure in plate armor holding a white banner"
+                className="aspect-[4/5] w-full object-cover"
+              />
+            </div>
           </div>
-        </SlideUp>
-      </section>
+        </header>
 
-      {/* The Journey - Timeline */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <h2 className="mb-8 text-center text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-12 sm:text-sm sm:tracking-[0.3em]">
-            The Journey
+        {/* --------------------------------------------------- journey */}
+        <section className="mt-section" aria-labelledby="about-journey">
+          <h2 id="about-journey" className="eyebrow border-b border-ink/10 pb-4">
+            <span className="tabular mr-3 text-accent">01</span>The journey
           </h2>
-        </SlideUp>
-
-        <div className="mx-auto max-w-3xl">
-          {journey.map((item, i) => (
-            <SlideUp key={item.era} delay={i * 0.1}>
-              <div className="relative mb-8 pl-6 sm:mb-12 sm:pl-8 md:pl-12">
-                {/* Timeline line */}
-                <div className="from-accent-subtle/50 absolute left-0 top-0 h-full w-px bg-gradient-to-b to-transparent" />
-                {/* Timeline dot */}
-                <div className="absolute -left-1 top-1 h-2.5 w-2.5 rounded-full border-2 border-accent-subtle bg-surface-base sm:-left-1.5 sm:h-3 sm:w-3" />
-
-                <p className="mb-1 text-xs font-medium uppercase tracking-wider text-accent-subtle">
-                  {item.era}
-                </p>
-                <h3 className="mb-2 text-lg font-semibold text-text-primary sm:text-xl">
-                  {item.title}
-                </h3>
-                <p className="mb-2 text-sm leading-relaxed text-text-secondary sm:mb-3 sm:text-base">
-                  {item.description}
-                </p>
-                <p className="text-xs italic text-text-muted sm:text-sm">"{item.insight}"</p>
-              </div>
-            </SlideUp>
-          ))}
-        </div>
-      </section>
-
-      {/* What I Actually Do */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-4xl">
-            <h2 className="mb-6 text-center text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-8 sm:text-sm sm:tracking-[0.3em]">
-              What I Actually Do
-            </h2>
-
-            <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  AI Infrastructure
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  Contributing to{' '}
-                  <Link
-                    href="https://github.com/0xSero/turboquant"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    TurboQuant
-                  </Link>{' '}
-                  (1,200+ stars) for KV cache quantization. Building{' '}
-                  <Link
-                    href="https://github.com/0xSero/vllm-studio"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    vLLM Studio
-                  </Link>{' '}
-                  for local inference control panels. Running local models on 8x 3090s because I
-                  don't trust corporations with my data.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  Developer Tools
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://github.com/0xSero/parchi"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Parchi
-                  </Link>{' '}
-                  (525 stars) - AI friend in your browser.{' '}
-                  <Link
-                    href="https://github.com/0xSero/pi-brain"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Pi Brain
-                  </Link>{' '}
-                  (162 stars) - local AI memory.{' '}
-                  <Link
-                    href="https://github.com/0xSero/moe-compress"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    MoE Compress
-                  </Link>{' '}
-                  (177 stars) - model compression automation.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  Systems & Research
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://github.com/0xSero/reap-expert-swap"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    REAP Expert Swap
-                  </Link>{' '}
-                  (122 stars) - MoE expert pruning.{' '}
-                  <Link
-                    href="https://github.com/0xSero/claude-acp-server"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Claude ACP Server
-                  </Link>{' '}
-                  (91 stars) - Anthropic-compatible facade. Contributing to Warp, ExLlamaV3, and
-                  vLLM ecosystems.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  Ethers Club Podcast
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://podcast.ethers.club"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    57 episodes
-                  </Link>{' '}
-                  talking to builders about technology, business, and life. Guests include founders
-                  from AI coding tools, open-source projects, and systems engineering.
-                </p>
-              </div>
-            </div>
-          </div>
-        </SlideUp>
-      </section>
-
-      {/* HuggingFace Work */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-4xl">
-            <h2 className="mb-6 text-center text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-8 sm:text-sm sm:tracking-[0.3em]">
-              HuggingFace Models
-            </h2>
-            <p className="mb-8 text-center text-sm text-text-secondary sm:text-base">
-              Published 40+ models on HuggingFace focusing on expert pruning (REAP) and quantization
-              for efficient inference.
-            </p>
-
-            <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  REAP Expert Pruning
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://huggingface.co/0xSero/GLM-4.7-REAP-50-W4A16"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    GLM-4.7-REAP-50-W4A16
-                  </Link>{' '}
-                  (69 likes) - MoE expert pruning with quantization. Also{' '}
-                  <Link
-                    href="https://huggingface.co/0xSero/gemma-4-21b-a4b-it-REAP"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Gemma-4-REAP
-                  </Link>{' '}
-                  (91 likes) and{' '}
-                  <Link
-                    href="https://huggingface.co/0xSero/Qwen3.6-28B-REAP"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Qwen3.6-REAP
-                  </Link>{' '}
-                  models for efficient inference.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  GGUF Quantized Models
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://huggingface.co/0xSero/Qwen3.6-35B-A3B-GGUF-Strix"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    Qwen3.6-GGUF-Strix
-                  </Link>{' '}
-                  (16 likes) - Optimized for AMD Strix Halo with Vulkan. GGUF format for llama.cpp
-                  integration with efficient quantization.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  Large-Scale Models
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://huggingface.co/0xSero/GLM-5.1-555B-A14B-REAP-GPTQ-W4A16"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    GLM-5.1-555B
-                  </Link>{' '}
-                  (5 likes) - Large model compression with REAP pruning and GPTQ quantization. Also{' '}
-                  <Link
-                    href="https://huggingface.co/0xSero/GLM-5.1-478B-A42B-REAP-NVFP4"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    NVFP4
-                  </Link>{' '}
-                  variants for Blackwell GPUs.
-                </p>
-              </div>
-
-              <div className="bg-surface-elevated/50 rounded-xl border border-border-subtle p-4 sm:p-6">
-                <h3 className="mb-2 text-base font-semibold text-text-primary sm:mb-3 sm:text-lg">
-                  Research & Experimentation
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  <Link
-                    href="https://huggingface.co/0xSero/DeepSeek-V3.2-REAP-345B-W3A16"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    DeepSeek-V3.2-REAP
-                  </Link>{' '}
-                  (10 likes) - DeepSeek compression.{' '}
-                  <Link
-                    href="https://huggingface.co/0xSero/INTELLECT-3-REAP-50"
-                    className="text-accent-subtle hover:underline"
-                  >
-                    INTELLECT-3-REAP
-                  </Link>{' '}
-                  (4 likes) - Prime Intellect model compression. Continuous research in MoE
-                  efficiency.
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-6 text-center">
-              <Link
-                href="https://huggingface.co/0xSero"
-                className="text-sm text-accent-subtle transition-colors hover:text-text-primary"
+          <ol>
+            {journey.map((item) => (
+              <li
+                key={item.era}
+                className="grid gap-x-8 gap-y-2 border-b border-ink/10 py-8 md:grid-cols-12"
               >
-                View all on HuggingFace →
-              </Link>
-            </div>
+                <p className="eyebrow md:col-span-3 md:pt-2">{item.era}</p>
+                <div className="md:col-span-9">
+                  <h3 className="title-2">{item.title}</h3>
+                  <p className="mt-3 max-w-2xl text-ink-soft">{item.body}</p>
+                  <p className="mt-3 font-serif text-lg italic text-ink">“{item.insight}”</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {/* ------------------------------------------------------ work */}
+        <section className="mt-section" aria-labelledby="about-work">
+          <h2 id="about-work" className="eyebrow border-b border-ink/10 pb-4">
+            <span className="tabular mr-3 text-accent">02</span>What I actually do
+          </h2>
+          <div className="grid md:grid-cols-2 md:gap-x-12">
+            {work.map((item) => (
+              <div key={item.title} className="border-b border-ink/10 py-8">
+                <h3 className="title-3">{item.title}</h3>
+                <p className="mt-3 leading-relaxed text-ink-soft">{item.body}</p>
+              </div>
+            ))}
           </div>
-        </SlideUp>
-      </section>
+          <Link href="/work" className="link-arrow mt-6">
+            See all the work <ArrowRight size={15} className="arrow" />
+          </Link>
+        </section>
 
-      {/* Beliefs */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-3xl">
-            <h2 className="mb-6 text-center text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-8 sm:text-sm sm:tracking-[0.3em]">
-              What I Believe
-            </h2>
+        {/* --------------------------------------------------- beliefs */}
+        <section className="mt-section" aria-labelledby="about-beliefs">
+          <h2 id="about-beliefs" className="eyebrow border-b border-ink/10 pb-4">
+            <span className="tabular mr-3 text-accent">03</span>What I believe
+          </h2>
+          <dl className="grid sm:grid-cols-2 lg:grid-cols-4">
+            {beliefs.map((belief, i) => (
+              <div
+                key={belief.label}
+                className={`border-b border-ink/10 py-8 lg:border-b-0 lg:px-6 ${
+                  i === 0 ? 'lg:pl-0' : 'lg:border-l'
+                }`}
+              >
+                <dt className="title-3">{belief.label}</dt>
+                <dd className="mt-2 text-[0.9375rem] leading-relaxed text-ink-soft">
+                  {belief.body}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-10 max-w-3xl font-serif text-2xl leading-snug text-ink sm:text-3xl">
+            I do not believe in moving fast and breaking things when the things being broken are
+            people's livelihoods, privacy or autonomy.
+          </p>
+        </section>
 
-            <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
-              {beliefs.map((belief, i) => (
-                <SlideUp key={belief.label} delay={i * 0.05}>
-                  <div className="flex items-start gap-3 rounded-lg border border-border-subtle p-3 sm:gap-4 sm:p-4">
-                    <div className="mt-1 h-2 w-2 flex-shrink-0 rounded-full bg-accent-subtle" />
-                    <div>
-                      <p className="text-sm font-medium text-text-primary sm:text-base">
-                        {belief.label}
-                      </p>
-                      <p className="text-xs leading-relaxed text-text-secondary sm:text-sm">
-                        {belief.description}
-                      </p>
-                    </div>
-                  </div>
-                </SlideUp>
-              ))}
-            </div>
-          </div>
-        </SlideUp>
-      </section>
-
-      {/* Outside the Terminal */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-text-muted sm:mb-6 sm:text-sm sm:tracking-[0.3em]">
-              Outside the Terminal
-            </h2>
-            <p className="text-base leading-relaxed text-text-secondary sm:text-lg">
-              I run local meetups for builders. Read a lot about systems thinking. Lift weights
-              because desk work will kill you otherwise. Family comes first-everything else is
+        {/* --------------------------------------------------- outside */}
+        <section className="mt-section grid gap-8 lg:grid-cols-12" aria-labelledby="about-outside">
+          <h2 id="about-outside" className="eyebrow lg:col-span-3 lg:pt-2">
+            <span className="tabular mr-3 text-accent">04</span>Outside the terminal
+          </h2>
+          <div className="lg:col-span-9">
+            <p className="lede max-w-2xl">
+              I run local meetups for builders. I read a lot about systems thinking. I lift weights
+              because desk work will kill you otherwise. Family comes first; everything else is
               noise.
             </p>
-            <p className="mt-3 text-sm text-text-muted sm:mt-4">
-              US-based. Async preferred. Clear specs. Ship it.
-            </p>
+            <p className="eyebrow mt-5">US-based / Async preferred / Clear specs / Ship it</p>
           </div>
-        </SlideUp>
-      </section>
+        </section>
 
-      {/* CTA */}
-      <section className="section-breathe px-4 sm:px-6">
-        <SlideUp>
-          <div className="bg-surface-elevated/50 mx-auto max-w-2xl rounded-2xl border border-border-subtle p-6 text-center sm:p-8 md:p-12">
-            <h2 className="mb-3 text-xl font-semibold text-text-primary sm:mb-4 sm:text-2xl">
-              Let's Work Together
-            </h2>
-            <p className="mb-4 text-sm leading-relaxed text-text-secondary sm:mb-6 sm:text-base">
-              I take on a limited number of projects — usually infrastructure work that requires
-              deep context and careful execution. If you're building developer tools, AI systems, or
-              production software that needs to just work, let's talk.
-            </p>
-            <p className="mb-6 text-xs text-text-muted sm:mb-8 sm:text-sm">
-              If you're building another extractive platform, I'm not your guy.
-            </p>
-            <Link
-              href="/contact"
-              className="inline-block w-full rounded-lg bg-text-primary px-6 py-3 text-sm font-medium text-surface-base transition-all hover:opacity-90 sm:w-auto sm:px-8"
-            >
-              Start a conversation
-            </Link>
-          </div>
-        </SlideUp>
-      </section>
+        {/* ------------------------------------------------------- cta */}
+        <section className="mt-section rounded-xl border border-ink/[0.14] bg-raised p-8 text-center sm:p-14">
+          <h2 className="title-2">Let's work together.</h2>
+          <p className="mx-auto mt-4 max-w-xl text-ink-soft">
+            I take on a limited number of projects, usually infrastructure work that needs deep
+            context and careful execution. If you are building developer tools, AI systems or
+            production software that has to just work, let's talk.
+          </p>
+          <p className="mx-auto mt-3 max-w-xl text-sm text-ink-faint">
+            If you are building another extractive platform, I am not your guy.
+          </p>
+          <Link href="/contact" className="btn-primary mt-7">
+            Start a conversation <ArrowRight size={15} />
+          </Link>
+        </section>
+      </div>
     </>
   )
 }

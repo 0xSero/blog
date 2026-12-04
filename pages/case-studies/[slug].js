@@ -2,9 +2,12 @@ import { useMemo } from 'react'
 import { getMDXComponent } from 'mdx-bundler/client'
 import Link from '@/components/Link'
 import { PageSEO } from '@/components/SEO'
+import { MDXComponents } from '@/components/MDXComponents'
+import { EmbedProvider } from '@/components/embeds/EmbedContext'
+import { ArrowLeft, ArrowRight } from '@/components/icons'
 import siteMetadata from '@/data/siteMetadata'
 import { getFiles, getFileBySlug, getAllFilesFrontMatter } from '@/lib/mdx'
-import { SlideUp } from '@/lib/transitions/PageTransition'
+import { formatDate, isoDay } from '@/lib/format'
 
 export async function getStaticPaths() {
   const files = getFiles('case-studies')
@@ -19,7 +22,15 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const post = await getFileBySlug('case-studies', params.slug)
   const allCaseStudies = await getAllFilesFrontMatter('case-studies')
-  const otherStudies = allCaseStudies.filter((cs) => cs.slug !== params.slug).slice(0, 2)
+  const otherStudies = allCaseStudies
+    .filter((cs) => cs.slug !== params.slug)
+    .slice(0, 2)
+    .map((cs) => ({
+      slug: cs.slug,
+      title: cs.title,
+      summary: cs.summary || '',
+      client: cs.client || '',
+    }))
 
   return {
     props: {
@@ -29,8 +40,11 @@ export async function getStaticProps({ params }) {
   }
 }
 
+// The page supplies its own frame, so the MDX "wrapper" layout is not used here.
+const { wrapper, ...components } = MDXComponents
+
 export default function CaseStudy({ post, otherStudies }) {
-  const { mdxSource, frontMatter } = post
+  const { mdxSource, frontMatter, embeds } = post
   const MDXContent = useMemo(() => getMDXComponent(mdxSource), [mdxSource])
 
   return (
@@ -40,123 +54,100 @@ export default function CaseStudy({ post, otherStudies }) {
         description={frontMatter.summary}
       />
 
-      <article className="relative overflow-hidden py-12">
-        <div className="pointer-events-none absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-            {[...Array(14)].map((_, i) => (
-              <circle
-                key={i}
-                cx="50"
-                cy="50"
-                r={8 + i * 6}
-                stroke="currentColor"
-                strokeWidth="0.2"
-                className="text-border-subtle"
-                fill="none"
-              />
-            ))}
-          </svg>
-        </div>
-
-        <SlideUp className="relative z-10">
-          {/* Back link */}
-          <Link
-            href="/case-studies"
-            className="mb-8 inline-flex items-center text-primary-500 hover:text-primary-400"
-          >
-            <svg className="mr-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M15 19l-7-7 7-7"
-              />
-            </svg>
-            Back to Case Studies
+      <article className="page pt-top">
+        <header className="mx-auto max-w-wide">
+          <Link href="/work#case-studies" className="link-arrow text-ink-soft">
+            <ArrowLeft size={14} /> All work
           </Link>
+          <p className="eyebrow mt-8 flex flex-wrap gap-x-2.5 gap-y-1">
+            <span className="text-accent">Case study</span>
+            {frontMatter.client && (
+              <>
+                <span aria-hidden="true">/</span>
+                <span>{frontMatter.client}</span>
+              </>
+            )}
+            {frontMatter.date && (
+              <>
+                <span aria-hidden="true">/</span>
+                <time dateTime={isoDay(frontMatter.date)}>
+                  {formatDate(frontMatter.date, 'month')}
+                </time>
+              </>
+            )}
+          </p>
+          <h1 className="title-1 mt-5">{frontMatter.title}</h1>
+          {frontMatter.summary && <p className="lede mt-6 max-w-2xl">{frontMatter.summary}</p>}
 
-          {/* Header */}
-          <header className="mb-12">
-            <div className="mb-4 flex flex-wrap gap-2">
-              {frontMatter.tags?.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full bg-primary-500/10 px-3 py-1 text-sm text-primary-400"
-                >
+          {frontMatter.tags && frontMatter.tags.length > 0 && (
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {frontMatter.tags.map((tag) => (
+                <li key={tag} className="chip">
                   {tag}
-                </span>
+                </li>
               ))}
-            </div>
-
-            <h1 className="mb-4 text-4xl font-bold text-white md:text-5xl">{frontMatter.title}</h1>
-
-            <div className="flex flex-wrap items-center gap-4 text-gray-400">
-              <span>Client: {frontMatter.client}</span>
-              <span className="h-1 w-1 rounded-full bg-gray-600" />
-              <span>
-                {new Date(frontMatter.date).toLocaleDateString('en-US', {
-                  year: 'numeric',
-                  month: 'long',
-                })}
-              </span>
-            </div>
-          </header>
-
-          {/* Metrics */}
-          {frontMatter.metrics && (
-            <div className="mb-12 grid gap-4 sm:grid-cols-3">
-              {frontMatter.metrics.map((metric, i) => (
-                <div
-                  key={i}
-                  className="rounded-xl border border-dark-border bg-dark-card p-6 text-center"
-                >
-                  <div className="text-3xl font-bold text-primary-500">{metric.value}</div>
-                  <div className="mt-1 text-gray-400">{metric.label}</div>
-                </div>
-              ))}
-            </div>
+            </ul>
           )}
 
-          {/* Content */}
-          <div className="prose prose-lg prose-invert max-w-none prose-headings:text-white prose-p:text-gray-300 prose-a:text-primary-500 prose-strong:text-white prose-li:text-gray-300 prose-table:text-gray-300 prose-thead:border-gray-600 prose-tr:border-gray-700 prose-th:text-white prose-td:text-gray-300">
-            <MDXContent />
-          </div>
+          {frontMatter.metrics && frontMatter.metrics.length > 0 && (
+            <dl className="mt-10 grid grid-cols-2 border-y border-ink/10 sm:grid-cols-3">
+              {frontMatter.metrics.map((metric) => (
+                <div
+                  key={metric.label}
+                  className="border-ink/10 py-6 pr-6 sm:[&:not(:first-child)]:border-l sm:[&:not(:first-child)]:pl-6 sm:[&:nth-child(3n+1)]:border-l-0 sm:[&:nth-child(3n+1)]:pl-0"
+                >
+                  <dd className="font-serif text-2xl leading-tight text-ink sm:text-3xl">
+                    {metric.value}
+                  </dd>
+                  <dt className="eyebrow mt-2">{metric.label}</dt>
+                </div>
+              ))}
+            </dl>
+          )}
+        </header>
 
-          {/* CTA */}
-          <div className="mt-16 rounded-xl border border-dark-border bg-dark-card p-8 text-center">
-            <h3 className="mb-4 text-2xl font-bold text-white">Ready to start your project?</h3>
-            <p className="mb-6 text-gray-400">
-              Let's discuss how we can help you achieve similar results.
+        <div className="essay mx-auto mt-12 max-w-essay">
+          <EmbedProvider value={embeds}>
+            <MDXContent components={components} />
+          </EmbedProvider>
+        </div>
+
+        <footer className="mx-auto mt-16 max-w-wide">
+          <div className="rounded-xl border border-ink/[0.14] bg-raised p-8 text-center sm:p-12">
+            <h2 className="title-2">Have a project like this?</h2>
+            <p className="mx-auto mt-3 max-w-lg text-ink-soft">
+              Tell me what you are building and where it is stuck.
             </p>
-            <Link
-              href="/contact"
-              className="bg-purple-gradient inline-block rounded-full px-8 py-3 font-medium text-white transition-all hover:opacity-90"
-            >
-              Get in Touch
+            <Link href="/contact" className="btn-primary mt-6">
+              Get in touch <ArrowRight size={15} />
             </Link>
           </div>
 
-          {/* Other Case Studies */}
           {otherStudies.length > 0 && (
-            <section className="mt-16">
-              <h3 className="mb-8 text-2xl font-bold text-white">More Case Studies</h3>
-              <div className="grid gap-6 md:grid-cols-2">
+            <section className="mt-14" aria-labelledby="more-studies">
+              <h2 id="more-studies" className="eyebrow">
+                More case studies
+              </h2>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
                 {otherStudies.map((study) => (
                   <Link
                     key={study.slug}
                     href={`/case-studies/${study.slug}`}
-                    className="group rounded-xl border border-dark-border bg-dark-card p-6 transition-all hover:border-primary-500/50"
+                    className="group block rounded-xl border border-ink/10 p-6 transition-colors hover:border-ink/30"
                   >
-                    <h4 className="mb-2 text-xl font-bold text-white group-hover:text-primary-400">
+                    <p className="eyebrow">{study.client}</p>
+                    <h3 className="title-3 mt-2 transition-colors group-hover:text-accent">
                       {study.title}
-                    </h4>
-                    <p className="text-gray-400">{study.summary}</p>
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-[0.9375rem] leading-relaxed text-ink-soft">
+                      {study.summary}
+                    </p>
                   </Link>
                 ))}
               </div>
             </section>
           )}
-        </SlideUp>
+        </footer>
       </article>
     </>
   )

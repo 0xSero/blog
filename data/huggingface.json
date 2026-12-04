@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-04T12:02:45.770Z",
+  "author": "0xSero",
+  "url": "https://huggingface.co/0xSero",
+  "modelCount": 113,
+  "totalLikes": 1049,
+  "monthlyDownloads": 97008,
+  "top": [
+    {
+      "id": "0xSero/Gemma-4-21B",
+      "name": "Gemma-4-21B",
+      "likes": 101,
+      "downloads": 137,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/GLM-4.7-185B-W4A16",
+      "name": "GLM-4.7-185B-W4A16",
+      "likes": 69,
+      "downloads": 120,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/Qwen3.5-28B",
+      "name": "Qwen3.5-28B",
+      "likes": 65,
+      "downloads": 76,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/deepseek-v4-flash-0731-spark",
+      "name": "deepseek-v4-flash-0731-spark",
+      "likes": 52,
+      "downloads": 85157,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/GLM-5.2-REAP-504B-GGUF",
+      "name": "GLM-5.2-REAP-504B-GGUF",
+      "likes": 48,
+      "downloads": 305,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/Qwen3.6-28B",
+      "name": "Qwen3.6-28B",
+      "likes": 36,
+      "downloads": 413,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/DeepSeek-V4-Flash-0731-REAP",
+      "name": "DeepSeek-V4-Flash-0731-REAP",
+      "likes": 35,
+      "downloads": 132,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/GLM-5.2-504B",
+      "name": "GLM-5.2-504B",
+      "likes": 33,
+      "downloads": 251,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/DeepSeek-V4-Flash-162B",
+      "name": "DeepSeek-V4-Flash-162B",
+      "likes": 32,
+      "downloads": 117,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/DeepSeek-V4-Flash-162B-GGUF",
+      "name": "DeepSeek-V4-Flash-162B-GGUF",
+      "likes": 31,
+      "downloads": 341,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/DeepSeek-V4-Flash-180B",
+      "name": "DeepSeek-V4-Flash-180B",
+      "likes": 31,
+      "downloads": 179,
+      "task": "text-generation"
+    },
+    {
+      "id": "0xSero/GLM-5.3-500B-EXL3-3.0bpw",
+      "name": "GLM-5.3-500B-EXL3-3.0bpw",
+      "likes": 30,
+      "downloads": 492,
+      "task": "text-generation"
+    }
+  ]
+}

@@ -1,0 +1,1124 @@
+{
+  "updated": "2026-12-04T11:40:50.905Z",
+  "channel": {
+    "id": "UCeNLqAes-kUMjWksPA6d-BA",
+    "handle": "0xSero",
+    "title": "0xSero",
+    "url": "https://www.youtube.com/@0xSero",
+    "subscribers": 11800
+  },
+  "videos": [
+    {
+      "id": "9myS_IqpAFM",
+      "title": "The Gospel of John, Chapters 1–2 A Bible Study",
+      "published": "2026-12-03T20:11:01+00:00",
+      "exact": true,
+      "duration": 2344,
+      "views": 309
+    },
+    {
+      "id": "Zj8Ktm-nuwc",
+      "title": "Omarchy SF Event: Local AI is here now",
+      "published": "2026-11-10T01:08:48+00:00",
+      "exact": true,
+      "duration": 3514,
+      "views": 4316
+    },
+    {
+      "id": "q-UerBrO_2k",
+      "title": "Are Local Models Finally Good Enough? Full Talk with AJ (@techfren)",
+      "published": "2026-11-03T20:15:46+00:00",
+      "exact": true,
+      "duration": 4408,
+      "views": 5638
+    },
+    {
+      "id": "0mSe_2J5udw",
+      "title": "AI, Religion, and Crypto with Paul",
+      "published": "2026-11-02T17:03:26+00:00",
+      "exact": true,
+      "duration": 4383,
+      "views": 1414
+    },
+    {
+      "id": "uE_qBWauKXw",
+      "title": "We Gave Away 2 DGX Sparks at Gannon University | Running AI Locally",
+      "published": "2026-10-27T21:23:26+00:00",
+      "exact": true,
+      "duration": 447,
+      "views": 1382
+    },
+    {
+      "id": "sOVf6s3HSjQ",
+      "title": "Local AI is not complicated anymore",
+      "published": "2026-10-18T18:33:37+00:00",
+      "exact": true,
+      "duration": 678,
+      "views": 9260
+    },
+    {
+      "id": "g_ZoRnfqRgk",
+      "title": "Running Qwen3.8-Next-Flash at home on a budget",
+      "published": "2026-10-17T22:21:46+00:00",
+      "exact": true,
+      "duration": 662,
+      "views": 7839
+    },
+    {
+      "id": "bybSJb-ZAwc",
+      "title": "How I Make Money with Local AI Agents | Using Free Intelligence to Make Money",
+      "published": "2026-10-16T22:19:28+00:00",
+      "exact": true,
+      "duration": 868,
+      "views": 9857
+    },
+    {
+      "id": "61yRuOMSfMc",
+      "title": "Local AI From First Principles: The Whole Stack in 24 Minutes",
+      "published": "2026-10-14T17:43:40+00:00",
+      "exact": true,
+      "duration": 1426,
+      "views": 6958
+    },
+    {
+      "id": "DW4Vd1U250g",
+      "title": "What's New in Local AI: Anthropic fears the Worms, Codex Slowdown, and Muse",
+      "published": "2026-10-13T17:17:28+00:00",
+      "exact": true,
+      "duration": 1270,
+      "views": 7952
+    },
+    {
+      "id": "XqnYqTKInWI",
+      "title": "How I automate my research with AI Agents | Browser Use & Local AI",
+      "published": "2026-10-09T18:34:37+00:00",
+      "exact": true,
+      "duration": 2057,
+      "views": 8977
+    },
+    {
+      "id": "FxD69bH10WU",
+      "title": "I Used Claude Code for a Year: 138 Billion Tokens Later",
+      "published": "2026-10-09T11:42:59+00:00",
+      "exact": true,
+      "duration": 1499,
+      "views": 3447
+    },
+    {
+      "id": "ja_7AF54OtE",
+      "title": "Pi Durable: Agents That Survive Crashes — Mario Zechner & Armin Ronacher",
+      "published": "2026-10-07T13:02:42+00:00",
+      "exact": true,
+      "duration": 3462,
+      "views": 72305
+    },
+    {
+      "id": "c9l0CYY1v6w",
+      "title": "AI Agent Tierlist",
+      "published": "2026-10-05T16:54:22+00:00",
+      "exact": true,
+      "duration": 2219,
+      "views": 12468
+    },
+    {
+      "id": "V17WkdXCH9U",
+      "title": "DGX Spark Handbook",
+      "published": "2026-10-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1106,
+      "views": 3300
+    },
+    {
+      "id": "iTUNk9XfoGU",
+      "title": "How I use Opus-5.5 and Qwen3.8-27B for Kernels and AI work",
+      "published": "2026-10-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1337,
+      "views": 13000
+    },
+    {
+      "id": "G_vzZ07UW8E",
+      "title": "How I make Money with AI Agents",
+      "published": "2026-10-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1122,
+      "views": 12000
+    },
+    {
+      "id": "OSjmLh0cyVo",
+      "title": "DHH - Omarchy the Agent OS",
+      "published": "2026-10-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 5991,
+      "views": 69000
+    },
+    {
+      "id": "fQIjK1s5Moc",
+      "title": "Local AI 101 - How to run your agents with Local Models",
+      "published": "2026-10-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 893,
+      "views": 9500
+    },
+    {
+      "id": "XtM-Y8eHM_A",
+      "title": "How I run huge models on the CPU (Deepseek-v4.1-flash)",
+      "published": "2026-10-02T17:49:02+00:00",
+      "exact": true,
+      "duration": 1678,
+      "views": 8756
+    },
+    {
+      "id": "hb9mOZ49GnY",
+      "title": "How to onboard onto using AI Agents effectively (Codex/Pi)",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1726,
+      "views": 8500
+    },
+    {
+      "id": "eo0As3rieA8",
+      "title": "Best AI agent harnesses and how I use them (pi, omp, Zcode)",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1578,
+      "views": 82000
+    },
+    {
+      "id": "njporn_tEc8",
+      "title": "How to run Local AI for free",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1728,
+      "views": 8300
+    },
+    {
+      "id": "JbIGopESlRU",
+      "title": "How to make Big AI models fit on small hardware",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1879,
+      "views": 10000
+    },
+    {
+      "id": "bOUAXuL5Q2E",
+      "title": "How to AI-ify your life | with Sarah Chieng",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 390,
+      "views": 3800
+    },
+    {
+      "id": "YpTr8UGek5A",
+      "title": "How to get free AI tokens with OpenRouter",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 84,
+      "views": 1000
+    },
+    {
+      "id": "5kLL0xUC28Q",
+      "title": "Pi Coding Agent - Deep Dive",
+      "published": "2026-09-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1799,
+      "views": 37000
+    },
+    {
+      "id": "sUddxdQqeNc",
+      "title": "How to stay ahead in AI at lower costs.",
+      "published": "2026-08-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1394,
+      "views": 3400
+    },
+    {
+      "id": "18ouO3bgj14",
+      "title": "Everything GPT-5.6 | Head of Developer Experience and Community for EMEA @ OpenaAI",
+      "published": "2026-08-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2598,
+      "views": 1100
+    },
+    {
+      "id": "LwNR5rwnkd4",
+      "title": "Alex Gladstein - Human Rights Foundation",
+      "published": "2026-08-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3284,
+      "views": 521
+    },
+    {
+      "id": "JG6JaJJ3324",
+      "title": "Inference Engineering 101 - with Philip Kiely",
+      "published": "2026-07-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3234,
+      "views": 9600
+    },
+    {
+      "id": "WUHRTucCVrA",
+      "title": "Local AI vs Claude-Fable-5 (You'll be Surprised who Wins) | Ben Davis",
+      "published": "2026-07-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 5652,
+      "views": null
+    },
+    {
+      "id": "TlZ2DjDRtvY",
+      "title": "Electrical Engineering, Robots, and Pi - With Mario Zechner",
+      "published": "2026-06-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3994,
+      "views": 2200
+    },
+    {
+      "id": "sqeJP3yxoy4",
+      "title": "What exactly is REAP | LMStudio guide ",
+      "published": "2026-06-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2390,
+      "views": 2400
+    },
+    {
+      "id": "3gxFQ-ynJU0",
+      "title": "Smarter AI Agents with Repo Prompt - With Eric Provencher",
+      "published": "2026-06-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2633,
+      "views": 1500
+    },
+    {
+      "id": "ibt52GWO6oE",
+      "title": "Local AI Pilling Theo & Ben Davis | Did it work?",
+      "published": "2026-06-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 5381,
+      "views": null
+    },
+    {
+      "id": "8GmpAkzppTg",
+      "title": "MiMo-V2.5 Review | Is this the best omni model?",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1021,
+      "views": 2100
+    },
+    {
+      "id": "Ahb03fAFGPg",
+      "title": "DeepSeek-V4-Flash  -  Self Hosting Frontier AI",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1940,
+      "views": 5000
+    },
+    {
+      "id": "Me286aXvkUs",
+      "title": "My tech stack - Staying productive in the age of AI",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1543,
+      "views": 4000
+    },
+    {
+      "id": "WwoO4Wh4Jas",
+      "title": "HuggingFace - Interview Head of Product Victor",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2660,
+      "views": 900
+    },
+    {
+      "id": "TLZexDqlo28",
+      "title": "How you can learn anything in AI  |  Yacine Learning",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3518,
+      "views": null
+    },
+    {
+      "id": "jYrIpkSfxRk",
+      "title": "Cyber Security in the Age of AI - How Mythos and LLMs change the internet",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1543,
+      "views": 568
+    },
+    {
+      "id": "EoQaugJ1qG0",
+      "title": "We need to talk about AGI - Is it already here?",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2042,
+      "views": 1800
+    },
+    {
+      "id": "vXyerrv8ohw",
+      "title": "Pi Coding Agent - Interviewing the Creator of Openclaws core ",
+      "published": "2026-05-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3336,
+      "views": 15000
+    },
+    {
+      "id": "CngruVj5MuQ",
+      "title": "A Deep Dive into AI with LogosCo | Local AI & Qwen3.5-27B",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4556,
+      "views": 6100
+    },
+    {
+      "id": "a4RECitJGiI",
+      "title": "I am going all in on Open Source AI, here's why you should too.",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2305,
+      "views": 4100
+    },
+    {
+      "id": "RbvMY-bV4uI",
+      "title": "Autoresearch - Another Karpathy banger",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1524,
+      "views": 7200
+    },
+    {
+      "id": "9GXoQk9Ifog",
+      "title": "OpenCode - Best Desktop AI App",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 873,
+      "views": 6000
+    },
+    {
+      "id": "mqOMsSa4Eys",
+      "title": "My Personal AI Infrastructure  -  Why I chose Factory AI's Droid",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1361,
+      "views": 7100
+    },
+    {
+      "id": "ZTDxEi3uL5M",
+      "title": "#60 -  YeonGyu Kim - Oh My Opencode",
+      "published": "2026-04-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3716,
+      "views": 487
+    },
+    {
+      "id": "YkgR0hcEZIg",
+      "title": "Just talk to it - The best resource for agentic coding",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2293,
+      "views": 1900
+    },
+    {
+      "id": "aYuR4ONnb2s",
+      "title": "OpenClaw & Discord - Organising my life with LLMs.",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1025,
+      "views": 1500
+    },
+    {
+      "id": "nFW0aJ_zvn8",
+      "title": "Is OpenClaw the best software ever made? | With Alex Finn",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3686,
+      "views": 1500
+    },
+    {
+      "id": "zNW3J_gajjU",
+      "title": "How to make LLMs perform better - Skills are high value context",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 665,
+      "views": 1300
+    },
+    {
+      "id": "MivutTyL_-E",
+      "title": "Why I pay for OpenAI Pro - GPT Codex, Spark and Pro",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1514,
+      "views": 1200
+    },
+    {
+      "id": "MKj7OMC5Az0",
+      "title": "GLM-5 vs MiniMax-M2.5 - A day working with these models",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1540,
+      "views": 2100
+    },
+    {
+      "id": "hP5kBYbM9hU",
+      "title": "#60 - Leo Tchourakov: How Factory built Droid. A top AI agent",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3164,
+      "views": 1500
+    },
+    {
+      "id": "VgR66ybAtdg",
+      "title": "Agentic coding 101 - How I work on 8 projects at a time",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1497,
+      "views": 4700
+    },
+    {
+      "id": "hWSfOvZOHII",
+      "title": "Automate Everything with Kimi-K2.5 (Parchi + Browser automation)",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 600,
+      "views": 2100
+    },
+    {
+      "id": "1FUKYyEumrA",
+      "title": "Zed - The best IDE for AI agents",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 836,
+      "views": 4200
+    },
+    {
+      "id": "IDi1HNym0u8",
+      "title": "Clawdbot - The best home agent (Using local models!)",
+      "published": "2026-03-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1828,
+      "views": 3300
+    },
+    {
+      "id": "dHWD6DIiR-s",
+      "title": "Local AI 101 - with Ray Fernando",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3953,
+      "views": 944
+    },
+    {
+      "id": "GZt9nMDR0GU",
+      "title": "#59 - Shawmakeslogic - ElizaOS, and the future of work.",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4255,
+      "views": 279
+    },
+    {
+      "id": "otK7FctQpjI",
+      "title": "The world's fastest coding agents - Cerebras Review",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1329,
+      "views": 1500
+    },
+    {
+      "id": "M_kaFDd6_BA",
+      "title": "Kimi-K2.5 - A second look (Best Open weight model still...)",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1446,
+      "views": 1400
+    },
+    {
+      "id": "AE7aeZWdobY",
+      "title": "What is the best AI Agent? (Codex vs Cursor vs Claude Code)",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2064,
+      "views": 2500
+    },
+    {
+      "id": "hVtofKryTqA",
+      "title": "Kimi-K2.5 vs Claude Opus | which is better?",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1022,
+      "views": 6700
+    },
+    {
+      "id": "Adliwsf2oPE",
+      "title": "Local LLMs Hardware - Apple vs Nvidia",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1984,
+      "views": 19000
+    },
+    {
+      "id": "oEImds1Rocw",
+      "title": "The true cost of a Token, is AI profitable?",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1380,
+      "views": 3800
+    },
+    {
+      "id": "_SDyaPYmIxU",
+      "title": "GLM-4.7-Flash - Claude Code at home??",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1090,
+      "views": 12000
+    },
+    {
+      "id": "VdKRCPngF44",
+      "title": "GLM-4.7-Flash - The new best local model?",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 627,
+      "views": 1200
+    },
+    {
+      "id": "AMI-zifoxX8",
+      "title": "Why I spent 12,000$ to build a super-computer - TechFrenAJ",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3558,
+      "views": 1200
+    },
+    {
+      "id": "Jp_pCcbpXPw",
+      "title": "#58 Mario Zechner - Pi, Clawdbot/OpenClaw, and Music",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3064,
+      "views": 969
+    },
+    {
+      "id": "nnUtjAV1fz4",
+      "title": "OpenCode Review - The BEST coding agent",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 876,
+      "views": 896
+    },
+    {
+      "id": "at6Y8TtPOuk",
+      "title": "How AI will change knowledge work - Claude Cowork Review",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 843,
+      "views": 217
+    },
+    {
+      "id": "DPzrBSuzkho",
+      "title": "My top 3 AI tools for 2026 (Opencode, Pi, vllm-studio)",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1124,
+      "views": 1100
+    },
+    {
+      "id": "N8hOSkt4id4",
+      "title": "Why I quit coding",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 916,
+      "views": 1200
+    },
+    {
+      "id": "h8z_6cGAJPk",
+      "title": "GLM VS MiniMax - Which to pick?",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 690,
+      "views": 550
+    },
+    {
+      "id": "UmtQoLeE1rM",
+      "title": "How I use LLMs in my day to day life.",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1147,
+      "views": 14000
+    },
+    {
+      "id": "8J74NCXVN2A",
+      "title": "Why I bought 8 RTX 3090s",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 625,
+      "views": 826
+    },
+    {
+      "id": "KmqCA5Mlc5w",
+      "title": "I got GLM-4.7 & MiniMax-M2.1 running on a Macbook",
+      "published": "2026-02-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1173,
+      "views": 1600
+    },
+    {
+      "id": "BWz1ofpLGCI",
+      "title": "#57 - Tech Friend AJ: Augment Code, and Agentic Development",
+      "published": "2026-01-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2876,
+      "views": 46
+    },
+    {
+      "id": "Mbyal1ueZws",
+      "title": "#56 - Hannes Rudolph: Roocode and Agentic AI",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2496,
+      "views": 31
+    },
+    {
+      "id": "Uvf5r0YZtck",
+      "title": "#55 - Brian Doyle: Flow Blockchain & Developer Education",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3746,
+      "views": 15
+    },
+    {
+      "id": "FiKBzsrNRRg",
+      "title": "#54 - Matias Nisenson: DeFi Wonderland",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2867,
+      "views": 107
+    },
+    {
+      "id": "cHL2JxaR2Q4",
+      "title": "#53: Ameen Soleimani: 0xbow.io & Meditations on Moloch",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2980,
+      "views": 16
+    },
+    {
+      "id": "Od3ToXtuw0c",
+      "title": "#52: Lukas Computer: OX.FUN, Remilia, and Social Media",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 5526,
+      "views": 110
+    },
+    {
+      "id": "rxqdU5iQEqk",
+      "title": "#51 Václav Pavlín & Chair: Waku and Freedom Technology",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4438,
+      "views": 8
+    },
+    {
+      "id": "iHSckNhu2AU",
+      "title": "#50 - The Blockchain Socialist: Politics and Breadchain",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3484,
+      "views": 47
+    },
+    {
+      "id": "Itrmk1FJ7Fs",
+      "title": "#49 - Matthew Rossi: AI Agents, Workflows, and the future of work.",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3119,
+      "views": 45
+    },
+    {
+      "id": "I5ASzzmnUqw",
+      "title": "#48 - Julien: Aspartylglucosaminuria, life as an EMT",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4601,
+      "views": 7
+    },
+    {
+      "id": "Hn6SfhDU9NA",
+      "title": "# 47: Lucas Campbell: Onchain Podcasts",
+      "published": "2025-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1529,
+      "views": 2
+    },
+    {
+      "id": "JPljEbyxfYs",
+      "title": "#46 - Kevin Owocki: Gitcoin, Resource Allocation, and Writing",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2964,
+      "views": 20
+    },
+    {
+      "id": "EebhPOsxYDU",
+      "title": "#45 - Olhado: Cosplay, Creativity, and SCADA Software",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3069,
+      "views": 10
+    },
+    {
+      "id": "1NdvwRhGePI",
+      "title": "#44 - Michael O'Rourke: Pocket Network, RPCs, the ups and downs of operating a startup",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4594,
+      "views": 41
+    },
+    {
+      "id": "zsMWUt3PAjA",
+      "title": "Is working outside is a waste of time and energy?",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 61,
+      "views": 50
+    },
+    {
+      "id": "pvyj2qhW3MA",
+      "title": "#42 - Bashir: Social Media, Motivation, Addiction",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2923,
+      "views": 14
+    },
+    {
+      "id": "QzenN7F6NIA",
+      "title": "#35 - Paul Len: code, chess, organisations with Paul len",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3045,
+      "views": 14
+    },
+    {
+      "id": "LaRpifv7_OE",
+      "title": "#41 - Remi: Religion, Community, and Culture.",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3913,
+      "views": 7
+    },
+    {
+      "id": "xH-x12IdApM",
+      "title": "#40 -  Francesco Renzi: CEO Superfluid, Startups,  Experimentation, and Language",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2718,
+      "views": 14
+    },
+    {
+      "id": "BogOnTJmoBI",
+      "title": "#39 - MetaDreamer: Israel/Palestine",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 5117,
+      "views": 9
+    },
+    {
+      "id": "Uizx0hw1XL4",
+      "title": "#38 - Lou Kerner: Communities, Crypto Mondays, and Wall Street",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3058,
+      "views": 7
+    },
+    {
+      "id": "WA_PqEsXS1U",
+      "title": "#37 - Joseph Schiarizzi: OpenDollar, Appalachian Trail, and the Housing Crisis",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3786,
+      "views": 20
+    },
+    {
+      "id": "Vggi4Ks_yu4",
+      "title": "#36 - James Kiernan: Octant, Public Goods Funding, and Golem Network",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3644,
+      "views": 20
+    },
+    {
+      "id": "LFaLOGrJf3s",
+      "title": "#35 - Paul Len: Learning to Code, Chess, Meetup Organisation",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3045,
+      "views": 2
+    },
+    {
+      "id": "PwGdnprY8cs",
+      "title": "#34 - VCAdam FrontFanz: Blockchain and adult entertainment",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2845,
+      "views": 10
+    },
+    {
+      "id": "V-2wXTbF02Y",
+      "title": "#33 - Sasquatch: Raid Guild, Freelancing, FUX.gg",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2923,
+      "views": 6
+    },
+    {
+      "id": "Vi-KiFqTON4",
+      "title": "#32 - Remi: Milady, AI, and surviving crypto winters",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3564,
+      "views": 7
+    },
+    {
+      "id": "dgNg_B8_76o",
+      "title": "#31 - PETH MetaGame: Web3 Onboarding, Decentralised Society, and Leadership",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4077,
+      "views": 1
+    },
+    {
+      "id": "-9UtbicbtMQ",
+      "title": "#30 - Vikiii Superfluid: Community Management, GameFi and Web3",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3591,
+      "views": 2
+    },
+    {
+      "id": "MXvn4ONOZLg",
+      "title": "#29 - Elkhansaa Medjber: Algerian Politics, Education, and Freedom",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4663,
+      "views": 30
+    },
+    {
+      "id": "ZGI0vESqhpc",
+      "title": "#28 - PHD Mayra Borreroo: Mitochondria, Health and Consciousness",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4420,
+      "views": 6
+    },
+    {
+      "id": "i0FdiopGAXk",
+      "title": "#27 - Grzegorz Dyl: Game Hosting, Social Media and Business Development",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4364,
+      "views": 5
+    },
+    {
+      "id": "VSC9EbDh5dw",
+      "title": "#26 - Sunny Jaycer: Superfluid Finance, and Developer Relations",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3520,
+      "views": 6
+    },
+    {
+      "id": "1Rwj-T-1aIA",
+      "title": "#25 - Rémi Tuyaerts: Alluo Finance, Decentralised Finance, and DAO management",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2563,
+      "views": 7
+    },
+    {
+      "id": "FUntt3f706E",
+      "title": "#24 - Pat Thompson: Writing, AI, and How to Succeed at a Start-up.",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3424,
+      "views": 6
+    },
+    {
+      "id": "maP7R1jK-uE",
+      "title": "#23 - Daniel: Airdrop Farming, Cybil Resistance, and Education.",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4537,
+      "views": 4
+    },
+    {
+      "id": "91xA48JuLU0",
+      "title": "#22 - Richard Taujenis: Javascript, React, and Digital Minimalism",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4764,
+      "views": 5
+    },
+    {
+      "id": "8D1cKwKRlSA",
+      "title": "#21 - Arashi: Social Media, P2P Networking, and Bitcoin",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3974,
+      "views": 5
+    },
+    {
+      "id": "CQGVfVz7YMo",
+      "title": "#20 - Ryan Harr: Tellor Oracle, Decentralization, and Music",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2909,
+      "views": 4
+    },
+    {
+      "id": "q_2WWl60zEY",
+      "title": "#19 - Courtney KnoxVaults: Crypto Options Trading, and Learning to Code.",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2587,
+      "views": 1
+    },
+    {
+      "id": "ejMRckxNUvY",
+      "title": "#18 - Paul Len: Optimism, Arbitrum and the state of DeFi",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2945,
+      "views": 4
+    },
+    {
+      "id": "Hyr3RoFIOOc",
+      "title": "#17 - Farzan Akhtar: Cyber Security, Online Privacy, and Bitcoin",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2450,
+      "views": 3
+    },
+    {
+      "id": "49Y2Hx2JKEI",
+      "title": "#16 - Vladislav Todorov: Bulgaria, Cipher Souls, and Computer Science",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3881,
+      "views": 7
+    },
+    {
+      "id": "Wv9lxzZwbFE",
+      "title": "#15 - Jake Voor: MakerDAO and ETH2.0",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1301,
+      "views": 2
+    },
+    {
+      "id": "mvvBlJojNJI",
+      "title": "#14 - Mike Ghen: Ricochet Exchange and Open Source technology",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2667,
+      "views": 6
+    },
+    {
+      "id": "hJKD_YNMINA",
+      "title": "#13 - Jefferson Noel: Motivation and Technology",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 726,
+      "views": 2
+    },
+    {
+      "id": "9BpMU0agfow",
+      "title": "#12 - Jake Voor: DeFi Philly, NFTNYC and Conferences",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1654,
+      "views": 1
+    },
+    {
+      "id": "z5SHAgNsB80",
+      "title": "#11 - Matt Rosen: Splinterlands, Bitcoin and GameFi",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1094,
+      "views": 3
+    },
+    {
+      "id": "S-LQ7t4CD88",
+      "title": "#10 - Sam Flamini: Superfluid Real Time Finance",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1925,
+      "views": 9
+    },
+    {
+      "id": "9HDss8g9zC0",
+      "title": "#9 - Paul Len: Cryptography Basics",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3228,
+      "views": 0
+    },
+    {
+      "id": "Hp_fU5FneAw",
+      "title": "#8 - Kaseem Wavy: GameStop (pt2), and learning to code",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 3226,
+      "views": 2
+    },
+    {
+      "id": "9i3Lno4ZNPU",
+      "title": "#7 - Brian Anon: GameStop and the path to Web3",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 4161,
+      "views": 5
+    },
+    {
+      "id": "1m2ejdCVKzo",
+      "title": "#6 - Jake Voor: Good vs. Bad Wed3 Projects",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1894,
+      "views": 1
+    },
+    {
+      "id": "Eu_DEuE4BvU",
+      "title": "#5 - Jake Voor: Entrepreneurship in Tech/Web3",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1835,
+      "views": 4
+    },
+    {
+      "id": "dHEO1v5Vgjw",
+      "title": "#4 - Jake Voor: Not so \"stable\" coins",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1694,
+      "views": 8
+    },
+    {
+      "id": "Qg7h_DOag44",
+      "title": "#3 - Introduction",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 1836,
+      "views": 15
+    },
+    {
+      "id": "xbjHw8G-I0U",
+      "title": "#2 - Jake Voor: NFTs. The Good, and the Ugly",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2084,
+      "views": 33
+    },
+    {
+      "id": "V0QLjAQGJ-s",
+      "title": "#1 - Jake Voor: The value of tech confrences",
+      "published": "2024-12-04T00:00:00.000Z",
+      "exact": false,
+      "duration": 2165,
+      "views": 85
+    }
+  ]
+}

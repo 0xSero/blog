@@ -5,13 +5,16 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 // You might need to insert additional domains in script-src if you are using external services
 const ContentSecurityPolicy = `
   default-src 'self';
-  script-src 'self' 'unsafe-eval' 'unsafe-inline' giscus.app;
+  script-src 'self' 'unsafe-eval' 'unsafe-inline' giscus.app https://www.googletagmanager.com;
   style-src 'self' 'unsafe-inline';
   img-src * blob: data:;
-  media-src 'none';
+  media-src 'self';
   connect-src *;
-  font-src 'self';
-  frame-src giscus.app https://www.buzzsprout.com
+  font-src 'self' data:;
+  frame-src giscus.app https://www.buzzsprout.com https://www.youtube-nocookie.com https://www.youtube.com;
+  form-action 'self' https://api.web3forms.com;
+  base-uri 'self';
+  object-src 'none'
 `
 
 const securityHeaders = [
@@ -64,6 +67,33 @@ module.exports = withBundleAnalyzer({
       {
         source: '/(.*)',
         headers: securityHeaders,
+      },
+      {
+        // Imported article media never changes once written, so let browsers keep it.
+        source: '/static/:kind(images|videos)/x/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+      },
+    ]
+  },
+  async redirects() {
+    return [
+      // The old splash page sent visitors on to /home; the site now starts at /.
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/projects', destination: '/work', permanent: true },
+      { source: '/case-studies', destination: '/work#case-studies', permanent: true },
+      { source: '/blog/page/:page', destination: '/blog', permanent: true },
+      { source: '/youtube', destination: '/videos', permanent: false },
+      { source: '/supporters', destination: '/sponsors', permanent: false },
+      // Older rewrites of two essays now point at the originals, which carry their images.
+      {
+        source: '/blog/mev-bots-and-dark-forests',
+        destination: '/blog/exploring-the-dark-forest',
+        permanent: true,
+      },
+      {
+        source: '/blog/ai-assisted-coding-experience',
+        destination: '/blog/ai-assisted-coding-my-experience',
+        permanent: true,
       },
     ]
   },

@@ -1,114 +1,122 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
+import { useRouter } from 'next/router'
 import Link from './Link'
 import headerNavLinks from '@/data/headerNavLinks'
+import siteMetadata from '@/data/siteMetadata'
+import { Close, Menu } from './icons'
 
 const MobileNav = () => {
-  const [navShow, setNavShow] = useState(false)
+  const [open, setOpen] = useState(false)
+  const router = useRouter()
+  const panelRef = useRef(null)
+  const buttonRef = useRef(null)
 
-  const onToggleNav = () => {
-    setNavShow((status) => {
-      if (status) {
-        document.body.style.overflow = 'auto'
-      } else {
-        document.body.style.overflow = 'hidden'
+  // Close on navigation and on Escape; lock page scroll while open.
+  useEffect(() => {
+    const close = () => setOpen(false)
+    router.events.on('routeChangeStart', close)
+    return () => router.events.off('routeChangeStart', close)
+  }, [router.events])
+
+  useEffect(() => {
+    if (!open) return
+    const previous = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        buttonRef.current && buttonRef.current.focus()
       }
-      return !status
-    })
-  }
+      if (e.key === 'Tab' && panelRef.current) {
+        const items = panelRef.current.querySelectorAll('a[href], button')
+        if (!items.length) return
+        const first = items[0]
+        const last = items[items.length - 1]
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault()
+          last.focus()
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault()
+          first.focus()
+        }
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    const first = panelRef.current && panelRef.current.querySelector('button')
+    first && first.focus()
+    return () => {
+      document.body.style.overflow = previous
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
 
   return (
     <div className="md:hidden">
       <button
+        ref={buttonRef}
         type="button"
-        className="ml-2 rounded-lg p-2 text-text-secondary transition-colors hover:text-text-primary"
-        aria-label="Toggle Menu"
-        onClick={onToggleNav}
+        className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink transition-colors hover:bg-ink/5"
+        aria-label="Open menu"
+        aria-expanded={open}
+        aria-controls="mobile-menu"
+        onClick={() => setOpen(true)}
       >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 20 20"
-          fill="currentColor"
-          className="h-6 w-6"
-        >
-          <path
-            fillRule="evenodd"
-            d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
-            clipRule="evenodd"
-          />
-        </svg>
+        <Menu />
       </button>
 
-      {/* Overlay */}
-      <div
-        className={`fixed inset-0 z-40 bg-black/50 backdrop-blur-sm transition-opacity duration-200 ${
-          navShow ? 'opacity-100' : 'pointer-events-none opacity-0'
-        }`}
-        onClick={onToggleNav}
-      />
-
-      {/* Nav panel */}
-      <div
-        className={`fixed right-0 top-0 z-50 h-full w-72 bg-surface-base shadow-2xl transition-transform duration-200 ease-out ${
-          navShow ? 'translate-x-0' : 'translate-x-full'
-        }`}
-      >
-        <div className="flex h-full flex-col">
-          {/* Header */}
-          <div className="flex items-center justify-between border-b border-border-subtle p-4">
-            <span className="text-sm font-medium text-text-muted">Menu</span>
-            <button
-              type="button"
-              className="rounded-lg p-2 text-text-secondary transition-colors hover:bg-surface-elevated hover:text-text-primary"
-              aria-label="Close Menu"
-              onClick={onToggleNav}
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-                className="h-5 w-5"
+      {/* The header blurs what is behind it, which would trap a fixed panel inside it,
+          so the menu is rendered at the end of <body> instead. */}
+      {open &&
+        createPortal(
+          <div
+            id="mobile-menu"
+            ref={panelRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu"
+            className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-bg"
+          >
+            <div className="page flex h-16 shrink-0 items-center justify-between">
+              <span className="eyebrow">Menu</span>
+              <button
+                type="button"
+                className="-mr-2 inline-flex h-10 w-10 items-center justify-center rounded-full text-ink transition-colors hover:bg-ink/5"
+                aria-label="Close menu"
+                onClick={() => {
+                  setOpen(false)
+                  buttonRef.current && buttonRef.current.focus()
+                }}
               >
-                <path
-                  fillRule="evenodd"
-                  d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                  clipRule="evenodd"
-                />
-              </svg>
-            </button>
-          </div>
-
-          {/* Nav links */}
-          <nav className="flex-1 overflow-y-auto p-4">
-            <ul className="space-y-1">
-              {headerNavLinks.map((link, index) => (
-                <li
-                  key={link.title}
-                  style={{
-                    opacity: navShow ? 1 : 0,
-                    transform: navShow ? 'translateX(0)' : 'translateX(20px)',
-                    transition: `opacity 150ms ease-out ${index * 30}ms, transform 150ms ease-out ${
-                      index * 30
-                    }ms`,
-                  }}
-                >
-                  <Link
-                    href={link.href}
-                    className="block rounded-lg px-4 py-3 text-lg font-medium text-text-primary transition-colors hover:bg-surface-elevated hover:text-accent-subtle"
-                    onClick={onToggleNav}
-                  >
-                    {link.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Footer */}
-          <div className="border-t border-border-subtle p-4">
-            <p className="text-xs text-text-muted">0xSero</p>
-          </div>
-        </div>
-      </div>
+                <Close />
+              </button>
+            </div>
+            <nav className="page flex-1 pb-10 pt-6" aria-label="Mobile">
+              <ul className="stagger">
+                {[{ href: '/', title: 'Home' }, ...headerNavLinks].map((link, i) => (
+                  <li key={link.href} className="border-b border-ink/10">
+                    <Link
+                      href={link.href}
+                      className="flex items-baseline justify-between py-4 font-serif text-[2rem] leading-tight text-ink"
+                      onClick={() => setOpen(false)}
+                    >
+                      {link.title}
+                      <span className="eyebrow tabular">{String(i).padStart(2, '0')}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-ink-soft">
+                <Link href={siteMetadata.twitter}>X</Link>
+                <Link href={siteMetadata.youtube}>YouTube</Link>
+                <Link href={siteMetadata.github}>GitHub</Link>
+                <Link href={siteMetadata.huggingface}>Hugging Face</Link>
+                <Link href="/feed.xml">RSS</Link>
+              </div>
+            </nav>
+          </div>,
+          document.body
+        )}
     </div>
   )
 }

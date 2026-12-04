@@ -1,30 +1,26 @@
 import { getAllFilesFrontMatter } from '@/lib/mdx'
+import { forLists } from '@/lib/posts'
 import siteMetadata from '@/data/siteMetadata'
 import ListLayout from '@/layouts/ListLayout'
 import { PageSEO } from '@/components/SEO'
 
-export const POSTS_PER_PAGE = 5
-
 export async function getStaticProps() {
   const posts = await getAllFilesFrontMatter('blog')
-  const initialDisplayPosts = posts.slice(0, POSTS_PER_PAGE)
-  const pagination = {
-    currentPage: 1,
-    totalPages: Math.ceil(posts.length / POSTS_PER_PAGE),
-  }
-
-  return { props: { initialDisplayPosts, posts, pagination } }
+  return { props: { posts: forLists(posts) } }
 }
 
-export default function Blog({ posts, initialDisplayPosts, pagination }) {
+export default function Blog({ posts }) {
   return (
     <>
-      <PageSEO title={`Blog - ${siteMetadata.author}`} description={siteMetadata.description} />
+      <PageSEO
+        title={`Writing | ${siteMetadata.title}`}
+        description="Essays and field notes by 0xSero on local AI, open source, faith and work."
+      />
       <ListLayout
         posts={posts}
-        initialDisplayPosts={initialDisplayPosts}
-        pagination={pagination}
-        title="All Posts"
+        title="Essays and field notes"
+        intro="Long-form writing on local AI, open source, faith and work. The essays were first published on X and are kept here in full, with every image and every post they cite."
+        feature
       />
     </>
   )

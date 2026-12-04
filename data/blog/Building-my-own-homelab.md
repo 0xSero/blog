@@ -1,6 +1,7 @@
 ---
 title: 'Building My Own Homelab: From AI Dependency to Local Superpower'
 date: '2026-01-15'
+category: 'Local AI'
 tags: ['AI', 'Hardware', 'Deep Learning', 'DIY', 'Open Source']
 draft: false
 summary: 'My journey from spending thousands monthly on AI subscriptions to building a custom 8x 3090 AI rig for local inference'

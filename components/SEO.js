@@ -20,7 +20,8 @@ const CommonSEO = ({ title, description, ogType, ogImage, twImage, canonicalUrl 
         <meta property="og:image" content={ogImage} key={ogImage} />
       )}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:site" content={siteMetadata.twitter} />
+      <meta name="twitter:site" content={`@${siteMetadata.handle}`} />
+      <meta name="twitter:creator" content={`@${siteMetadata.handle}`} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={twImage} />
@@ -32,9 +33,9 @@ const CommonSEO = ({ title, description, ogType, ogImage, twImage, canonicalUrl 
   )
 }
 
-export const PageSEO = ({ title, description }) => {
-  const ogImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
-  const twImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
+export const PageSEO = ({ title, description, image }) => {
+  const ogImageUrl = siteMetadata.siteUrl + (image || siteMetadata.socialBanner)
+  const twImageUrl = ogImageUrl
   return (
     <CommonSEO
       title={title}

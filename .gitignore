@@ -38,3 +38,5 @@ yarn-error.log*
 
 # opencode workspace data
 .opencode
+# x-import download cache
+scripts/x-import/.cache
