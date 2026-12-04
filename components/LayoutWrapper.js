@@ -42,7 +42,7 @@ const LayoutWrapper = ({ children }) => {
       >
         <div className="page flex h-20 items-center justify-between">
           <Link
-            href="/"
+            href="/home"
             aria-label={`${siteMetadata.headerTitle}, home`}
             className="group -ml-1 flex items-center gap-2.5 rounded-full px-1 py-1 text-ink"
           >

@@ -6,10 +6,8 @@ import quotes from '@/data/splashQuotes'
 import siteMetadata from '@/data/siteMetadata'
 import { ArrowRight, Sigil } from './icons'
 
-// Set once the visitor has entered, so the screen is shown once per browser session.
-// pages/_document.js reads the same key before the page paints.
-export const ENTERED_KEY = 'sybil_entered'
-
+// Where Enter leads: the rest of the site starts here.
+export const HOME = '/home'
 const LEAVE_MS = 900
 // When the frame rate stays under SLOW_FPS, the canvas is painted with fewer pixels.
 // 26 sits below the 30 a second that browsers cap animation at to save power.
@@ -22,7 +20,6 @@ const MIN_SCALE = 0.5 // canvas pixels per CSS pixel, at the least
 const settled = new Map()
 const number = (i) => String(i + 1).padStart(2, '0')
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
-const wantsReplay = () => window.location.search.indexOf('intro') > -1
 
 const readColors = () => {
   const style = getComputedStyle(document.documentElement)
@@ -31,56 +28,38 @@ const readColors = () => {
 }
 
 /**
- * The entry screen: a full-window simulation and a single way in.
+ * The entry screen, which is the whole of the page at /. A full-window simulation,
+ * a line from one of the posts and a single way in, to /home.
  *
- * It is part of the server-rendered home page, so nothing flashes before it. For
- * visitors who have already entered, a class set on <html> before first paint
- * hides it, and it unmounts as soon as the page is interactive.
+ * It shows on every visit to /. Without JavaScript, Enter is a plain link.
  */
 export default function Splash() {
   const router = useRouter()
-  const [phase, setPhase] = useState('gate') // gate -> leaving -> gone
+  const [leaving, setLeaving] = useState(false)
   const [index, setIndex] = useState(0)
   const [quote, setQuote] = useState(0) // which line from the posts is shown
   const [picked, setPicked] = useState(false) // a simulation has been chosen for this visit
   const [shown, setShown] = useState(-1) // index of the simulation that has drawn a frame
   const canvasRef = useRef(null)
   const enterRef = useRef(null)
-  const open = phase !== 'gone'
 
-  // Decide whether the screen applies to this visit.
+  // Choose a simulation (or the one named by ?sim=) and a line for this visit.
   useEffect(() => {
-    const root = document.documentElement
-    if (wantsReplay()) {
-      root.classList.remove('entered')
-      setPhase('gate')
-    } else if (root.classList.contains('entered')) {
-      setPhase('gone')
-      return
-    }
     const asked = new URLSearchParams(window.location.search).get('sim')
     const found = catalog.findIndex((s) => s.key === asked)
     setIndex(found >= 0 ? found : Math.floor(Math.random() * catalog.length))
     setQuote(Math.floor(Math.random() * quotes.length))
     setPicked(true)
-  }, [router.asPath])
+    router.prefetch(HOME)
+  }, [router])
 
-  // While it is up, the page behind it cannot be scrolled, clicked or tabbed into.
+  // The screen fills the window and does not scroll; the keyboard starts on Enter.
   useEffect(() => {
-    if (!open) return undefined
     const root = document.documentElement
-    const site = document.getElementById('site')
     root.classList.add('splash-open')
-    if (site) site.inert = true
     if (enterRef.current) enterRef.current.focus({ preventScroll: true })
-    return () => {
-      root.classList.remove('splash-open')
-      if (site) site.inert = false
-      // Hand the keyboard to the page that has just been revealed.
-      const main = document.getElementById('content')
-      if (main && root.classList.contains('entered')) main.focus({ preventScroll: true })
-    }
-  }, [open])
+    return () => root.classList.remove('splash-open')
+  }, [])
 
   // Run the chosen simulation.
   //
@@ -90,7 +69,7 @@ export default function Splash() {
   // createSimulation). If frames then turn out slow, the canvas keeps its simulation
   // and is painted with fewer pixels.
   useEffect(() => {
-    if (!open || !picked) return undefined
+    if (!picked) return undefined
     const canvas = canvasRef.current
     if (!canvas) return undefined
     const ctx = canvas.getContext('2d', { alpha: false })
@@ -192,31 +171,18 @@ export default function Splash() {
       window.removeEventListener('pointerdown', onPointer)
       window.removeEventListener('resize', onResize)
     }
-  }, [open, picked, index])
+  }, [picked, index])
 
   const enter = useCallback(
     (event) => {
+      // Let a modified click open /home in a new tab or window as usual.
+      if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.button > 0)) return
       if (event) event.preventDefault()
-      if (phase !== 'gate') return
-      const root = document.documentElement
-      try {
-        window.sessionStorage.setItem(ENTERED_KEY, '1')
-      } catch (error) {
-        // Storage can be blocked; the screen simply shows again next time.
-      }
-      root.classList.add('entering')
-      setPhase('leaving')
-      window.setTimeout(
-        () => {
-          root.classList.add('entered')
-          root.classList.remove('entering')
-          setPhase('gone')
-          if (wantsReplay()) router.replace('/', undefined, { shallow: true })
-        },
-        prefersReducedMotion() ? 0 : LEAVE_MS
-      )
+      if (leaving) return
+      setLeaving(true)
+      window.setTimeout(() => router.push(HOME), prefersReducedMotion() ? 0 : LEAVE_MS)
     },
-    [phase, router]
+    [leaving, router]
   )
 
   // Each new simulation comes with the next line.
@@ -229,18 +195,8 @@ export default function Splash() {
     [index]
   )
 
-  // Following a line to its post counts as coming in.
-  const leaveForPost = () => {
-    try {
-      window.sessionStorage.setItem(ENTERED_KEY, '1')
-    } catch (error) {
-      // Storage can be blocked; the screen simply shows again next time.
-    }
-    document.documentElement.classList.add('entered')
-  }
-
   useEffect(() => {
-    if (phase !== 'gate') return undefined
+    if (leaving) return undefined
     const onKey = (event) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return
       if (event.key === 'Enter' && !event.target.closest('a, button')) enter(event)
@@ -249,16 +205,13 @@ export default function Splash() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [phase, enter, choose, index])
+  }, [leaving, enter, choose, index])
 
-  if (!open) return null
   const line = quotes[quote]
 
   return (
-    <div
-      className={`splash ${phase === 'leaving' ? 'splash--leaving' : ''}`}
-      role="dialog"
-      aria-modal="true"
+    <main
+      className={`splash ${leaving ? 'splash--leaving' : ''}`}
       aria-label={`Welcome to ${siteMetadata.title}`}
     >
       <canvas
@@ -273,7 +226,7 @@ export default function Splash() {
         <Sigil size={40} className="splash__sigil text-accent" />
         <p className="splash__title">{siteMetadata.title}</p>
         <p className="eyebrow mt-5">Local AI research and open source</p>
-        <a href="#content" ref={enterRef} onClick={enter} className="splash__enter">
+        <a href={HOME} ref={enterRef} onClick={enter} className="splash__enter">
           Enter <ArrowRight size={16} />
         </a>
       </div>
@@ -288,9 +241,7 @@ export default function Splash() {
               <span className="text-accent" aria-hidden="true">
                 —{' '}
               </span>
-              <Link href={`/blog/${line.slug}`} onClick={leaveForPost}>
-                {line.title}
-              </Link>
+              <Link href={`/blog/${line.slug}`}>{line.title}</Link>
             </figcaption>
           </figure>
         </div>
@@ -309,6 +260,6 @@ export default function Splash() {
           ))}
         </div>
       </div>
-    </div>
+    </main>
   )
 }

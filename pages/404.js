@@ -19,8 +19,8 @@ export default function FourZeroFour() {
           where they belong.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link href="/" className="btn-primary">
-            Back to the start <ArrowRight size={15} />
+          <Link href="/home" className="btn-primary">
+            Go to the home page <ArrowRight size={15} />
           </Link>
           <Link href="/blog" className="btn-ghost">
             Read the writing

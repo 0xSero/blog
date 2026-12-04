@@ -45,7 +45,7 @@ export default function Footer() {
       <div className="page pb-12 pt-20 sm:pt-28">
         <div className="grid gap-16 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <Link href="/" className="inline-flex items-center gap-3 text-ink">
+            <Link href="/home" className="inline-flex items-center gap-3 text-ink">
               <Sigil size={26} className="text-accent" />
               <span className="font-serif text-2xl leading-none">{siteMetadata.title}</span>
             </Link>
@@ -69,8 +69,8 @@ export default function Footer() {
             </Link>
             .
           </p>
-          <Link href="/?intro=1" className="text-ink-soft transition-colors hover:text-ink">
-            Replay the intro
+          <Link href="/" className="text-ink-soft transition-colors hover:text-ink">
+            Back to the entry screen
           </Link>
         </div>
       </div>

@@ -15,11 +15,6 @@ const splashQuotes = [
     title: 'Open Source must win',
   },
   {
-    text: "I can't trust what I don't own.",
-    slug: 'its-now-or-never',
-    title: "It's NOW or NEVER",
-  },
-  {
     text: 'If you want to compete at elite levels you must own your own intelligence, otherwise you are compromised.',
     slug: 'its-now-or-never',
     title: "It's NOW or NEVER",

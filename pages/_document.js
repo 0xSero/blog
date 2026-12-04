@@ -1,13 +1,5 @@
 import Document, { Html, Head, Main, NextScript } from 'next/document'
 
-// Runs before first paint. Anyone arriving on an inner page is already in; on the
-// home page, the entry screen shows once per browser session (or again with ?intro).
-// Kept free of backslashes: the build mangles escapes inside this string.
-const entryScript = `(function(){var d=document.documentElement,k='sybil_entered',home=location.pathname==='/',inside=!home;try{var s=sessionStorage;if(home&&location.search.indexOf('intro')>-1)s.removeItem(k);else if(!home)s.setItem(k,'1');inside=!!s.getItem(k)}catch(e){}if(inside||!home)d.classList.add('entered')})()`
-// Without scripts there is no way through the entry screen, so it is not shown.
-const noScriptStyle =
-  '<style>.splash{display:none!important}.stagger>*{animation-play-state:running!important}</style>'
-
 class MyDocument extends Document {
   render() {
     return (
@@ -31,8 +23,6 @@ class MyDocument extends Document {
           <link rel="mask-icon" href="/static/favicons/safari-pinned-tab.svg" color="#eb4034" />
           <meta name="msapplication-TileColor" content="#0f0e0c" />
           <meta name="theme-color" content="#0f0e0c" />
-          <script dangerouslySetInnerHTML={{ __html: entryScript }} />
-          <noscript dangerouslySetInnerHTML={{ __html: noScriptStyle }} />
           <link
             rel="alternate"
             type="application/rss+xml"

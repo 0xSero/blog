@@ -77,8 +77,6 @@ module.exports = withBundleAnalyzer({
   },
   async redirects() {
     return [
-      // The old splash page sent visitors on to /home; the site now starts at /.
-      { source: '/home', destination: '/', permanent: true },
       { source: '/projects', destination: '/work', permanent: true },
       { source: '/case-studies', destination: '/work#case-studies', permanent: true },
       { source: '/blog/page/:page', destination: '/blog', permanent: true },

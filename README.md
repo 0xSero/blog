@@ -46,10 +46,11 @@ is proprietary and is not bundled; the stack names it first and falls back to In
 
 ## The entry screen
 
-The home page opens on a full-window simulation with a single Enter button
-(`components/Splash.js`). It shows once per browser session, only to visitors whose
-first page is the home page; `/?intro` shows it again, and `/?sim=life` picks a
-simulation. Visitors without JavaScript, and anyone arriving on an inner page, never see it.
+The page at `/` is the entry screen and nothing else: a full-window simulation with a
+single Enter button (`components/Splash.js`, used by `pages/index.js`). It shows on
+every visit to `/`. Enter leads to `/home`, where the site starts; the header logo
+and every other "home" link point there too. `/?sim=life` picks a simulation.
+Without JavaScript, Enter is a plain link to `/home`.
 
 Under the simulation is a one-sentence line from one of the posts, linked to it.
 A visit starts on a random line and each new simulation brings the next one. The

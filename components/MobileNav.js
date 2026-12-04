@@ -93,7 +93,7 @@ const MobileNav = () => {
             </div>
             <nav className="page flex-1 pb-10 pt-6" aria-label="Mobile">
               <ul className="stagger">
-                {[{ href: '/', title: 'Home' }, ...headerNavLinks].map((link, i) => (
+                {[{ href: '/home', title: 'Home' }, ...headerNavLinks].map((link, i) => (
                   <li key={link.href} className="border-b border-ink/10">
                     <Link
                       href={link.href}
