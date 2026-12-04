@@ -9,6 +9,15 @@ import { ArrowRight, Sigil } from './icons'
 export const ENTERED_KEY = 'sybil_entered'
 
 const LEAVE_MS = 900
+// When the frame rate stays under SLOW_FPS, the canvas is painted with fewer pixels.
+// 26 sits below the 30 a second that browsers cap animation at to save power.
+const SLOW_FPS = 26
+const WATCH_MS = 1500 // how long frames are counted before judging
+const SETTLE_MS = 1000 // the page is still loading for the first moments
+const STALL_MS = 500 // a gap this long is a hidden tab or a busy page, not a slow frame
+const MIN_SCALE = 0.5 // canvas pixels per CSS pixel, at the least
+// The scale each simulation settled at, so choosing it again starts from there.
+const settled = new Map()
 const number = (i) => String(i + 1).padStart(2, '0')
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 const wantsReplay = () => window.location.search.indexOf('intro') > -1
@@ -70,43 +79,67 @@ export default function Splash() {
   }, [open])
 
   // Run the chosen simulation.
+  //
+  // Once it is on screen it is never built again unless the window changes size:
+  // building starts the pattern over, which a visitor sees as the screen restarting.
+  // The detail a device can manage is settled before the first frame is shown (see
+  // createSimulation). If frames then turn out slow, the canvas keeps its simulation
+  // and is painted with fewer pixels.
   useEffect(() => {
     if (!open || !picked) return undefined
     const canvas = canvasRef.current
     if (!canvas) return undefined
     const ctx = canvas.getContext('2d', { alpha: false })
     const reduced = prefersReducedMotion()
+    const key = catalog[index].key
     let alive = true
     let frame = 0
     let sim = null
     let last = 0
     let pointer = null
     let resizeTimer = 0
-    let builtWidth = 0
-    let builtHeight = 0
-    let economy = false // set when the device cannot keep up at full detail
-    let measured = 0
-    let elapsed = 0
+    let width = 0
+    let height = 0
+    let scale = 1 // canvas pixels per CSS pixel
+    let background = ''
+    let watchFrom = 0 // when the current count of frames began
+    let counted = 0
+
+    const size = () => {
+      canvas.width = Math.round(width * scale)
+      canvas.height = Math.round(height * scale)
+      ctx.setTransform(scale, 0, 0, scale, 0, 0)
+      // A resized canvas is blank, and not every simulation repaints all of it each frame.
+      ctx.fillStyle = background
+      ctx.fillRect(0, 0, width, height)
+    }
 
     const tick = (now) => {
       if (!alive || !sim) return
-      const dt = Math.min(64, now - last)
+      const gap = now - last
       last = now
-      // Time the first second. If frames are slow, start again at lower detail.
-      if (!economy && measured < 60) {
-        measured += 1
-        if (measured > 12) elapsed += dt
-        if (measured === 60 && elapsed / 48 > 26) {
-          economy = true
-          build()
-          return
+      // Count the frames in each stretch of WATCH_MS. Too few, and the canvas drops
+      // to half its resolution, which is what costs time on a device that draws slowly.
+      if (gap > STALL_MS) {
+        watchFrom = now
+        counted = 0
+      } else if (scale > MIN_SCALE && now >= watchFrom) {
+        counted += 1
+        if (now - watchFrom >= WATCH_MS) {
+          if (counted < (SLOW_FPS * WATCH_MS) / 1000) {
+            scale = Math.max(MIN_SCALE, scale / 2)
+            settled.set(key, scale)
+            size()
+          }
+          watchFrom = now
+          counted = 0
         }
       }
       if (pointer) {
         sim.poke(pointer.x, pointer.y)
         pointer = null
       }
-      sim.frame(dt)
+      sim.frame(Math.min(64, gap))
       sim.draw(ctx)
       frame = requestAnimationFrame(tick)
     }
@@ -115,27 +148,19 @@ export default function Splash() {
       const { createSimulation } = await import('@/lib/emergence')
       if (!alive) return
       cancelAnimationFrame(frame)
-      const width = window.innerWidth
-      const height = window.innerHeight
-      const dpr = Math.min(window.devicePixelRatio || 1, 2)
-      builtWidth = width
-      builtHeight = height
-      measured = 0
-      elapsed = 0
-      canvas.width = Math.round(width * dpr)
-      canvas.height = Math.round(height * dpr)
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      sim = createSimulation(catalog[index].key, {
-        width,
-        height,
-        colors: readColors(),
-        lowPower: economy || width < 700 || (navigator.hardwareConcurrency || 8) <= 4,
-        reduced,
-      })
+      const colors = readColors()
+      width = window.innerWidth
+      height = window.innerHeight
+      background = `rgb(${colors.bg.join(',')})`
+      scale = Math.min(window.devicePixelRatio || 1, 2, settled.get(key) || 2)
+      size()
+      sim = createSimulation(key, { width, height, colors, lowPower: width < 700, reduced }, ctx)
       sim.draw(ctx)
       setShown(index)
       if (reduced) return
       last = performance.now()
+      watchFrom = last + SETTLE_MS
+      counted = 0
       frame = requestAnimationFrame(tick)
     }
 
@@ -144,8 +169,8 @@ export default function Splash() {
     }
     const onResize = () => {
       // Phone browsers resize the window as their toolbars slide; ignore those.
-      const dw = Math.abs(window.innerWidth - builtWidth)
-      const dh = Math.abs(window.innerHeight - builtHeight)
+      const dw = Math.abs(window.innerWidth - width)
+      const dh = Math.abs(window.innerHeight - height)
       if (dw < 2 && dh < 140) return
       clearTimeout(resizeTimer)
       resizeTimer = setTimeout(build, 200)
