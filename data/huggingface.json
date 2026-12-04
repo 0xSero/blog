@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-04T12:02:45.770Z",
+  "updated": "2026-12-04T23:03:17.242Z",
   "author": "0xSero",
   "url": "https://huggingface.co/0xSero",
   "modelCount": 113,
-  "totalLikes": 1049,
-  "monthlyDownloads": 97008,
+  "totalLikes": 1050,
+  "monthlyDownloads": 97082,
   "top": [
     {
       "id": "0xSero/Gemma-4-21B",
       "name": "Gemma-4-21B",
       "likes": 101,
-      "downloads": 137,
+      "downloads": 127,
       "task": "text-generation"
     },
     {
       "id": "0xSero/GLM-4.7-185B-W4A16",
       "name": "GLM-4.7-185B-W4A16",
       "likes": 69,
-      "downloads": 120,
+      "downloads": 126,
       "task": "text-generation"
     },
     {
@@ -45,7 +45,7 @@
       "id": "0xSero/Qwen3.6-28B",
       "name": "Qwen3.6-28B",
       "likes": 36,
-      "downloads": 413,
+      "downloads": 432,
       "task": "text-generation"
     },
     {

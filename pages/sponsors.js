@@ -1,5 +1,6 @@
 import Link from '@/components/Link'
 import { PageSEO } from '@/components/SEO'
+import SupporterLogo from '@/components/SupporterLogo'
 import { ArrowRight, ArrowUpRight } from '@/components/icons'
 import siteMetadata from '@/data/siteMetadata'
 import supporters from '@/data/supporters'
@@ -42,7 +43,7 @@ export default function Sponsors() {
                 className="text-ink-faint transition-colors group-hover:text-accent"
               />
             </h2>
-            <p className="lede mt-4 max-w-2xl">{s.description}.</p>
+            {s.description && <p className="lede mt-4 max-w-2xl">{s.description}.</p>}
           </a>
         ))}
 
@@ -55,16 +56,21 @@ export default function Sponsors() {
                 rel="noopener noreferrer"
                 className="group block py-7"
               >
-                <h2 className="title-3 flex items-center gap-2 transition-colors group-hover:text-accent">
+                <span className="flex h-12 items-center text-ink transition-colors group-hover:text-accent">
+                  <SupporterLogo supporter={s} size={44} />
+                </span>
+                <h2 className="title-3 mt-4 flex items-center gap-2 transition-colors group-hover:text-accent">
                   {s.name}
                   <ArrowUpRight
                     size={15}
                     className="text-ink-faint transition-colors group-hover:text-accent"
                   />
                 </h2>
-                <p className="mt-2 text-[0.9375rem] leading-relaxed text-ink-soft">
-                  {s.description}
-                </p>
+                {s.description && (
+                  <p className="mt-2 text-[0.9375rem] leading-relaxed text-ink-soft">
+                    {s.description}
+                  </p>
+                )}
               </a>
             </li>
           ))}

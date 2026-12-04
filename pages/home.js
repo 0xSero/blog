@@ -1,12 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from '@/components/Link'
+import SupporterLogo from '@/components/SupporterLogo'
 import { PageSEO } from '@/components/SEO'
 import SectionHeading from '@/components/SectionHeading'
 import { FeaturePost, PostCard } from '@/components/PostCard'
 import VideoCard from '@/components/VideoCard'
 import { VideoPlayer } from '@/components/embeds/YouTube'
 import NewsletterForm from '@/components/NewsletterForm'
-import { ArrowRight, ArrowUpRight, Star } from '@/components/icons'
+import { ArrowRight, ArrowUpRight, Heart, Star } from '@/components/icons'
 import siteMetadata from '@/data/siteMetadata'
 import supporters from '@/data/supporters'
 import { projects } from '@/data/work'
@@ -49,6 +50,7 @@ export async function getStaticProps() {
       latestPoster: videos[0] ? await bestThumbnail(videos[0].id) : null,
       videoCount: videos.length,
       projects: featuredProjects,
+      models: { count: huggingface.modelCount, top: huggingface.top.slice(0, 6) },
       stats: {
         xFollowers: siteMetadata.stats.xFollowers,
         subscribers: channel.subscribers,
@@ -109,6 +111,7 @@ export default function Home({
   latestPoster,
   videoCount,
   projects,
+  models,
   stats,
 }) {
   const [latestVideo, ...moreVideos] = videos
@@ -165,66 +168,10 @@ export default function Home({
         </div>
       </section>
 
-      {/* --------------------------------------------------------- writing */}
-      <section className="page" aria-labelledby="home-writing">
+      {/* ------------------------------------------------------------ work */}
+      <section className="page" aria-labelledby="home-work">
         <SectionHeading
           index="01"
-          label="Writing"
-          title={<span id="home-writing">Essays and field notes</span>}
-          href="/blog"
-          linkLabel={`All ${postCount} pieces`}
-        />
-
-        <div className="mt-16">
-          <FeaturePost post={lead} eager />
-        </div>
-
-        <div className="mt-24 grid gap-x-12 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((post) => (
-            <PostCard key={post.slug} post={post} />
-          ))}
-        </div>
-      </section>
-
-      {/* ---------------------------------------------------------- videos */}
-      {latestVideo && (
-        <section className="page mt-section" aria-labelledby="home-videos">
-          <SectionHeading
-            index="02"
-            label="Videos"
-            title={<span id="home-videos">Latest from the channel</span>}
-            href="/videos"
-            linkLabel={`All ${videoCount} videos`}
-          />
-
-          <div className="mt-16">
-            <VideoPlayer id={latestVideo.id} title={latestVideo.title} poster={latestPoster} />
-            <p className="eyebrow mt-8">
-              <span className="text-accent">Newest</span>
-              {latestVideo.published && (
-                <>
-                  <span aria-hidden="true"> / </span>
-                  <time dateTime={isoDay(latestVideo.published)}>
-                    {formatDate(latestVideo.published, 'short')}
-                  </time>
-                </>
-              )}
-            </p>
-            <h3 className="title-2 mt-3 max-w-3xl">{latestVideo.title}</h3>
-          </div>
-
-          <div className="mt-24 grid gap-x-12 gap-y-16 sm:grid-cols-3">
-            {moreVideos.map((video) => (
-              <VideoCard key={video.id} video={video} />
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* ------------------------------------------------------------ work */}
-      <section className="page mt-section" aria-labelledby="home-work">
-        <SectionHeading
-          index="03"
           label="Open source"
           title={<span id="home-work">Tools for running AI yourself</span>}
           href="/work"
@@ -268,26 +215,119 @@ export default function Home({
         </ul>
       </section>
 
+      {/* --------------------------------------------------------- writing */}
+      <section className="page mt-section" aria-labelledby="home-writing">
+        <SectionHeading
+          index="02"
+          label="Writing"
+          title={<span id="home-writing">Essays and field notes</span>}
+          href="/blog"
+          linkLabel={`All ${postCount} pieces`}
+        />
+
+        <div className="mt-16">
+          <FeaturePost post={lead} eager />
+        </div>
+
+        <div className="mt-24 grid gap-x-12 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
+          {posts.map((post) => (
+            <PostCard key={post.slug} post={post} />
+          ))}
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------- videos */}
+      {latestVideo && (
+        <section className="page mt-section" aria-labelledby="home-videos">
+          <SectionHeading
+            index="03"
+            label="Videos"
+            title={<span id="home-videos">Latest from the channel</span>}
+            href="/videos"
+            linkLabel={`All ${videoCount} videos`}
+          />
+
+          <div className="mt-16">
+            <VideoPlayer id={latestVideo.id} title={latestVideo.title} poster={latestPoster} />
+            <p className="eyebrow mt-8">
+              <span className="text-accent">Newest</span>
+              {latestVideo.published && (
+                <>
+                  <span aria-hidden="true"> / </span>
+                  <time dateTime={isoDay(latestVideo.published)}>
+                    {formatDate(latestVideo.published, 'short')}
+                  </time>
+                </>
+              )}
+            </p>
+            <h3 className="title-2 mt-3 max-w-3xl">{latestVideo.title}</h3>
+          </div>
+
+          <div className="mt-24 grid gap-x-12 gap-y-16 sm:grid-cols-3">
+            {moreVideos.map((video) => (
+              <VideoCard key={video.id} video={video} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ---------------------------------------------------------- models */}
+      <section className="page mt-section" aria-labelledby="home-models">
+        <SectionHeading
+          index="04"
+          label="Hugging Face"
+          title={<span id="home-models">Open models you can run</span>}
+          href={siteMetadata.huggingface}
+          linkLabel={`All ${models.count} models`}
+        />
+
+        <ul className="mt-10 grid lg:grid-cols-2 lg:gap-x-20">
+          {models.top.map((model) => (
+            <li key={model.id} className="border-b border-ink/10">
+              <a
+                href={`https://huggingface.co/${model.id}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex h-full items-baseline gap-6 py-8"
+              >
+                <h3 className="title-3 flex min-w-0 flex-1 items-center gap-2 transition-colors group-hover:text-accent">
+                  <span className="truncate">{model.name}</span>
+                  <ArrowUpRight
+                    size={15}
+                    className="shrink-0 text-ink-faint transition-colors group-hover:text-accent"
+                  />
+                </h3>
+                <p className="tabular flex shrink-0 items-center gap-1.5 font-mono text-sm text-ink-soft">
+                  <Heart className="text-accent" />
+                  {formatNumber(model.likes)}
+                  <span className="sr-only">likes on Hugging Face</span>
+                </p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       {/* ------------------------------------------------------ supporters */}
       <section className="page mt-section text-center" aria-labelledby="home-supporters">
         <p className="eyebrow">
-          <span className="tabular text-accent">04</span>
+          <span className="tabular text-accent">05</span>
           <span className="ml-3">Supporters</span>
         </p>
         <h2 id="home-supporters" className="title-2 mx-auto mt-4 max-w-xl">
-          This work is free because these people back it.
+          This work is free because these people backed it.
         </h2>
-        <ul className="mx-auto mt-14 flex max-w-3xl flex-wrap justify-center gap-x-12 gap-y-6">
+        <ul className="mx-auto mt-14 flex max-w-4xl flex-wrap items-center justify-center gap-x-12 gap-y-10 sm:gap-x-16">
           {supporters.map((s) => (
             <li key={s.name}>
               <a
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                title={s.description}
-                className="font-serif text-2xl text-ink-soft transition-colors hover:text-accent"
+                title={s.description ? `${s.name}: ${s.description}` : s.name}
+                className="flex items-center text-ink transition-colors hover:text-accent"
               >
-                {s.name}
+                <SupporterLogo supporter={s} />
               </a>
             </li>
           ))}
@@ -301,7 +341,7 @@ export default function Home({
       <section className="page mt-section" aria-labelledby="home-newsletter">
         <div className="mx-auto max-w-xl text-center">
           <p className="eyebrow">
-            <span className="tabular text-accent">05</span>
+            <span className="tabular text-accent">06</span>
             <span className="ml-3">Stay close</span>
           </p>
           <h2 id="home-newsletter" className="title-1 mt-5">

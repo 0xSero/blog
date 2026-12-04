@@ -455,3 +455,20 @@ html.splash-open body {
     transform: rotate(360deg);
   }
 }
+
+/* ------------------------------------------------------------- art viewer */
+/* The large view on /art: a full-screen native dialog. */
+.art-viewer {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgb(8 8 8 / 0.96);
+  color: #fff;
+}
+.art-viewer::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
