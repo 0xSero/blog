@@ -160,6 +160,20 @@ Pushing to `master` deploys to Vercel. The content security policy, redirects
 and cache headers are in `next.config.js`; add a domain there before embedding
 anything from a new third party.
 
+www.sybilsolutions.ai reaches that deployment through a small Cloudflare Worker
+(`infra/cloudflare-proxy/worker.js`), because the domain is attached to a different
+Vercel project from the one that builds this repo. In Cloudflare, the `www` DNS record
+is proxied and the route `www.sybilsolutions.ai/*` points at the Worker
+`sybil-site-proxy`. The Worker passes every request through unchanged, so nothing
+else is needed after a push.
+
+- To change the Worker, edit the file and run `node infra/cloudflare-proxy/deploy.mjs`
+  (the credentials it needs are listed at the top of that script).
+- While it is in front, the Cloudflare zone's settings apply to the site, including
+  its rules for AI crawlers and the block it adds to the top of `robots.txt`.
+- To retire it, attach the domain to the Vercel project that builds this repo, set
+  the `www` record back to "DNS only" and delete the route.
+
 ## Credits
 
 Started from [tailwind-nextjs-starter-blog](https://github.com/timlrx/tailwind-nextjs-starter-blog)
