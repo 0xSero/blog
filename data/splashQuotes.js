@@ -79,6 +79,111 @@ const splashQuotes = [
     slug: 'an-audience-of-one',
     title: 'An Audience of One',
   },
+  {
+    text: 'The labs that own this technology will soon control the world.',
+    slug: 'open-source-must-win',
+    title: 'Open Source must win',
+  },
+  {
+    text: "I don't want a world for my children that has no free will, no choice.",
+    slug: 'open-source-must-win',
+    title: 'Open Source must win',
+  },
+  {
+    text: "It's about people and power.",
+    slug: 'open-source-must-win',
+    title: 'Open Source must win',
+  },
+  {
+    text: 'Intelligence is not an infinite resource, you are competing against a pool of people who get it.',
+    slug: 'its-now-or-never',
+    title: "It's NOW or NEVER",
+  },
+  {
+    text: 'Your business is not yours, your secrets are not yours, your work is not yours.',
+    slug: 'its-now-or-never',
+    title: "It's NOW or NEVER",
+  },
+  {
+    text: 'Hardware is the substrate for AGI, without it there will be no scalable intelligence.',
+    slug: 'its-now-or-never',
+    title: "It's NOW or NEVER",
+  },
+  {
+    text: 'Intelligence is a form of power, it can animate space, it will allow us to create so much our brains cannot begin to imagine.',
+    slug: 'on-addiction-and-ai',
+    title: 'On addiction and AI',
+  },
+  {
+    text: 'We are all addicted to our tools, and we should stop judging each-other.',
+    slug: 'on-addiction-and-ai',
+    title: 'On addiction and AI',
+  },
+  {
+    text: 'Evil is a deprivation of love.',
+    slug: 'pace-or-peace',
+    title: 'Pace or Peace?',
+  },
+  {
+    text: 'I refuse to believe that the realization of my ideals requires your suffering, humiliation, or destruction.',
+    slug: 'pace-or-peace',
+    title: 'Pace or Peace?',
+  },
+  {
+    text: 'Hell is a lonely place, after all.',
+    slug: 'on-hell-and-evil',
+    title: 'On Hell and Evil',
+  },
+  {
+    text: 'There is only one pursuit worth existing for, to love and be loved.',
+    slug: 'friend-of-mine',
+    title: 'Friend of mine',
+  },
+  {
+    text: 'Righteousness has always been a pursuit that brings great pain, to be righteous is to suffer.',
+    slug: 'friend-of-mine',
+    title: 'Friend of mine',
+  },
+  {
+    text: "It doesn't matter how good of a father you are, you can be better.",
+    slug: 'love',
+    title: 'Love',
+  },
+  {
+    text: 'I will have faith and not be afraid.',
+    slug: 'fear-and-faith',
+    title: 'Fear & Faith',
+  },
+  {
+    text: 'Boredom gives rise to thought, which makes way for you to meet yourself.',
+    slug: 'free-yourself-one-step-at-a-time',
+    title: 'Free yourself one step at a time',
+  },
+  {
+    text: 'It is only by loving that you will be free.',
+    slug: 'free-yourself-one-step-at-a-time',
+    title: 'Free yourself one step at a time',
+  },
+  {
+    text: "Context is food for the Philosopher's stone.",
+    slug: 'an-audience-of-one',
+    title: 'An Audience of One',
+  },
+  {
+    text: 'Governments are a big threat to sovereignty over intelligence.',
+    slug: 'is-open-source-winning-yet',
+    title: 'Is Open Source winning yet?',
+  },
+  {
+    text: 'A Sisyphean push to keep local as close to the frontier as possible, help us push the boulder.',
+    slug: 'next-million-users',
+    title: 'Next Million Users',
+  },
+  {
+    text: 'One incredible script can confuse thousands of bots for days.',
+    slug: 'exploring-the-dark-forest',
+    title: 'Exploring the dark forest',
+  },
 ]
 
 export default splashQuotes

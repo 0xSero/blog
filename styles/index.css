@@ -8,7 +8,7 @@
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;
-    scroll-padding-top: 6.5rem;
+    scroll-padding-top: 5.5rem;
   }
 
   body {
@@ -291,6 +291,26 @@ html.splash-open body {
 .splash__canvas.is-on {
   opacity: 0.85;
 }
+/* The pattern stays out of the middle, where the name sits, and off the floor, where
+   the line from the posts sits, so it frames the screen instead of covering it. */
+.splash__canvas {
+  -webkit-mask-image: radial-gradient(
+      ellipse min(44rem, 92vw) min(26rem, 46vh) at 50% 46%,
+      rgb(0 0 0 / 0.06) 0%,
+      rgb(0 0 0 / 0.45) 55%,
+      #000 100%
+    ),
+    linear-gradient(to top, transparent 0%, #000 42%);
+  mask-image: radial-gradient(
+      ellipse min(44rem, 92vw) min(26rem, 46vh) at 50% 46%,
+      rgb(0 0 0 / 0.06) 0%,
+      rgb(0 0 0 / 0.45) 55%,
+      #000 100%
+    ),
+    linear-gradient(to top, transparent 0%, #000 42%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
 .splash--leaving .splash__canvas {
   transform: scale(1.07);
 }
@@ -308,9 +328,9 @@ html.splash-open body {
     ),
     linear-gradient(
       to top,
-      rgb(var(--bg) / 0.97) 0%,
-      rgb(var(--bg) / 0.9) 12%,
-      rgb(var(--bg) / 0) 36%
+      rgb(var(--bg) / 0.98) 0%,
+      rgb(var(--bg) / 0.92) 18%,
+      rgb(var(--bg) / 0) 44%
     );
 }
 
@@ -370,7 +390,7 @@ html.splash-open body {
 }
 /* A line from one of the posts, linked to it. */
 .splash__said {
-  max-width: 34rem;
+  max-width: 38rem;
   text-align: center;
 }
 .splash__quote {
@@ -380,11 +400,14 @@ html.splash-open body {
 }
 .splash__quote p {
   font-family: theme('fontFamily.serif');
-  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
-  font-style: italic;
-  line-height: 1.4;
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
   color: rgb(var(--ink));
   text-wrap: balance;
+}
+.splash__quote figcaption {
+  color: rgb(var(--ink-soft));
 }
 .splash__quote figcaption a {
   transition: color 0.2s ease;
@@ -406,7 +429,10 @@ html.splash-open body {
 }
 .splash__picker {
   display: flex;
-  gap: 0.125rem;
+  max-width: 15rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.125rem;
 }
 .splash__picker button {
   position: relative;
@@ -438,7 +464,11 @@ html.splash-open body {
   left: calc(50% - 0.6rem);
   width: 1.2rem;
 }
-@media (min-width: 768px) {
+@media (min-width: 1100px) {
+  .splash__picker {
+    max-width: none;
+    flex-wrap: nowrap;
+  }
   .splash__foot {
     flex-direction: row;
     align-items: flex-end;

@@ -16,6 +16,7 @@ const plain = (s) =>
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')
     .replace(/\s+/g, ' ')
+    .replace(/ ([.,;:!?])/g, '$1')
 
 let failed = 0
 for (const { text, slug } of splashQuotes) {
