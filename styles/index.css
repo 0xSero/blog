@@ -291,26 +291,6 @@ html.splash-open body {
 .splash__canvas.is-on {
   opacity: 0.85;
 }
-/* The pattern stays out of the middle, where the name sits, and off the floor, where
-   the line from the posts sits, so it frames the screen instead of covering it. */
-.splash__canvas {
-  -webkit-mask-image: radial-gradient(
-      ellipse min(44rem, 92vw) min(26rem, 46vh) at 50% 46%,
-      rgb(0 0 0 / 0.06) 0%,
-      rgb(0 0 0 / 0.45) 55%,
-      #000 100%
-    ),
-    linear-gradient(to top, transparent 0%, #000 42%);
-  mask-image: radial-gradient(
-      ellipse min(44rem, 92vw) min(26rem, 46vh) at 50% 46%,
-      rgb(0 0 0 / 0.06) 0%,
-      rgb(0 0 0 / 0.45) 55%,
-      #000 100%
-    ),
-    linear-gradient(to top, transparent 0%, #000 42%);
-  -webkit-mask-composite: source-in;
-  mask-composite: intersect;
-}
 .splash--leaving .splash__canvas {
   transform: scale(1.07);
 }
@@ -328,9 +308,9 @@ html.splash-open body {
     ),
     linear-gradient(
       to top,
-      rgb(var(--bg) / 0.98) 0%,
-      rgb(var(--bg) / 0.92) 18%,
-      rgb(var(--bg) / 0) 44%
+      rgb(var(--bg) / 0.97) 0%,
+      rgb(var(--bg) / 0.9) 12%,
+      rgb(var(--bg) / 0) 36%
     );
 }
 
@@ -356,22 +336,20 @@ html.splash-open body {
   letter-spacing: -0.03em;
 }
 .splash__enter {
-  margin-top: 3rem;
+  margin-top: 2.5rem;
   display: inline-flex;
-  min-height: 3.5rem;
+  min-height: 2.5rem;
   align-items: center;
-  gap: 0.75rem;
   border-radius: 999px;
   background: rgb(var(--ink));
-  padding: 0 2.5rem;
+  padding: 0 1.5rem;
   color: rgb(var(--bg));
-  font-size: 1rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
-  transition: background-color 0.2s, gap 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s;
 }
 .splash__enter:hover {
-  gap: 1.1rem;
   background: rgb(var(--accent-strong));
 }
 
@@ -390,7 +368,7 @@ html.splash-open body {
 }
 /* A line from one of the posts, linked to it. */
 .splash__said {
-  max-width: 38rem;
+  max-width: 34rem;
   text-align: center;
 }
 .splash__quote {
@@ -400,8 +378,8 @@ html.splash-open body {
 }
 .splash__quote p {
   font-family: theme('fontFamily.serif');
-  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
-  line-height: 1.3;
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+  line-height: 1.35;
   letter-spacing: -0.01em;
   color: rgb(var(--ink));
   text-wrap: balance;
@@ -429,17 +407,13 @@ html.splash-open body {
 }
 .splash__picker {
   display: flex;
-  max-width: 15rem;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0 0.125rem;
 }
 .splash__picker button {
   position: relative;
-  min-width: 2.75rem;
-  padding: 0.75rem 0.5rem;
+  min-width: 2rem;
+  padding: 0.75rem 0.25rem;
   font-family: theme('fontFamily.mono');
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   letter-spacing: 0.08em;
   color: rgb(var(--ink-faint));
   transition: color 0.2s;
@@ -461,14 +435,10 @@ html.splash-open body {
   color: rgb(var(--accent));
 }
 .splash__picker button[aria-pressed='true']::after {
-  left: calc(50% - 0.6rem);
-  width: 1.2rem;
+  left: calc(50% - 0.45rem);
+  width: 0.9rem;
 }
-@media (min-width: 1100px) {
-  .splash__picker {
-    max-width: none;
-    flex-wrap: nowrap;
-  }
+@media (min-width: 900px) {
   .splash__foot {
     flex-direction: row;
     align-items: flex-end;

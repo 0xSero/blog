@@ -4,7 +4,7 @@ import Link from 'next/link'
 import catalog from '@/lib/emergence/catalog'
 import quotes from '@/data/splashQuotes'
 import siteMetadata from '@/data/siteMetadata'
-import { ArrowRight, Sigil } from './icons'
+import { Sigil } from './icons'
 
 // Where Enter leads: the rest of the site starts here.
 export const HOME = '/home'
@@ -227,7 +227,7 @@ export default function Splash() {
         <p className="splash__title">{siteMetadata.title}</p>
         <p className="eyebrow mt-5">Local AI research and open source</p>
         <a href={HOME} ref={enterRef} onClick={enter} className="splash__enter">
-          Enter <ArrowRight size={16} />
+          Enter
         </a>
       </div>
 

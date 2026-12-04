@@ -59,11 +59,7 @@ lines are in `data/splashQuotes.js`; copy them word for word, then run
 
 The simulations live in `lib/emergence/`, one file each: slime mould, Game of Life,
 flocking, reaction and diffusion, Rule 110, spiral waves, crystal growth, fireflies,
-particle life and Langton's ants. They frame the screen rather than fill it: the
-canvas is masked off the middle and the floor (`.splash__canvas` in
-`styles/index.css`), and patterns that would cover everything are drawn in a faint
-grey with red only at their newest or strongest points (`quietRamp` in
-`lib/emergence/field.js`). To add one, write
+particle life and Langton's ants, all drawn in the accent red. To add one, write
 a module that returns `{ warm, frame(dt), draw(ctx), poke(x, y) }`, register it in
 `lib/emergence/index.js` and give it a name in `catalog.js`.
 
