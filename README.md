@@ -51,10 +51,15 @@ The home page opens on a full-window simulation with a single Enter button
 first page is the home page; `/?intro` shows it again, and `/?sim=life` picks a
 simulation. Visitors without JavaScript, and anyone arriving on an inner page, never see it.
 
+Under the simulation is a one-sentence line from one of the posts, linked to it.
+A visit starts on a random line and each new simulation brings the next one. The
+lines are in `data/splashQuotes.js`; copy them word for word, then run
+`node scripts/check-splash-quotes.mjs`, which fails if a line is not in its post.
+
 The simulations live in `lib/emergence/`, one file each: slime mould, Game of Life,
 flocking, reaction and diffusion, Rule 110 and a cyclic automaton. To add one, write
 a module that returns `{ warm, frame(dt), draw(ctx), poke(x, y) }`, register it in
-`lib/emergence/index.js` and give it a name and one-line rule in `catalog.js`.
+`lib/emergence/index.js` and give it a name in `catalog.js`.
 
 ## Writing a post
 

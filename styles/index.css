@@ -373,20 +373,41 @@ html.splash-open body {
 .splash__foot.is-on {
   opacity: 1;
 }
-.splash__caption {
-  display: flex;
-  max-width: 30rem;
-  flex-direction: column;
-  gap: 0.4rem;
+/* A line from one of the posts, linked to it. */
+.splash__said {
+  max-width: 34rem;
   text-align: center;
 }
-.splash__rule {
+.splash__quote {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.splash__quote p {
   font-family: theme('fontFamily.serif');
-  font-size: 1.0625rem;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
   font-style: italic;
   line-height: 1.4;
-  color: rgb(var(--ink-soft));
+  color: rgb(var(--ink));
   text-wrap: balance;
+}
+.splash__quote figcaption a {
+  transition: color 0.2s ease;
+}
+.splash__quote figcaption a:hover,
+.splash__quote figcaption a:focus-visible {
+  color: rgb(var(--ink));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .splash__quote {
+    animation: said 0.7s ease both;
+  }
+}
+@keyframes said {
+  from {
+    opacity: 0;
+    transform: translateY(0.35rem);
+  }
 }
 .splash__picker {
   display: flex;
@@ -429,7 +450,7 @@ html.splash-open body {
     justify-content: space-between;
     padding-bottom: 2.25rem;
   }
-  .splash__caption {
+  .splash__said {
     text-align: left;
   }
 }

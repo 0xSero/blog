@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/router'
+import Link from 'next/link'
 import catalog from '@/lib/emergence/catalog'
+import quotes from '@/data/splashQuotes'
 import siteMetadata from '@/data/siteMetadata'
 import { ArrowRight, Sigil } from './icons'
 
@@ -39,6 +41,7 @@ export default function Splash() {
   const router = useRouter()
   const [phase, setPhase] = useState('gate') // gate -> leaving -> gone
   const [index, setIndex] = useState(0)
+  const [quote, setQuote] = useState(0) // which line from the posts is shown
   const [picked, setPicked] = useState(false) // a simulation has been chosen for this visit
   const [shown, setShown] = useState(-1) // index of the simulation that has drawn a frame
   const canvasRef = useRef(null)
@@ -58,6 +61,7 @@ export default function Splash() {
     const asked = new URLSearchParams(window.location.search).get('sim')
     const found = catalog.findIndex((s) => s.key === asked)
     setIndex(found >= 0 ? found : Math.floor(Math.random() * catalog.length))
+    setQuote(Math.floor(Math.random() * quotes.length))
     setPicked(true)
   }, [router.asPath])
 
@@ -215,20 +219,40 @@ export default function Splash() {
     [phase, router]
   )
 
+  // Each new simulation comes with the next line.
+  const choose = useCallback(
+    (to) => {
+      if (to === index) return
+      setIndex(to)
+      setQuote((q) => (q + 1) % quotes.length)
+    },
+    [index]
+  )
+
+  // Following a line to its post counts as coming in.
+  const leaveForPost = () => {
+    try {
+      window.sessionStorage.setItem(ENTERED_KEY, '1')
+    } catch (error) {
+      // Storage can be blocked; the screen simply shows again next time.
+    }
+    document.documentElement.classList.add('entered')
+  }
+
   useEffect(() => {
     if (phase !== 'gate') return undefined
     const onKey = (event) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return
       if (event.key === 'Enter' && !event.target.closest('a, button')) enter(event)
-      if (event.key === 'ArrowRight') setIndex((i) => (i + 1) % catalog.length)
-      if (event.key === 'ArrowLeft') setIndex((i) => (i + catalog.length - 1) % catalog.length)
+      if (event.key === 'ArrowRight') choose((index + 1) % catalog.length)
+      if (event.key === 'ArrowLeft') choose((index + catalog.length - 1) % catalog.length)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [phase, enter])
+  }, [phase, enter, choose, index])
 
   if (!open) return null
-  const current = catalog[index]
+  const line = quotes[quote]
 
   return (
     <div
@@ -255,20 +279,27 @@ export default function Splash() {
       </div>
 
       <div className={`splash__foot ${picked ? 'is-on' : ''}`}>
-        <p className="splash__caption" aria-live="polite">
-          <span className="eyebrow">
-            <span className="text-accent">{number(index)}</span>
-            <span aria-hidden="true"> / </span>
-            {current.name}
-          </span>
-          <span className="splash__rule">{current.rule}</span>
-        </p>
+        <div className="splash__said" aria-live="polite">
+          <figure key={quote} className="splash__quote">
+            <blockquote cite={`/blog/${line.slug}`}>
+              <p>“{line.text.replace(/'/g, '’')}”</p>
+            </blockquote>
+            <figcaption className="eyebrow">
+              <span className="text-accent" aria-hidden="true">
+                —{' '}
+              </span>
+              <Link href={`/blog/${line.slug}`} onClick={leaveForPost}>
+                {line.title}
+              </Link>
+            </figcaption>
+          </figure>
+        </div>
         <div className="splash__picker" role="group" aria-label="Choose a simulation">
           {catalog.map((item, i) => (
             <button
               key={item.key}
               type="button"
-              onClick={() => setIndex(i)}
+              onClick={() => choose(i)}
               aria-pressed={i === index}
               aria-label={item.name}
               title={item.name}
