@@ -38,9 +38,9 @@ const siteMetadata = {
     umamiWebsiteId: '', // e.g. 123e4567-e89b-12d3-a456-426614174000
     googleAnalyticsId: 'G-0LRP2GK802', // e.g. UA-000000-2 or G-XXXXXXX
     posthogAnalyticsId: '', // posthog.init e.g. phc_5yXvArzvRdqtZIsHkEm3Fkkhm3d0bEYUXCaFISzqPSQ
-    // Cloudflare Web Analytics: the public site token of the sybilsolutions.ai site
+    // Cloudflare Web Analytics: the public site token of the www.sybilsolutions.ai site
     // (Cloudflare dashboard > Analytics & Logs > Web Analytics). Cookieless.
-    cloudflareAnalyticsToken: '09a4bdd7957b400abf1f983d89041a0e',
+    cloudflareAnalyticsToken: '18c2183431b74544b1765398a3e347ee',
   },
   newsletter: {
     // supports mailchimp, buttondown, convertkit, klaviyo, revue, emailoctopus
