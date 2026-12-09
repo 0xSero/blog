@@ -5,15 +5,16 @@ export const apps = [
   {
     id: 'bible',
     name: 'Bible',
-    kind: 'Omarchy plugin',
+    kind: 'Web app · Omarchy plugin',
     status: 'Shipping',
     tagline: 'The whole canon, set as a book.',
     blurb:
-      'A typeset reader in the Omarchy bar: 97 books, from Genesis through the deuterocanon to the Gnostic Gospels, set on pages that turn instead of a scroll. A library across traditions, a verse of the day, highlights and notes. No network, no account.',
-    tags: ['Qt / QML', '97 books', 'Offline'],
-    href: 'https://github.com/sybil-solutions/omarchy-bible',
-    action: 'Source',
-    meta: 'Linux · Omarchy',
+      'A typeset reader on the web and in the Omarchy bar: 97 books, from Genesis through the deuterocanon to the Gnostic Gospels, in twelve languages. A library across traditions, a verse of the day, highlights and notes kept on your device. Installs to a phone or a Mac from the browser. No account.',
+    tags: ['Web · PWA', 'Qt / QML', '12 languages'],
+    href: 'https://www.sybilsolutions.ai/bible/',
+    action: 'Read online',
+    source: 'https://github.com/sybil-solutions/omarchy-bible',
+    meta: 'Web · Linux · Omarchy',
     mark: 'bible',
   },
   {

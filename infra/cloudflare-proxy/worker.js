@@ -13,6 +13,38 @@
 const ORIGIN = 'blog-seros-projects-0f2ba97a.vercel.app'
 const APEX = 'sybilsolutions.ai'
 
+// The web version of the Bible app (github.com/sybil-solutions/omarchy-bible,
+// built from web/ there) lives on its own Pages project.
+const BIBLE_ORIGIN = 'sybil-bible.pages.dev'
+const BIBLE_PATH = '/bible'
+
+async function bible(request, url) {
+  url.hostname = BIBLE_ORIGIN
+  url.pathname = url.pathname.slice(BIBLE_PATH.length)
+  let response
+  try {
+    response = await fetch(new Request(url, request), { redirect: 'manual' })
+  } catch (error) {
+    return unreachable()
+  }
+  const headers = new Headers(response.headers)
+  headers.delete('x-robots-tag')
+  // Pages redirects /x.html to /x; keep such redirects under /bible.
+  const location = headers.get('location')
+  if (location && location.startsWith('/')) headers.set('location', BIBLE_PATH + location)
+  if (location && location.startsWith(`https://${BIBLE_ORIGIN}/`)) {
+    headers.set(
+      'location',
+      `https://www.${APEX}${BIBLE_PATH}${location.slice(`https://${BIBLE_ORIGIN}`.length)}`
+    )
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  })
+}
+
 const unreachable = () =>
   new Response('The site is temporarily unreachable. Please try again in a moment.', {
     status: 502,
@@ -32,6 +64,13 @@ const worker = {
       url.protocol = 'https:'
       return Response.redirect(url.href, 308)
     }
+
+    // The Bible reader is a static site on Cloudflare Pages, served under /bible/.
+    if (url.pathname === BIBLE_PATH) {
+      url.pathname = `${BIBLE_PATH}/`
+      return Response.redirect(url.href, 308)
+    }
+    if (url.pathname.startsWith(`${BIBLE_PATH}/`)) return bible(request, url)
 
     const publicOrigin = url.origin
     url.hostname = ORIGIN
