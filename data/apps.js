@@ -11,7 +11,7 @@ export const apps = [
     blurb:
       'A typeset reader on the web and in the Omarchy bar: 97 books, from Genesis through the deuterocanon to the Gnostic Gospels, in twelve languages. A library across traditions, a verse of the day, highlights and notes kept on your device. Installs to a phone or a Mac from the browser. No account.',
     tags: ['Web · PWA', 'Qt / QML', '12 languages'],
-    href: 'https://www.sybilsolutions.ai/bible/',
+    href: 'https://bible.sybilsolutions.ai/',
     action: 'Read online',
     source: 'https://github.com/sybil-solutions/omarchy-bible',
     meta: 'Web · Linux · Omarchy',

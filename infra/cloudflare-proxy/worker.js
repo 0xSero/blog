@@ -13,37 +13,11 @@
 const ORIGIN = 'blog-seros-projects-0f2ba97a.vercel.app'
 const APEX = 'sybilsolutions.ai'
 
-// The web version of the Bible app (github.com/sybil-solutions/omarchy-bible,
-// built from web/ there) lives on its own Pages project.
-const BIBLE_ORIGIN = 'sybil-bible.pages.dev'
+// The Bible web app (github.com/sybil-solutions/omarchy-bible, built from web/
+// there) has its own domain. It was first served under /bible/, so those links
+// are sent there; the browser keeps the #/book/chapter part across the redirect.
+const BIBLE_HOST = 'bible.sybilsolutions.ai'
 const BIBLE_PATH = '/bible'
-
-async function bible(request, url) {
-  url.hostname = BIBLE_ORIGIN
-  url.pathname = url.pathname.slice(BIBLE_PATH.length)
-  let response
-  try {
-    response = await fetch(new Request(url, request), { redirect: 'manual' })
-  } catch (error) {
-    return unreachable()
-  }
-  const headers = new Headers(response.headers)
-  headers.delete('x-robots-tag')
-  // Pages redirects /x.html to /x; keep such redirects under /bible.
-  const location = headers.get('location')
-  if (location && location.startsWith('/')) headers.set('location', BIBLE_PATH + location)
-  if (location && location.startsWith(`https://${BIBLE_ORIGIN}/`)) {
-    headers.set(
-      'location',
-      `https://www.${APEX}${BIBLE_PATH}${location.slice(`https://${BIBLE_ORIGIN}`.length)}`
-    )
-  }
-  return new Response(response.body, {
-    status: response.status,
-    statusText: response.statusText,
-    headers,
-  })
-}
 
 const unreachable = () =>
   new Response('The site is temporarily unreachable. Please try again in a moment.', {
@@ -65,12 +39,11 @@ const worker = {
       return Response.redirect(url.href, 308)
     }
 
-    // The Bible reader is a static site on Cloudflare Pages, served under /bible/.
-    if (url.pathname === BIBLE_PATH) {
-      url.pathname = `${BIBLE_PATH}/`
-      return Response.redirect(url.href, 308)
+    if (url.pathname === BIBLE_PATH || url.pathname.startsWith(`${BIBLE_PATH}/`)) {
+      const target = new URL(url.pathname.slice(BIBLE_PATH.length) || '/', `https://${BIBLE_HOST}`)
+      target.search = url.search
+      return Response.redirect(target.href, 301)
     }
-    if (url.pathname.startsWith(`${BIBLE_PATH}/`)) return bible(request, url)
 
     const publicOrigin = url.origin
     url.hostname = ORIGIN
