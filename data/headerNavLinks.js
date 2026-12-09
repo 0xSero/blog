@@ -4,6 +4,7 @@ const headerNavLinks = [
   { href: '/art', title: 'Art' },
   { href: '/music', title: 'Music' },
   { href: '/work', title: 'Work' },
+  { href: '/apps', title: 'Apps' },
   { href: '/about', title: 'About' },
   { href: '/contact', title: 'Contact' },
 ]

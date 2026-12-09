@@ -72,7 +72,7 @@ const LayoutWrapper = ({ children }) => {
           </Link>
 
           <div className="flex items-center gap-1">
-            <nav className="hidden md:block" aria-label="Main">
+            <nav className="hidden lg:block" aria-label="Main">
               <ul className="flex items-center">
                 {headerNavLinks.map((link) => {
                   const active = isActive(pathname, link.href)
