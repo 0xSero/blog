@@ -4,12 +4,14 @@
 // deploy, and the project that does deploy (ORIGIN below) cannot claim the domain
 // until that is sorted out in Vercel. Cloudflare routes www.sybilsolutions.ai/* to
 // this Worker, which passes every request through unchanged, so a push to master is
-// live on the domain as soon as Vercel has built it.
+// live on the domain as soon as Vercel has built it. The bare domain (proxied A
+// record, route sybilsolutions.ai/*) also reaches this Worker and is sent to www.
 //
 // To retire it: attach the domain to the working Vercel project, then in Cloudflare
 // set the www DNS record back to "DNS only" and delete this Worker's route.
 
 const ORIGIN = 'blog-seros-projects-0f2ba97a.vercel.app'
+const APEX = 'sybilsolutions.ai'
 
 const unreachable = () =>
   new Response('The site is temporarily unreachable. Please try again in a moment.', {
@@ -20,6 +22,12 @@ const unreachable = () =>
 const worker = {
   async fetch(request) {
     const url = new URL(request.url)
+    // The bare domain is a Worker custom domain on this Worker; www is canonical.
+    if (url.hostname === APEX) {
+      url.hostname = `www.${APEX}`
+      url.protocol = 'https:'
+      return Response.redirect(url.href, 301)
+    }
     if (url.protocol === 'http:') {
       url.protocol = 'https:'
       return Response.redirect(url.href, 308)
