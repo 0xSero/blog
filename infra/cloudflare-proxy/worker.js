@@ -18,6 +18,16 @@ const APEX = 'sybilsolutions.ai'
 // are sent there; the browser keeps the #/book/chapter part across the redirect.
 const BIBLE_HOST = 'bible.sybilsolutions.ai'
 const BIBLE_PATH = '/bible'
+const RETIRE_WORKER = `self.addEventListener('install', () => self.skipWaiting())
+self.addEventListener('activate', (event) => event.waitUntil((async () => {
+  for (const key of await caches.keys()) await caches.delete(key)
+  await self.registration.unregister()
+  for (const client of await self.clients.matchAll({ type: 'window' })) {
+    const hash = new URL(client.url).hash
+    client.navigate('https://${BIBLE_HOST}/' + hash)
+  }
+})()))
+`
 
 const unreachable = () =>
   new Response('The site is temporarily unreachable. Please try again in a moment.', {
@@ -39,6 +49,14 @@ const worker = {
       return Response.redirect(url.href, 308)
     }
 
+    // Browsers that installed the app's service worker here keep serving the old copy
+    // and never see the redirect; their next update check gets a worker that removes
+    // itself and sends any open page to the new domain.
+    if (url.pathname === `${BIBLE_PATH}/sw.js`) {
+      return new Response(RETIRE_WORKER, {
+        headers: { 'content-type': 'application/javascript', 'cache-control': 'no-store' },
+      })
+    }
     if (url.pathname === BIBLE_PATH || url.pathname.startsWith(`${BIBLE_PATH}/`)) {
       const target = new URL(url.pathname.slice(BIBLE_PATH.length) || '/', `https://${BIBLE_HOST}`)
       target.search = url.search
