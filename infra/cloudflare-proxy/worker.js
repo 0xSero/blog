@@ -84,6 +84,8 @@ const worker = {
     }
 
     const headers = new Headers(response.headers)
+    // Enforce one-year HSTS including subdomains at the edge too.
+    headers.set('strict-transport-security', 'max-age=31536000; includeSubDomains')
     // Vercel marks its own vercel.app addresses noindex. This is the public address.
     if (headers.get('x-robots-tag') === 'noindex') headers.delete('x-robots-tag')
     // Redirects that name the Vercel address should name the public one.

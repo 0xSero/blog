@@ -5,14 +5,15 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 // You might need to insert additional domains in script-src if you are using external services
 const ContentSecurityPolicy = `
   default-src 'self';
-  script-src 'self' 'unsafe-eval' 'unsafe-inline' giscus.app https://www.googletagmanager.com https://static.cloudflareinsights.com;
+  script-src 'self' 'unsafe-inline' giscus.app https://www.googletagmanager.com https://static.cloudflareinsights.com;
   style-src 'self' 'unsafe-inline';
-  img-src * blob: data:;
+  img-src 'self' data: blob: https://i.ytimg.com;
   media-src 'self';
-  connect-src *;
+  connect-src 'self' https://api.web3forms.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://cloudflareinsights.com https://giscus.app;
   font-src 'self' data:;
   frame-src giscus.app https://www.buzzsprout.com https://www.youtube-nocookie.com https://www.youtube.com;
   form-action 'self' https://api.web3forms.com;
+  frame-ancestors 'none';
   base-uri 'self';
   object-src 'none'
 `
