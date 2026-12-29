@@ -73,6 +73,10 @@ export default function Footer() {
             Back to the entry screen
           </Link>
         </div>
+        <p className="mt-4 text-xs text-ink-faint">
+          Canary last updated <time dateTime="2026-12-29">29 December 2026</time>. Expected to
+          update every month.
+        </p>
       </div>
     </footer>
   )
