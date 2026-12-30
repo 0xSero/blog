@@ -1,6 +1,4 @@
-/* eslint-disable react/display-name */
-import { useMemo } from 'react'
-import { getMDXComponent } from 'mdx-bundler/client'
+import { createElement, Fragment } from 'react'
 import Image from './Image'
 import CustomLink from './Link'
 import TOCInline from './TOCInline'
@@ -13,6 +11,7 @@ import LinkCard from './embeds/LinkCard'
 import YouTube from './embeds/YouTube'
 
 export const MDXComponents = {
+  Fragment,
   Image,
   TOCInline,
   a: CustomLink,
@@ -22,18 +21,19 @@ export const MDXComponents = {
   Figure,
   LinkCard,
   YouTube,
-  wrapper: ({ components, layout, ...rest }) => {
-    const Layout = require(`../layouts/${layout}`).default
-    return <Layout {...rest} />
-  },
 }
 
-export const MDXLayoutRenderer = ({ layout, mdxSource, embeds, ...rest }) => {
-  const MDXLayout = useMemo(() => getMDXComponent(mdxSource), [mdxSource])
+function renderNode(node, key) {
+  if (!Array.isArray(node)) return node
+  const [tag, props, ...children] = node
+  const Component = Object.hasOwn(MDXComponents, tag) ? MDXComponents[tag] : tag
+  return createElement(Component, { ...props, key }, ...children.map(renderNode))
+}
 
+export function MDXContent({ post }) {
   return (
-    <EmbedProvider value={embeds}>
-      <MDXLayout layout={layout} components={MDXComponents} {...rest} />
+    <EmbedProvider key={post.frontMatter.slug} value={post.embeds}>
+      {renderNode(post.content)}
     </EmbedProvider>
   )
 }

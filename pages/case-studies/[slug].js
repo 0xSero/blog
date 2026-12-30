@@ -1,9 +1,6 @@
-import { useMemo } from 'react'
-import { getMDXComponent } from 'mdx-bundler/client'
 import Link from '@/components/Link'
 import { PageSEO } from '@/components/SEO'
-import { MDXComponents } from '@/components/MDXComponents'
-import { EmbedProvider } from '@/components/embeds/EmbedContext'
+import { MDXContent } from '@/components/MDXComponents'
 import { ArrowLeft, ArrowRight } from '@/components/icons'
 import siteMetadata from '@/data/siteMetadata'
 import { getFiles, getFileBySlug, getAllFilesFrontMatter } from '@/lib/mdx'
@@ -40,12 +37,8 @@ export async function getStaticProps({ params }) {
   }
 }
 
-// The page supplies its own frame, so the MDX "wrapper" layout is not used here.
-const { wrapper, ...components } = MDXComponents
-
 export default function CaseStudy({ post, otherStudies }) {
-  const { mdxSource, frontMatter, embeds } = post
-  const MDXContent = useMemo(() => getMDXComponent(mdxSource), [mdxSource])
+  const { frontMatter } = post
 
   return (
     <>
@@ -107,9 +100,7 @@ export default function CaseStudy({ post, otherStudies }) {
         </header>
 
         <div className="essay mx-auto mt-12 max-w-essay">
-          <EmbedProvider value={embeds}>
-            <MDXContent components={components} />
-          </EmbedProvider>
+          <MDXContent post={post} />
         </div>
 
         <footer className="mx-auto mt-16 max-w-wide">

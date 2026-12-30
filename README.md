@@ -10,6 +10,7 @@ Next.js 14 (Pages Router), Tailwind CSS and MDX, deployed on Vercel.
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # production build, then writes the sitemap
+npm run check:mdx  # render built articles and case studies with string evaluation disabled
 npm run serve      # serve the production build
 ```
 

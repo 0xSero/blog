@@ -1,6 +1,6 @@
 import fs from 'fs'
 import generateRss from '@/lib/generate-rss'
-import { MDXLayoutRenderer } from '@/components/MDXComponents'
+import { MDXContent } from '@/components/MDXComponents'
 import { formatSlug, getAllFilesFrontMatter, getFileBySlug } from '@/lib/mdx'
 import { forList } from '@/lib/posts'
 
@@ -41,18 +41,18 @@ export async function getStaticProps({ params }) {
 }
 
 export default function Blog({ post, authorDetails, prev, next }) {
-  const { mdxSource, toc, frontMatter, embeds } = post
+  const { toc, frontMatter } = post
+  const Layout = require(`../../layouts/${frontMatter.layout || DEFAULT_LAYOUT}`).default
 
   return (
-    <MDXLayoutRenderer
-      layout={frontMatter.layout || DEFAULT_LAYOUT}
+    <Layout
       toc={toc}
-      mdxSource={mdxSource}
-      embeds={embeds}
       frontMatter={frontMatter}
       authorDetails={authorDetails}
       prev={prev}
       next={next}
-    />
+    >
+      <MDXContent post={post} />
+    </Layout>
   )
 }
